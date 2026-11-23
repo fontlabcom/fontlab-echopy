@@ -39,4 +39,4 @@ Upstream wheel/page SHA256 hashes are in reports/qt-enrichment.json.
 
 ## Documentation build
 
-The Python 3.13 site build installs fly-january 0.1.0 from the hash lock in `src_docs/requirements.txt`, alongside ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8 and PyMdown Extensions 11.0.1. The Fly plugin supplies FontLab chrome, and the MaterialX search plugin indexes English pages.
+The Python 3.13 site build installs fly-january 0.1.1 from the hash lock in `src_docs/requirements.txt`, alongside ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8 and PyMdown Extensions 11.0.1. The Fly plugin supplies FontLab chrome, and the MaterialX search plugin indexes English pages.
