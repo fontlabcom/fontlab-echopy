@@ -4,7 +4,7 @@ this_file: WORK.md
 
 ## 2026-11-23 — Documentation theme
 
-Migrated the product guide to fly-january 0.1.1 with FontLab chrome labelled Echopy.
+Migrated the product guide to fly-january 0.2.0 with FontLab chrome labelled Echopy.
 Two clean strict builds produced 61 byte-identical files. All 36 documentation
 tests and 781 source tests passed. Browser interaction is reserved for the orchestrator.
 
