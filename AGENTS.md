@@ -125,7 +125,7 @@ preimage checks, then run graph change analysis before committing.
 
 ## Private source/build-only documentation
 
-Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Generated `docs` is immutable output. The main workflow qualifies direct source/output lineage and full ignored-output parity. Twelve private P/L operations remain owner-held; no Pages request or permission belongs here. Preserve runtime sources and native boundaries.
+Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Configure fly-january and its FontLab chrome in `src_docs/mkdocs.yml`. Regenerate `docs` through the build script. The main workflow qualifies direct source/output lineage and full ignored-output parity. Twelve private P/L operations remain owner-held; no Pages request or permission belongs here. Preserve runtime sources and native boundaries.
 
 ## Integration rounds
 

@@ -248,7 +248,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/apache-2.0.txt.txt",
@@ -259,7 +259,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/cc-by-4.0.txt.txt",
@@ -270,7 +270,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/w3c-focus-visible.txt.txt",
@@ -281,7 +281,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-basecoat-css.txt.txt",
@@ -292,7 +292,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-daisyui.txt.txt",
@@ -303,7 +303,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/mit-tailwindcss.txt.txt",
@@ -314,7 +314,7 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/ofl-roboto.txt.txt",
@@ -325,11 +325,23 @@
     {
       "name": "Retained corresponding terms",
       "source_url": "https://i.fontlab.com/fltheme26/",
-      "scope": "Exact retained notice text; external service response identity is separate",
+      "scope": "Historical notice source retained from the previous site theme",
       "notices": [
         {
           "path": "assets/current-frontend/retained/ofl-robotomono.txt.txt",
           "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215"
+        }
+      ]
+    },
+    {
+      "name": "fly-january",
+      "version": "0.1.1",
+      "source_url": "https://files.pythonhosted.org/packages/97/c7/6aa6dcf671168fed5ea74d2863a7be4ec72a390745dc419468205a84572d/fly_january-0.1.1-py3-none-any.whl",
+      "archive_sha256": "7922f58074bcfea54429b849f68b650e0005eba5f3bfb4630d70f94258b4db27",
+      "notices": [
+        {
+          "path": "assets/current-frontend/retained/apache-2.0.txt.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
         }
       ]
     }
@@ -2058,8 +2070,9 @@
     "limit": "Ordered path d tuples are not all SVG geometry. Forty-three tuples match installed icons, including the header-attributed Font Awesome version caret. The two remaining optimized Lucide tuples are bound by exact SCSS source references; no whole-geometry equivalence is claimed."
   },
   "external_services": {
-    "fltheme26": "HTTPS includes use the external FontLab service; its implementation bytes are not copied into this payload. Retained notices do not freeze later service responses.",
-    "Google_Fonts": "The theme may request fonts from external HTTPS services. No local font binary is redistributed; retained reference notices do not freeze later service responses."
+    "FontLab_menu": "FontLab serves the menu and footer script over HTTPS.",
+    "PhotoSwipe": "fly-january references PhotoSwipe 5.4.4 from jsDelivr.",
+    "fonts": "Google Fonts and Adobe Fonts serve remote styles and fonts."
   },
   "language_helpers": "The exact35 lunr-languages1.20.0 assets, including Wordcut/TinySegmenter, are omitted under the guarded English-only manifest, not relicensed or represented as shipped."
 }

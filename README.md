@@ -32,7 +32,17 @@ Keep runtime, ordinary installed artifacts, native workflows and published docum
 
 ## Documentation source and build
 
-The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). Build with the separate hash-locked docs environment and `sh src_docs/build.sh`; run `python -m unittest discover -s tests_docs -v`. Every main commit qualifies source/output identity and byte parity. Private Pages configuration and publication remain owner-held.
+The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). It uses fly-january 0.1.0 with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
+
+```sh
+uv venv --python 3.13 .docs-venv
+. .docs-venv/bin/activate
+uv pip install --python .docs-venv/bin/python --require-hashes -r src_docs/requirements.txt
+sh src_docs/build.sh
+python -m unittest discover -s tests_docs -v
+```
+
+Every main commit qualifies source/output identity and byte parity. Private Pages configuration and publication remain owner-held.
 
 # FontLab Echopy
 
