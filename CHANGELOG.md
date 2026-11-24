@@ -4,6 +4,13 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Owner setup: configure the PyPI project `fontlab-echopy` with a GitHub trusted publisher for `fontlabcom/fontlab-echopy`, workflow `release.yml`, environment `pypi`.
+- The 9.1.9813 regeneration includes FL declarations in identities, provenance and reports (`ce09b51`).
+- The standalone merge preserves capture identity under the documented conditions; the README no longer needs a manual restore step (`3e3c7f5`).
+- Verified `fontlab_echopy/FL.py` and `FL.pyi` in both the wheel and sdist built from `200eeaa`.
+- Six C14 supplemental texts reach the packaged stubs and offline help (5070d4f, 4c48737, tests/test_installed_class_overlays.py).
+- Added the documentation index to the sdist inputs (6543b08). All 776 shipped source tests passed from the extracted archive.
+
 - Site now uses the fly-january 0.2.1 theme (chrome: fontlab).
 
 ## 2026-11-18 — Issue 271 installer source alignment

@@ -30,6 +30,10 @@ The default source suite includes a fast real-sdist input payload check using th
 
 Keep runtime, ordinary installed artifacts, native workflows and published documentation as separate acceptance results. Track open checks in [TODO.md](TODO.md), the implementation route in [PLAN.md](PLAN.md), and dated evidence in [CHANGELOG.md](CHANGELOG.md).
 
+## Publishing to PyPI
+
+Run `./publish.sh` for a release. Its first step, `./release.sh`, can commit pending changes, including untracked files. It pushes the branch and tag and builds the release. The publish script then dispatches `release.yml` for that tag. GitHub Actions builds the tagged source, attaches the archives to the GitHub release and uploads them to PyPI using Trusted Publishing in the `pypi` environment.
+
 ## Documentation source and build
 
 The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). It uses fly-january 0.2.1 with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
