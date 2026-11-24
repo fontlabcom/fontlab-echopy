@@ -4,6 +4,8 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- The documentation now accepts fly-january 0.3.0 or later and locks the site build to 0.3.0.
+
 - Owner setup: configure the PyPI project `fontlab-echopy` with a GitHub trusted publisher for `fontlabcom/fontlab-echopy`, workflow `release.yml`, environment `pypi`.
 - The 9.1.9813 regeneration includes FL declarations in identities, provenance and reports (`ce09b51`).
 - The standalone merge preserves capture identity under the documented conditions; the README no longer needs a manual restore step (`3e3c7f5`).
