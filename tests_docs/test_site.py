@@ -63,9 +63,9 @@ class SiteTests(unittest.TestCase):
             with self.subTest(route=route):
                 self.assertEqual([attrs.get('site-label') for tag, attrs in page.tags if tag == 'fontlab-menu'], ['Echopy'])
                 self.assertEqual(sum(tag == 'fontlab-footer' for tag, _ in page.tags), 1)
-                assets = {urlsplit(link).path for link in page.links}
-                for asset in ('assets/fly/fly.css', 'assets/fly/fly.js'):
-                    self.assertTrue(any(path.endswith(asset) for path in assets), asset)
+                for asset in ('fly.css', 'fly.js'):
+                    self.assertIn('https://fontlab.dev/fontlab-www-docstheme/fly/latest/' + asset, page.links)
+                self.assertFalse(any('assets/fly/' in link for link in page.links))
                 search = [attrs for tag, attrs in page.tags if attrs.get('data-md-component') == 'search-query']
                 self.assertEqual(len(search), 1)
                 canonical = [attrs['href'] for tag, attrs in page.tags if attrs.get('rel') == 'canonical']

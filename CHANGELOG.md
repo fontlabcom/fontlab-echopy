@@ -4,6 +4,7 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- Documentation uses fly-january 0.4.0 or later (remote theme assets) and keeps MaterialX assets local.
 - The documentation now accepts fly-january 0.3.0 or later and locks the site build to 0.3.0.
 
 - Owner setup: configure the PyPI project `fontlab-echopy` with a GitHub trusted publisher for `fontlabcom/fontlab-echopy`, workflow `release.yml`, environment `pypi`.

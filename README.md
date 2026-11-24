@@ -36,7 +36,7 @@ Run `./publish.sh` for a release. Its first step, `./release.sh`, can commit pen
 
 ## Documentation source and build
 
-The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). It uses fly-january 0.3.0 or later with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
+The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). It uses fly-january 0.4.0 or later (remote theme assets) with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
 
 ```sh
 uv venv --python 3.13 .docs-venv

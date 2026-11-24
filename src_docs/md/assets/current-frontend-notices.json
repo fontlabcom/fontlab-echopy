@@ -335,9 +335,9 @@
     },
     {
       "name": "fly-january",
-      "version": "0.3.0",
-      "source_url": "https://files.pythonhosted.org/packages/c9/9b/4a377e8c6ab9b709c9a785980ba51e40ad0cb1205b29a1834cc85a30aa36/fly_january-0.3.0-py3-none-any.whl",
-      "archive_sha256": "e98e905b4264fe35950105acfdb69373f8dca0f5c8789e1769833415207cf5b8",
+      "version": "0.4.0",
+      "source_url": "https://files.pythonhosted.org/packages/72/50/26a3bd9a648dd95a63e4b16c81322180d32a7e51a0780b43b051749e39ce/fly_january-0.4.0-py3-none-any.whl",
+      "archive_sha256": "f09280fcc7817debd6e6488223908da1624d80de9c2e7dfb7207d415fcef78f0",
       "notices": [
         {
           "path": "assets/current-frontend/retained/apache-2.0.txt.txt",
@@ -2072,7 +2072,8 @@
   "external_services": {
     "FontLab_menu": "FontLab serves the menu and footer script over HTTPS.",
     "PhotoSwipe": "fly-january references PhotoSwipe 5.4.4 from jsDelivr.",
-    "fonts": "Google Fonts and Adobe Fonts serve remote styles and fonts."
+    "fonts": "Google Fonts and Adobe Fonts serve remote styles and fonts.",
+    "Fly theme assets": "https://fontlab.dev/fontlab-www-docstheme/fly/latest/"
   },
   "language_helpers": "The exact35 lunr-languages1.20.0 assets, including Wordcut/TinySegmenter, are omitted under the guarded English-only manifest, not relicensed or represented as shipped."
 }
