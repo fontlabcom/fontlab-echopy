@@ -8,6 +8,14 @@ Migrated the product guide to fly-january 0.2.1 with FontLab chrome labelled Ech
 Two clean strict builds produced 61 byte-identical files. All 36 documentation
 tests and 781 source tests passed. Browser interaction is reserved for the orchestrator.
 
+## 2026-11-18 — Issue 271 generated installer candidate
+
+Regenerated `install.vfpy` with Instamix 1.0.18, preserving project declarations and
+runtime source. Exact reviewed-template byte parity and import-sentinel/wheel-order smoke checks pass. No repository-specific installer test was selected.
+Task-owned graph impact/change analysis cannot resolve an index; structural caller
+checks supplement this unavailable evidence. Full repository delivery gates,
+independent cohort review and native qualification remain pending. No owner install ran.
+
 ## 2026-11-17 — Guarded common installer source candidate
 
 Copied the exact common template shipped with Instamix 1.0.11. Provider reuse
