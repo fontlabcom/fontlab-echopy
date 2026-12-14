@@ -4,7 +4,6 @@ this_file: src_docs/md/index.md
 
 # Echopy for FontLab
 
-
 Use FontLab's native Python API with source-readable definitions, annotations,
 and enriched documentation. `fontlab_echopy` and `echopy` share the same modules.
 
@@ -36,7 +35,6 @@ to avoid captured module and class-member names, including normalized spellings.
 Captured names such as `staticmethod` and `classmethod` remain exposed. This
 protects the generated declarations without adding those names to the refusal
 list; merged runtime facades remain lazy. Native capture/refresh is a separate gate.
-
 
 ## Documentation map
 

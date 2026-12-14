@@ -308,14 +308,11 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
     # set or a changed registry needs `identities` again.
     previous = provenance.get("capture_identity")
     manifest_path = output / "_identities.json"
-    shipped = (
-        json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
-    )
+    shipped = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
     stale = (
         (identity is not None and identity != previous)
         or provenance.get("merge", {}).get("unmatched") != result["unmatched"]
-        or shipped.get("maintained_extensions")
-        != sorted(key for key, _ in extensions)
+        or shipped.get("maintained_extensions") != sorted(key for key, _ in extensions)
     )
     if identity is not None:
         provenance["capture_identity"] = identity

@@ -74,15 +74,23 @@ def fake_run(calls=None, fail_over=None):
 
 def test_namespace_when_instances_requested_then_instance_class_captured():
     scope = finish_module(namespace(make_fl(), "FL", instances=True), ["Font", "fl"])
-    assert [c["name"] for c in scope["classes"]] == ["Font", "FontLabApp", "Glyph"], "fl's class must be captured"
-    assert any(a["name"] == "fl" and a["type"] == "FontLabApp" for a in scope["attributes"])
+    assert [c["name"] for c in scope["classes"]] == ["Font", "FontLabApp", "Glyph"], (
+        "fl's class must be captured"
+    )
+    assert any(
+        a["name"] == "fl" and a["type"] == "FontLabApp" for a in scope["attributes"]
+    )
     assert scope["exports"] == ["Font", "fl"]
     assert "instance_classes" not in scope
 
 
 def test_capture_when_fl_absent_then_recorded_unavailable():
     result = capture(["FL"])
-    assert result["modules"]["FL"] == {"available": False, "reason": "native module absent", "namespace": {}}
+    assert result["modules"]["FL"] == {
+        "available": False,
+        "reason": "native module absent",
+        "namespace": {},
+    }
 
 
 def test_capture_when_fl_present_then_star_exports_recorded(fl_module):
@@ -95,7 +103,9 @@ def test_capture_when_fl_has_no_all_then_no_exports_key(monkeypatch):
     assert "exports" not in capture(["FL"])["modules"]["FL"]["namespace"]
 
 
-def test_chunked_capture_when_budget_small_then_same_as_direct_capture(fl_module, monkeypatch):
+def test_chunked_capture_when_budget_small_then_same_as_direct_capture(
+    fl_module, monkeypatch
+):
     monkeypatch.setattr(chunked, "BUDGET", 8)
     calls = []
     item = chunked.capture_module(fake_run(calls), "FL", (RuntimeError,))
@@ -112,18 +122,28 @@ def test_chunked_capture_when_call_fails_then_split_until_it_fits(fl_module):
     assert {"Font", "Glyph", "fl"} <= set(item["namespace"]["names"])
 
 
-def test_chunked_capture_when_single_name_fails_then_recorded_as_error_and_rest_captured(fl_module):
+def test_chunked_capture_when_single_name_fails_then_recorded_as_error_and_rest_captured(
+    fl_module,
+):
     inner = fake_run()
 
     def run(code, **variables):
-        if "Glyph" in variables.get("ONLY", ()):  # fails until split down to the single name
+        if "Glyph" in variables.get(
+            "ONLY", ()
+        ):  # fails until split down to the single name
             raise RuntimeError("boom")
         return inner(code, **variables)
 
     scope = chunked.capture_module(run, "FL", (RuntimeError,))["namespace"]
     assert scope["errors"] == [{"name": "Glyph", "error": "RuntimeError"}]
-    assert {"name": "Glyph", "type": "Any", "doc": "Native member could not be inspected."} in scope["attributes"]
-    assert "Font" in {c["name"] for c in scope["classes"]}, "other names must still be captured"
+    assert {
+        "name": "Glyph",
+        "type": "Any",
+        "doc": "Native member could not be inspected.",
+    } in scope["attributes"]
+    assert "Font" in {c["name"] for c in scope["classes"]}, (
+        "other names must still be captured"
+    )
 
 
 def test_chunked_capture_when_failure_type_not_listed_then_propagates(fl_module):
@@ -138,8 +158,16 @@ def test_remote_source_when_capture_import_changes_then_raises(monkeypatch):
 
 
 def test_generate_when_exports_not_captured_then_reported(tmp_path):
-    scope = {"name": "m", "names": ["a"], "attributes": [{"name": "a", "type": "int"}], "exports": ["a", "ghost"]}
-    report = generate({"schema": 1, "modules": {"m": {"available": True, "namespace": scope}}}, tmp_path)
+    scope = {
+        "name": "m",
+        "names": ["a"],
+        "attributes": [{"name": "a", "type": "int"}],
+        "exports": ["a", "ghost"],
+    }
+    report = generate(
+        {"schema": 1, "modules": {"m": {"available": True, "namespace": scope}}},
+        tmp_path,
+    )
     assert report["modules"]["m"]["exports_not_captured"] == ["ghost"]
     assert "'ghost'" not in (tmp_path / "m.py").read_text()
 
@@ -155,37 +183,66 @@ def test_shipped_fl_shim_when_imported_offline_then_listed_and_documented():
 
 def test_chunked_capture_when_module_absent_then_unavailable_record():
     item = chunked.capture_module(fake_run(), "FL", (RuntimeError,))
-    assert item == {"available": False, "reason": "native module absent", "namespace": {}}
+    assert item == {
+        "available": False,
+        "reason": "native module absent",
+        "namespace": {},
+    }
 
 
 def test_remote_source_when_built_then_needs_no_echopy_install():
     source = chunked.remote_source(chunked.CHUNK)
-    assert "fontlab_echopy" not in source.replace("# this_file: src/fontlab_echopy/tooling/capture.py", "")
-    assert len(source.encode()) < 16000, "must leave room under the 32 KiB host code limit"
+    assert "fontlab_echopy" not in source.replace(
+        "# this_file: src/fontlab_echopy/tooling/capture.py", ""
+    )
+    assert len(source.encode()) < 16000, (
+        "must leave room under the 32 KiB host code limit"
+    )
     ast.parse(source)
 
 
 def test_plan_chunks_when_sizes_given_then_groups_respect_budget():
-    assert chunked.plan_chunks({"a": 5, "b": 5, "c": 5}, budget=10) == [["a", "b"], ["c"]]
+    assert chunked.plan_chunks({"a": 5, "b": 5, "c": 5}, budget=10) == [
+        ["a", "b"],
+        ["c"],
+    ]
     assert chunked.plan_chunks({"big": 500}, budget=10) == [["big"]]
     assert chunked.plan_chunks({}) == []
 
 
-def test_generate_when_fl_captured_then_passthrough_shim_with_star_exports(fl_module, tmp_path):
-    data = {"schema": 1, "modules": {"FL": chunked.capture_module(fake_run(), "FL", (RuntimeError,))}}
+def test_generate_when_fl_captured_then_passthrough_shim_with_star_exports(
+    fl_module, tmp_path
+):
+    data = {
+        "schema": 1,
+        "modules": {"FL": chunked.capture_module(fake_run(), "FL", (RuntimeError,))},
+    }
     report = generate(data, tmp_path)
     source = (tmp_path / "FL.py").read_text()
     ast.parse(source)
     assert "class Font:" in source and "class FontLabApp:" in source
-    assert "fl: FontLabApp" in source, "the fl instance must be typed with its captured class"
+    assert "fl: FontLabApp" in source, (
+        "the fl instance must be typed with its captured class"
+    )
     assert "__all__ = ['Font', 'Glyph', 'Point', 'VERSION', 'fl']" in source
-    assert "_bind(globals(), 'FL'" in source, "inside FontLab the native module is delegated"
+    assert "_bind(globals(), 'FL'" in source, (
+        "inside FontLab the native module is delegated"
+    )
     assert report["modules"]["FL"]["missing_names"] == []
     assert report["modules"]["FL"]["missing_class_members"] == {}
 
 
 def test_generate_when_fl_absent_then_documented_as_absent(tmp_path):
-    data = {"schema": 1, "modules": {"FL": {"available": False, "reason": "native module absent", "namespace": {}}}}
+    data = {
+        "schema": 1,
+        "modules": {
+            "FL": {
+                "available": False,
+                "reason": "native module absent",
+                "namespace": {},
+            }
+        },
+    }
     report = generate(data, tmp_path)
     assert report["unavailable"] == ["FL"]
     assert "absent" in (tmp_path / "FL.py").read_text()

@@ -1,5 +1,6 @@
 # this_file: tests/test_runtime_edges.py
 """Boundary checks for missing modules, pseudo namespaces and regeneration."""
+
 import json
 import sys
 import types
@@ -47,7 +48,16 @@ def test_native_import_dependency_failure_is_not_suppressed(tmp_path, monkeypatc
 
 
 def test_cpp_nested_names_have_static_source_and_native_lookup(tmp_path):
-    data = {"modules": {"native": {"namespace": {"names": ["Outer::Inner"], "classes": [{"name": "Outer::Inner"}]}}}}
+    data = {
+        "modules": {
+            "native": {
+                "namespace": {
+                    "names": ["Outer::Inner"],
+                    "classes": [{"name": "Outer::Inner"}],
+                }
+            }
+        }
+    }
     report = generate(data, tmp_path)
     source = (tmp_path / "native.py").read_text()
     assert "class Outer__Inner:" in source
@@ -77,8 +87,12 @@ def test_alias_imports_share_canonical_module_identity():
     import fontlab_echopy.fontlab
     import echopy.PythonQt.Config
     import fontlab_echopy.PythonQt.Config
+
     assert echopy.fontlab is fontlab_echopy.fontlab
-    assert sys.modules["echopy.PythonQt.Config"] is sys.modules["fontlab_echopy.PythonQt.Config"]
+    assert (
+        sys.modules["echopy.PythonQt.Config"]
+        is sys.modules["fontlab_echopy.PythonQt.Config"]
+    )
 
 
 def test_committed_native_coverage_has_no_missing_names():
@@ -88,7 +102,10 @@ def test_committed_native_coverage_has_no_missing_names():
     assert len(report["modules"]) == 17
     assert all(not row["missing_names"] for row in report["modules"].values())
     assert all(not row["missing_class_members"] for row in report["modules"].values())
-    assert all(not row["inspection_errors"] and not row["class_inspection_errors"] for row in report["modules"].values())
+    assert all(
+        not row["inspection_errors"] and not row["class_inspection_errors"]
+        for row in report["modules"].values()
+    )
 
 
 def test_regeneration_removes_only_stale_generated_modules(tmp_path):
@@ -102,12 +119,21 @@ def test_regeneration_removes_only_stale_generated_modules(tmp_path):
 
 
 def test_alias_import_is_lazy_in_fresh_interpreter():
-    result = subprocess.run([sys.executable, "-c", "import sys; from echopy import fontlab; assert 'fontlab_echopy.PythonQt.Qt' not in sys.modules; assert fontlab.__spec__.name == 'fontlab_echopy.fontlab'"], capture_output=True, text=True)
+    result = subprocess.run(
+        [
+            sys.executable,
+            "-c",
+            "import sys; from echopy import fontlab; assert 'fontlab_echopy.PythonQt.Qt' not in sys.modules; assert fontlab.__spec__.name == 'fontlab_echopy.fontlab'",
+        ],
+        capture_output=True,
+        text=True,
+    )
     assert result.returncode == 0, result.stderr
 
 
 def test_pipeline_without_host_preserves_existing_output(tmp_path, capsys):
     from fontlab_echopy.tooling.cli import main
+
     raw = tmp_path / "raw"
     raw.mkdir()
     sentinel = raw / "existing.py"
@@ -121,11 +147,14 @@ def test_pipeline_without_host_preserves_existing_output(tmp_path, capsys):
 
 def test_capture_propagates_host_timeout_instead_of_recording_a_gap():
     from fontlab_echopy.tooling.capture import namespace
+
     class Deadline:
         def __dir__(self):
             return ["expired"]
+
         @property
         def expired(self):
             raise TimeoutError("host deadline expired")
+
     with pytest.raises(TimeoutError, match="host deadline expired"):
         namespace(Deadline(), "deadline")

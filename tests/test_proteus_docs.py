@@ -433,7 +433,14 @@ def test_mcp_build_when_helpers_then_call_and_list_tools_documented():
 def test_mcp_param_type_when_count_or_position_number_then_int():
     """Counts, positions and page sizes are integers even where the schema says number."""
     number = {"type": "number"}
-    for name in ("limit", "offset", "max_chars", "min_contour_count", "component_index", "font_id"):
+    for name in (
+        "limit",
+        "offset",
+        "max_chars",
+        "min_contour_count",
+        "component_index",
+        "font_id",
+    ):
         assert mcp.param_type(name, number) == "int", name
     for name in ("width", "italic_angle", "max_bottom", "t", "value"):
         assert mcp.param_type(name, number) == "float", name

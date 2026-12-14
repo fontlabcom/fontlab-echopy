@@ -1,6 +1,7 @@
 # this_file: src/fontlab_echopy/PythonQt/Debug.pyi
 # Generated from native metadata and independent enrichment inputs.
 """Native API for PythonQt.Debug."""
+
 from __future__ import annotations
 from typing import Any
 
@@ -191,5 +192,55 @@ def timerEvent(event: Any) -> Any:
 def tr(text: Any, ambig: Any, n: Any) -> str:
     """X.tr(text, ambig, n) -> str"""
     ...
+
 objectName: str
-__all__ = ['blockSignals', 'childEvent', 'children', 'className', 'connect', 'customEvent', 'delete', 'deleteLater', 'destroyed', 'disconnect', 'dumpObjectInfo', 'dumpObjectTree', 'dynamicPropertyNames', 'event', 'eventFilter', 'findChild', 'findChildren', 'hasExtraShellRefCount', 'help', 'inherits', 'installEventFilter', 'isDerivedShellInstance', 'isOwnedByPython', 'isPythonQtClassWrapper', 'isPythonQtInstanceWrapper', 'isSignalConnected', 'isWidgetType', 'isWindowType', 'killTimer', 'metaObject', 'moveToThread', 'objectName', 'objectNameChanged', 'parent', 'passOwnershipToCPP', 'passOwnershipToPython', 'property', 'removeEventFilter', 'sender', 'senderSignalIndex', 'setObjectName', 'setParent', 'setProperty', 'signalsBlocked', 'startTimer', 'thread', 'timerEvent', 'tr']
+__all__ = [
+    "blockSignals",
+    "childEvent",
+    "children",
+    "className",
+    "connect",
+    "customEvent",
+    "delete",
+    "deleteLater",
+    "destroyed",
+    "disconnect",
+    "dumpObjectInfo",
+    "dumpObjectTree",
+    "dynamicPropertyNames",
+    "event",
+    "eventFilter",
+    "findChild",
+    "findChildren",
+    "hasExtraShellRefCount",
+    "help",
+    "inherits",
+    "installEventFilter",
+    "isDerivedShellInstance",
+    "isOwnedByPython",
+    "isPythonQtClassWrapper",
+    "isPythonQtInstanceWrapper",
+    "isSignalConnected",
+    "isWidgetType",
+    "isWindowType",
+    "killTimer",
+    "metaObject",
+    "moveToThread",
+    "objectName",
+    "objectNameChanged",
+    "parent",
+    "passOwnershipToCPP",
+    "passOwnershipToPython",
+    "property",
+    "removeEventFilter",
+    "sender",
+    "senderSignalIndex",
+    "setObjectName",
+    "setParent",
+    "setProperty",
+    "signalsBlocked",
+    "startTimer",
+    "thread",
+    "timerEvent",
+    "tr",
+]

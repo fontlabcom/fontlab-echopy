@@ -1,5 +1,6 @@
 # this_file: examples/native_smoke.py
 """Run inside FontLab against an installed wheel; does not edit open fonts."""
+
 import importlib
 import json
 import fontlab as native_fl
@@ -35,10 +36,30 @@ try:
     for name in ["fontlab", "fontgate", "fontpr", "PythonQt"]:
         native = importlib.import_module(name)
         facade = importlib.import_module("fontlab_echopy." + name)
-        missing = [member for member in dir(native) if not member.startswith("__") and getattr(facade, member) is not getattr(native, member)]
+        missing = [
+            member
+            for member in dir(native)
+            if not member.startswith("__")
+            and getattr(facade, member) is not getattr(native, member)
+        ]
         assert not missing, (name, missing)
-        coverage[name] = len([member for member in dir(native) if not member.startswith("__")])
-    for child in ("BoolResult", "Config", "Debug", "Qt", "QtCore", "QtGui", "QtNetwork", "QtOpenGL", "QtSvg", "QtUiTools", "QtXmlPatterns", "private"):
+        coverage[name] = len(
+            [member for member in dir(native) if not member.startswith("__")]
+        )
+    for child in (
+        "BoolResult",
+        "Config",
+        "Debug",
+        "Qt",
+        "QtCore",
+        "QtGui",
+        "QtNetwork",
+        "QtOpenGL",
+        "QtSvg",
+        "QtUiTools",
+        "QtXmlPatterns",
+        "private",
+    ):
         name = "PythonQt." + child
         native = resolve(name)
         facade = importlib.import_module("fontlab_echopy." + name)
@@ -49,7 +70,20 @@ try:
             if isinstance(original, type):
                 assert original is wrapped, (name, member)
         coverage[name] = len(names)
-    print(json.dumps({"identity": True, "constructors": True, "native_argument_conversion": True, "native_return_type": True, "properties": True, "extensions": installed, "native_name_coverage": coverage}, sort_keys=True))
+    print(
+        json.dumps(
+            {
+                "identity": True,
+                "constructors": True,
+                "native_argument_conversion": True,
+                "native_return_type": True,
+                "properties": True,
+                "extensions": installed,
+                "native_name_coverage": coverage,
+            },
+            sort_keys=True,
+        )
+    )
 finally:
     if not had_extension and hasattr(PythonQt.QtGui.QWidget, "echopy_object_name"):
         delattr(PythonQt.QtGui.QWidget, "echopy_object_name")

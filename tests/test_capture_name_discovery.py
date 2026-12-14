@@ -42,7 +42,9 @@ def test_namespace_when_class_dir_omits_members_then_keeps_descriptors_without_c
 
 
 @pytest.mark.parametrize("failing", ["__dir__", "__dict__"])
-def test_namespace_when_one_name_source_fails_then_keeps_other_source_and_error(failing):
+def test_namespace_when_one_name_source_fails_then_keeps_other_source_and_error(
+    failing,
+):
     class Owned:
         visible = 7
 

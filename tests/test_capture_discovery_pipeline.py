@@ -42,8 +42,14 @@ def test_pipeline_when_registered_namespace_has_hidden_names_then_keeps_complete
     tree = ast.parse((merged / "PythonQt/QtOwnedPipeline.pyi").read_text())
     cls = next(node for node in tree.body if isinstance(node, ast.ClassDef))
     assert cls.name == "Hidden"
-    assert ast.get_docstring(cls) == Hidden.__doc__ + "\n\nNative bases: object\n\nCaptured native MRO: Hidden, object"
-    methods = {node.name: node for node in cls.body if isinstance(node, ast.FunctionDef)}
+    assert (
+        ast.get_docstring(cls)
+        == Hidden.__doc__
+        + "\n\nNative bases: object\n\nCaptured native MRO: Hidden, object"
+    )
+    methods = {
+        node.name: node for node in cls.body if isinstance(node, ast.FunctionDef)
+    }
     assert ast.literal_eval(methods["__init__"].args.defaults[0]) == 7
     assert ast.literal_eval(methods["operation"].args.defaults[0]) == 3
     assert ast.get_docstring(methods["operation"]) == Hidden.operation.__doc__

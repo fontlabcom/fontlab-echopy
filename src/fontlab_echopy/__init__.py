@@ -4,6 +4,7 @@
 Inside FontLab, exported native objects retain their identity. Outside FontLab,
 modules can be inspected, but operations raise NativeUnavailable.
 """
+
 import sys
 from pathlib import Path
 from importlib import import_module
@@ -18,14 +19,19 @@ if Path(__file__).with_name("FL.py").exists():
 
 # Issue 201: Echopy shims only the native bindings. These generated packages moved.
 MOVED = {
-    **dict.fromkeys(("GlyphsApp", "vanilla", "AppKit", "Cocoa", "Foundation", "objc"), "fontlab-glyport"),
+    **dict.fromkeys(
+        ("GlyphsApp", "vanilla", "AppKit", "Cocoa", "Foundation", "objc"),
+        "fontlab-glyport",
+    ),
     "fontlabapp_shim": "fontlab-fontlabapp",
     "aidus_code_tools": "fontlab-aidus-code",
 }
 
 
 def _moved_error(name: str) -> ImportError:
-    return ImportError(f"fontlab_echopy.{name} moved out of Echopy; it now belongs to {MOVED[name]}.")
+    return ImportError(
+        f"fontlab_echopy.{name} moved out of Echopy; it now belongs to {MOVED[name]}."
+    )
 
 
 class _MovedFinder:
@@ -40,7 +46,9 @@ class _MovedFinder:
 
 
 # A reload defines a new class; drop the old finder so only one stays registered.
-sys.meta_path[:] = [f for f in sys.meta_path if getattr(f, "__name__", "") != "_MovedFinder"]
+sys.meta_path[:] = [
+    f for f in sys.meta_path if getattr(f, "__name__", "") != "_MovedFinder"
+]
 sys.meta_path.insert(0, _MovedFinder)
 
 

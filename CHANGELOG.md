@@ -5,13 +5,19 @@ this_file: CHANGELOG.md
 ## Unreleased
 
 - Documentation uses fly-january 0.4.0 or later (remote theme assets) and keeps MaterialX assets local.
+
 - The documentation now accepts fly-january 0.3.0 or later and locks the site build to 0.3.0.
 
 - Owner setup: configure the PyPI project `fontlab-echopy` with a GitHub trusted publisher for `fontlabcom/fontlab-echopy`, workflow `release.yml`, environment `pypi`.
+
 - The 9.1.9813 regeneration includes FL declarations in identities, provenance and reports (`ce09b51`).
+
 - The standalone merge preserves capture identity under the documented conditions; the README no longer needs a manual restore step (`3e3c7f5`).
+
 - Verified `fontlab_echopy/FL.py` and `FL.pyi` in both the wheel and sdist built from `200eeaa`.
+
 - Six C14 supplemental texts reach the packaged stubs and offline help (5070d4f, 4c48737, tests/test_installed_class_overlays.py).
+
 - Added the documentation index to the sdist inputs (6543b08). All 776 shipped source tests passed from the extracted archive.
 
 - Site now uses the fly-january 0.2.1 theme (chrome: fontlab).
@@ -62,7 +68,6 @@ main/CI, committed release/downloads, full consumers, owner recovery and
 installed/Windows/native behavior remain separate. No installer or native
 operation ran; the inherited broad Ruff baseline is not green. Earlier entries
 retain their dated scope.
-
 
 ## 2026-11-17 — Issue 257: Regenerated from a FontLab 9.1.9813 capture
 
@@ -143,14 +148,11 @@ Live evidence from the controller on FontLab 9.1.9812 (2026-11-16, font Lato): a
 
 Focused checks: `tests/test_api91.py` 48 passed in 1.06s, module coverage 99%; ruff clean. This agent did not run FontLab.
 
-
 ## 2026-11-15 — Shared installer source alignment
 
 Copied the reviewed shared installer exactly: dependency constraints and managed origins remain protected; inactive conditional dependencies are filtered before sibling execution in the resolver target Python. FontLab imports remain standard-library-only. Package identity, runtime APIs, dependency declarations, scripts, bundles and legal files are unchanged. The real source-archive check now includes the exact root installer; the prior omission was reproduced before the single allowlist addition.
 
 Focused checks: 6 passed in 3.23s. This qualifies the local source candidate only. Independent review, combined-main/full delivery gates, genuine release/downloads, installed provider closure and admitted FontLab/native workflows remain separate. No owner-folder installation or native operation ran.
-
-
 
 ## 2026-11-14 — Packaging source/main delivery qualified
 
@@ -341,7 +343,7 @@ Prepare append-only AGENTS guidance for separate task-owned graph HOME and stora
   folder; the link target is never written. A directory where a script file
   belongs is still refused.
 - Required packages are installed on every run. Packages that no package
-  index carries (the fontlab-* packages, pythonqtside) are installed from
+  index carries (the fontlab-\* packages, pythonqtside) are installed from
   checkouts beside this one through their own `install.vfpy`, once per run
   and safe against cycles. uv receives every other requirement, so version
   ranges, markers and extras are enforced. Without uv, sibling checkouts are
@@ -375,9 +377,9 @@ release, native installation or remote-delivery result is claimed.
 Independent review precedes guarded application. Later delivery status
 belongs in the external Issue 230 live ledger. Issue 123 remains paused.
 
----
-this_file: CHANGELOG.md
----
+______________________________________________________________________
+
+## this_file: CHANGELOG.md
 
 ## 2026-11-04 — Issue 123 capture discovery
 
@@ -394,6 +396,7 @@ this_file: CHANGELOG.md
 ## 2026-11-03 — install.vfpy fixes from runs inside FontLab 9
 
 Verified by installing all nine packages inside FontLab 9 (Python 3.11.6, arm64).
+
 - Dependencies with console scripts (glyphsLib, fontTools) failed: uv writes them to
   `site-packages/../../../bin`, which resolves through the venv link to the FontLab
   folder. `bin`, `share` and `include` there now link back into `.venv`.
@@ -435,6 +438,7 @@ uv is used only to add missing dependencies. It never replaces folders it does n
 Added `build.sh` (uv build into dist/), `publish.sh` (`uv publish`; refuses a dirty
 tree or an untagged HEAD) and `install.vfpy` (editable install into FontLab's venv
 from inside FontLab). Version stays hatch-vcs from `vX.Y.Z` tags.
+
 ## Echopy shims only native bindings (issue 201) -- 2026-11-03
 
 Removed the generated `GlyphsApp`, `vanilla`, `AppKit`, `Cocoa`, `Foundation`,
@@ -445,6 +449,7 @@ and fontlab-aidus-code. `fontlab_echopy.<name>` raises `ImportError` naming the
 home (`fontlab_echopy.MOVED`, tested). The native shims and their captured
 identities are unchanged. Stale PLAN, TODO and WORK notes were reduced to the
 current state; the full text is in git history.
+
 ## Complete namespace discovery source repair — 2026-11-02
 
 Restored useful legacy discovery responsibilities in maintained tooling: union
@@ -466,11 +471,10 @@ oracles remain unchanged. No actual capture, native/framework import/call, site
 or installation mutation. D29/D30 and full native/migration/promotion goals remain.
 Exact receipts live beside this isolated checkout in capture-discovery-20261102.
 
-
 ## Manager-state producer companion verified in source — 2026-11-02
 
 Ran the complete actual13-target shim CLI against sealed Glyport5e04d1168.
-Only GlyphsApp/_shim.json's catalogue digest/direct info_manager fingerprint
+Only GlyphsApp/\_shim.json's catalogue digest/direct info_manager fingerprint
 change. The exact class re-export already exposes inherited accessors/ranks,
 observation/cache/recovery/dealloc and the actual class font selector; duplicate
 stub bodies or generator changes are unnecessary. Every.py/.pyi and inherited
@@ -522,7 +526,7 @@ separate. No dependency change.
 
 ## Module value and annotation documentation contracts — 2026-11-02
 
-Forward writes to accepted native _echopy_* attributes and aliases, retaining
+Forward writes to accepted native _echopy_\* attributes and aliases, retaining
 three exact internal state fields and import bookkeeping. Preserve captured
 module attribute/constant/namespace docs in generation; apply top-level annotated
 value doc/type overlays without materializing offline values. Forty-four additive
@@ -532,11 +536,10 @@ Retained red27fail/12pass and focused133pass; existing assertions unchanged.
 Actual native/generated outputs and captures remain unchanged; no new native
 acceptance claim. Adjacent external stage retains exact commands and evidence.
 
-
 ## Complete-generation producer companion — 2026-11-02
 
 Regenerated all13source-derived targets against sealed Glyport5a54b4b68.
-Only GlyphsApp/_shim.json changes; direct class re-export declarations and all
+Only GlyphsApp/\_shim.json changes; direct class re-export declarations and all
 native/manual/legacy/enrichment payloads remain unchanged. No dependencies change.
 
 Owned fixtures supply four explicit invented banks and run real complete Chinese
@@ -554,7 +557,7 @@ remain separate gates.
 ## Connected local-manager producer companion — 2026-11-02
 
 Regenerated the 13 source-derived targets against reviewed Glyport29efa7f9.
-Only GlyphsApp/_shim.json changes: catalogue identity and direct manager-source
+Only GlyphsApp/\_shim.json changes: catalogue identity and direct manager-source
 fingerprint. Exact GSGlyphsInfo re-export declarations and all other generated,
 native, legacy, manual and enrichment payloads remain unchanged.
 
@@ -603,7 +606,7 @@ adjacent echopy-evidence/REPORT.md.
 ## Description producer provenance and real exports — 2026-11-02
 
 Regenerated the 13 source-derived targets against Glyport597f4ec and the reviewed
-App/Aidus siblings. Only GlyphsApp/_shim.json changes: glyph_info.py fingerprint
+App/Aidus siblings. Only GlyphsApp/\_shim.json changes: glyph_info.py fingerprint
 and capture digest. All exported entries, Python facades, sidecars, native capture,
 legacy and enrichment payloads remain byte-identical. No dependency/runtime code
 or declaration was manually changed.
@@ -619,11 +622,10 @@ These are source/export checks. Genuine matching committed archives, full ordina
 installed consumers, parent-aware glyph-info manager and native/original workflows
 remain separate requirements. No live/canonical, source-lock or generated-site action.
 
-
 ## Compound producer provenance and exported-state checks — 2026-11-02
 
 Regenerated the 13 source-derived shim targets through the existing CLI against
-the current reviewed producers. Only GlyphsApp/_shim.json changed: the glyph_info.py
+the current reviewed producers. Only GlyphsApp/\_shim.json changed: the glyph_info.py
 fingerprint and capture digest identify the real compound producer. All exported
 entries, Python facades, sidecars, native captures, legacy and enrichment data
 remain byte-identical. No runtime dependency or generated declaration changed.
@@ -635,20 +637,19 @@ ordinary producer fails 13 new cases while two single-record controls pass.
 Pinned Ruff and whitespace checks pass. These are source/export results; new
 committed archives, ordinary consumers and native workflows remain pending.
 
-
 ## Production checkpoint review repairs — 2026-11-02
 
 The Glyport review successor retains its raw GSGlyphInfo constructor after a
 rejected case override. Regenerated all13source-derived CLI targets after that
 rollback; the total14catalogues include the separately generated App shim.
-Only GlyphsApp/_shim.json changes, restoring the matching producer hash/digest.
+Only GlyphsApp/\_shim.json changes, restoring the matching producer hash/digest.
 All14catalogues equal the qualified parent and all non-catalogue runtime bytes
 stay unchanged. No generated declaration/facade was hand-edited.
 
 The first inventory attempt expected13total catalogues and stopped before CLI
 execution; its14catalogue preimages and runner remain retained. The corrected
 regeneration exits0. Exact command/environment, before/after hashes and log:
-production-checkpoint-20261102/repair-evidence/regeneration-after-rollback*.
+production-checkpoint-20261102/repair-evidence/regeneration-after-rollback\*.
 Full current source passes370/0skips in18.37s, exit0. No executable production
 module changed, so no new module-coverage claim is made. The full current source
 command is in production-checkpoint-20261102/repair-evidence/echopy-corrected-raw-
@@ -713,7 +714,7 @@ Historical command examples use `FONTLAB_SCRATCH` for the caller-selected extern
 workspace root; no private volume path is distributed.
 
 Regenerated all13source-derived targets against the reviewed Glyport parameter/
-Arabic-presentation candidate and Aidus integration. Only GlyphsApp/_shim.json
+Arabic-presentation candidate and Aidus integration. Only GlyphsApp/\_shim.json
 changed: its catalogue digest and two producer-source hashes. The exported
 catalogue declarations and all .py/.pyi facades remain byte-identical.
 
@@ -769,7 +770,7 @@ remain next; full native fidelity and existing owner holds remain open.
 
 ## Echopy merged helper conflict repaired and packaged — 2026-11-01
 
-Captured _echopy_unavailable reproduced RecursionError in an owned merged
+Captured \_echopy_unavailable reproduced RecursionError in an owned merged
 offline facade. It now joins seven prior explicit helper/state names in the
 whole-capture rejection check. Six new cases first failed; full source suite
 passes302with zero skips. Fresh wheel/sdist each pass222selected tests; older
@@ -784,7 +785,7 @@ whole-capture preflight. Native, downstream integration and publication remain o
 
 ## Echopy helper-name conflicts refused before writes — 2026-11-01
 
-Captured _bind reproduced a broken raw facade: the declaration replaced the
+Captured \_bind reproduced a broken raw facade: the declaration replaced the
 helper and final binding raised NativeUnavailable. Whole-capture generation now
 refuses seven explicit helper/state source names, including normalized spellings,
 across declarations and inventories. Class-member controls remain allowed.
@@ -800,7 +801,7 @@ Fresh artifact/native/generation acceptance remains open.
 Fresh pinned six-wheel cohort passes2436Examples tests with zero skips. Scriptmix
 passes4404, with56failures and6skips; failing identities exactly match the alias
 cohort. Both disposable consumer worktrees remain clean. All661installed files
-match wheels; only Echopy _runtime.py differs from the prior tuple. Dependency
+match wheels; only Echopy \_runtime.py differs from the prior tuple. Dependency
 versions remain identical. No new downstream failure was observed.
 
 Evidence: verification/issue-123/cohort-deletion-20261101.json. These source
@@ -952,6 +953,7 @@ access are checked; an unknown-descriptor control preserves the legacy fallback.
 is invoked. Ruff passes for both edited modules and the new test.
 
 Commands from this worktree (external evidence ../red.log and ../full-final.log):
+
 - rtk proxy env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $FONTLAB_SCRATCH/issue123/echopy-constructors-20261101/fontlab-echopy/.venv/bin/python -B -m pytest -q tests/test_method_bindings.py: before repair exit1 (4failed).
 - Same interpreter/environment, python -B -m pytest -q: exit0 (150passed).
 - rtk proxy ruff check --no-cache src/fontlab_echopy/tooling/capture.py src/fontlab_echopy/tooling/generate.py tests/test_method_bindings.py: exit0.
@@ -1033,7 +1035,6 @@ generated reference refresh, promotion and publication remain separate gates.
 
 Shims regenerated from glyport v1.0.1 and fontlab-aidus-code v0.2.1 (issue 106, lane C3).
 
-
 - Shims regenerated from glyport v1.0.1 (a81c6f5) and fontlab-aidus-code v0.2.1 (dbd2832): 15 files, no new modules, byte-identical across hash seeds, no local paths (5ce61bf, lane C3).
 
 ## v0.2.1 (2026-10-16)
@@ -1069,22 +1070,28 @@ Issue 106 release gate (X6):
 ## v0.2.3 (2026-10-16)
 
 - Shims regenerated from glyport v1.0.2 (0f85ada) and Aidus Code v0.2.1: new exports GlyphsApp MIXEDSTATE/OFFSTATE/ONSTATE/WOFF/WOFF2, AppKit/Cocoa/Foundation NSFloatingWindowLevel/NSNormalWindowLevel, objc.signature (11 files, no new modules; byte-identical regeneration).
- — issue 104 review fixes (R-L5-echopy)
+  — issue 104 review fixes (R-L5-echopy)
 
 - Glyport shims are generated from `FontLabSession.adapters()` (the runtime
   providers), adding `GlyphsApp.plugins`, `vanilla.dialogs` and the Qt-backed
   Cocoa/objc names (`IBOutlet`, `IBAction`, `lookUpClass`, drawing, menus).
+
 - `docnames` exports re-exported names listed in a shim's `__all__`.
+
 - `generate` records the capture identity; `merge` carries it into provenance
   and removes a manifest that may describe another capture.
+
 - Identity derivation falls back to declaration collections when a capture has
   no `names` arrays.
+
 - Shim stubs bind every imported name once (RR-echopy): exports own their
   names, annotation-only types get private aliases, duplicate exports fail, and
   the typing header skips names a module exports (vanilla `List`).
+
 - RR2-echopy: every module-level binding kind (imports, classes, constants,
   functions, aliases, typing helpers) is reserved; type-only imports that would
   rebind one get a private alias, and repeated entry names fail generation.
+
 - `docs` extra declares Griffe for documentation builds (R046).
 
 ## 1.1.16 (2026-11-16)
@@ -1138,34 +1145,50 @@ Issue 106 release gate (X6):
 
 - Migrated code-shadow source, generators, extension inputs and RST documents
   with original licenses, source revision and file hashes.
+
 - Added hatch-vcs packaging for fontlab_echopy and canonical echopy aliases.
+
 - Replaced object proxies with native-identity-preserving namespace delegation.
+
 - Added complete native metadata capture, deterministic annotated generation,
   independent JSON enrichments and merged installable source.
+
 - Added checked PySide2 wheel extraction, official Qt5 class/member parsing,
   native-name intersection and explicit coverage/absence reports.
+
 - Added native-compatible extension helpers and explicit immutable-class status.
+
 - Added fixture, boundary, source compilation and native smoke checks.
 
 - Verified every captured namespace/class member declaration; 21 tests passed.
+
 - Verified deterministic regeneration and 1,434 original archive file hashes.
+
 - Built and clean-installed wheel and sdist; audited distribution contents.
+
 - Verified native constructors, argument conversion, return types, properties,
   class identity, extension helpers and complete present namespace coverage.
+
 - Fixed eager compatibility alias imports and checked cold native imports under
   FontLab's five-second execution deadline.
+
 - Reject automatic capture outside FontLab before replacing generated outputs.
+
 - Propagate host introspection deadlines; repair a recorded QOpenGLTexture.bind
   capture gap through bounded native re-inspection and regenerate source.
+
 - Separate complete canonical .pyi documentation from small runtime facades;
   native imports avoid compilation of large documentation sources. Offline
   operations still raise clearly. Verify public source resolution with Griffe.
 
 - Execute maintained extension patch bodies through a generated registry, with
   explicit installation and callable fallbacks for immutable native classes.
+
 - Preserve captured constructor, base and descriptor documentation alongside
   enrichment; correct manual examples against actual native members.
+
 - Preserve offline PythonQt.BoolResult class identity on child-module imports.
+
 - Verify a fresh uninterrupted capture in FontLab without nested inspection gaps.
 
 ## v0.2.0 publication verified
@@ -1209,10 +1232,11 @@ Python files with old/new converters: zero changes. This does not cover original
 capture signature fields or a fresh host. Current generated bytes are unchanged.
 
 Commands through rtk proxy, candidate cwd unless noted:
+
 - env UV_CACHE_DIR=$FONTLAB_SCRATCH/uv-cache TMPDIR=$FONTLAB_SCRATCH/tmp UV_PYTHON=/opt/homebrew/bin/python3.11 PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=../fontlab-fontlabapp/src ./test.sh: baseline/final exit0.
 - .venv/bin/python -m pytest -q tests/test_quoted_signatures.py with bytecode/autoload disabled: red exit1, initial repaired25passed exit0.
 - uv run --with pytest-cov --extra test python -m pytest -p pytest_cov -q tests/test_quoted_signatures.py tests/test_positional_signatures.py tests/test_pipeline.py --cov=fontlab_echopy.tooling.signatures --cov-branch --cov-report=term-missing with same bytecode/autoload/external-cache environment: exit0,42passed.
-Evidence: external issue123/echopy-quoted-defaults-20261101/.
+  Evidence: external issue123/echopy-quoted-defaults-20261101/.
 
 Wait, but: no native capture, binding acceptance, canonical promotion or docs
 publication follows from generator tests or retained-data reconversion.
@@ -1231,11 +1255,7 @@ overload docs. Initial6cases failed; first implementation exposed the dunder-nam
 normalizer; an additional ambiguous-doc control failed before explicit variadic
 handling. Failed receipts retained under external issue123/echopy-constructors-20261101.
 
-Prepared-environment final command: `rtk proxy sh -c 'PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
-COVERAGE_FILE=$FONTLAB_SCRATCH/issue123/echopy-constructors-20261101/module.coverage
-.venv/bin/python -B -m pytest -q -p pytest_cov --cov=fontlab_echopy.tooling.generate
---cov-branch --cov-report=term-missing
---cov-report=json:$FONTLAB_SCRATCH/issue123/echopy-constructors-20261101/coverage.json'`
+Prepared-environment final command: `rtk proxy sh -c 'PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 COVERAGE_FILE=$FONTLAB_SCRATCH/issue123/echopy-constructors-20261101/module.coverage .venv/bin/python -B -m pytest -q -p pytest_cov --cov=fontlab_echopy.tooling.generate --cov-branch --cov-report=term-missing --cov-report=json:$FONTLAB_SCRATCH/issue123/echopy-constructors-20261101/coverage.json'`
 exit0:145passed; generation module96%combined coverage, no exclusions. Producer
 checks included, using retained producer paths and genuine App159 wheel. Earlier
 no-project runs lacked installed Echopy for subprocesses, and first project run
@@ -1261,7 +1281,6 @@ No native FontLab operation was run.
 
 Added the product-specific light ProperDocs/MaterialX source/generated site and every-main source/output qualification workflow without private Pages operations. Runtime products and native acceptance are unchanged.
 
-
 ## 2026-11-07 — Exact frontend notices and English search assets
 
 Added exact upstream frontend notices and source-map provenance for the existing MaterialX 10.1.8 payload. Explicit English configuration and a small build hook reject language, corpus, reference, asset-set or hash drift before omitting the 35 unused language helpers. All nine retained core assets, original product legal files, guides, catalogue rows, media, runtime and dependency/build locks are preserved.
@@ -1271,13 +1290,11 @@ The strict site build and all 35 documentation tests pass. The complete new hook
 Private Pages configuration, grants, requests and publication remain owner-held; this source follow-up adds none.
 No product release or installation is claimed. Prior ordinary artifacts remain bound to their recorded revisions; a later Git revision changes genuine hatch-vcs metadata. Full current source archives include these documentation additions; no unchanged-sdist or whole-wheel identity is asserted. Native acceptance and owner installation remain separate.
 
-
 ## 2026-11-07 — installed icon path-tuple inventory refinement
 
 The current HTML/CSS contains 45 distinct ordered SVG path tuples. A complete scan of the four installed MaterialX icon families finds 43 exact installed matches and two unmatched Lucide tuples, refining the earlier known-candidate inventory. The additional installed match is the Font Awesome version caret-down. Its existing CSS header and full notice retain Font Awesome Free 7.1.0, Fonticons and CC-BY-4.0 icon attribution. The official NPM caret SVG has different raw path bytes; no unmodified-primary SVG, whole-geometry or optimizer-recipe equivalence is claimed. The two unmatched Lucide tuples retain their pinned SCSS source attribution.
 
 A new actual-output regression derives these counts and checks installed matches, unmatched CSS references and the caret header. It fails against the prior 42 count and passes with the corrected metadata. All 36 current documentation tests pass; full strict and independent exact-lock builds match every output byte and mode. Only the legal paragraph, corresponding inventory and legal search row change in the site. Runtime, packaging, generators, vendor assets, full notices, existing guidance and the Fly search fix remain exact. Fresh browser verification and independent review are recorded separately. No private Pages operation, delivery, installed-product upgrade or native acceptance is claimed.
-
 
 ## 2026-11-07 — Release-note attribution correction
 

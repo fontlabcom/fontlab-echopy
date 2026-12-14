@@ -9,10 +9,10 @@ Release: https://github.com/fontlabcom/fontlab-echopy/releases/tag/v0.2.0
 Code commit: `8ffaebebe5326d50b5802040e52054f425fbdb8f`. The annotated tag is unchanged; this document is
 completion evidence added after actual publication.
 
-| Asset | SHA256 |
-| --- | --- |
+| Asset                                                                                                                                                | SHA256                                                             |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | [fontlab_echopy-0.2.0-py3-none-any.whl](https://github.com/fontlabcom/fontlab-echopy/releases/download/v0.2.0/fontlab_echopy-0.2.0-py3-none-any.whl) | `43ec8d0831eb3c44cc377bf4ba70b26f6eca7706559e8545dbca4c2762d8a100` |
-| [fontlab_echopy-0.2.0.tar.gz](https://github.com/fontlabcom/fontlab-echopy/releases/download/v0.2.0/fontlab_echopy-0.2.0.tar.gz) | `096a09fba341d8eaab11657c3e9f917a383beb192193b6d1d8d25391fdce96da` |
+| [fontlab_echopy-0.2.0.tar.gz](https://github.com/fontlabcom/fontlab-echopy/releases/download/v0.2.0/fontlab_echopy-0.2.0.tar.gz)                     | `096a09fba341d8eaab11657c3e9f917a383beb192193b6d1d8d25391fdce96da` |
 
 Published checksum asset: https://github.com/fontlabcom/fontlab-echopy/releases/download/v0.2.0/SHA256SUMS
 

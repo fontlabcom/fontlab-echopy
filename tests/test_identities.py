@@ -72,7 +72,9 @@ def _package(tmp_path, capture=CAPTURE, extensions=("fontlab.Node.helper",)):
         },
     }
     (package / "_provenance.json").write_text(json.dumps(provenance))
-    registry = "".join(f"    {name!r}: _extension_{i},\n" for i, name in enumerate(extensions))
+    registry = "".join(
+        f"    {name!r}: _extension_{i},\n" for i, name in enumerate(extensions)
+    )
     (package / "_patch_extensions.py").write_text(
         "def _extension_0(self): ...\nEXTENSIONS = {\n" + registry + "}\n"
     )
@@ -98,7 +100,9 @@ def test_derive_when_names_are_sanitized_then_native_spellings_map_every_identit
     node = manifest["scopes"]["fontlab"]["classes"]["Node"]
     assert node["members"] == ["None", "_private", "raise", "x"]
     assert node["constructors"] == ["__init__"]
-    assert manifest["capture_sha256"] == hashlib.sha256(capture.read_bytes()).hexdigest()
+    assert (
+        manifest["capture_sha256"] == hashlib.sha256(capture.read_bytes()).hexdigest()
+    )
     assert manifest["maintained_extensions"] == ["fontlab.Node.helper"]
     assert manifest["scopes"]["fontlabpr"] == {
         "available": False,
@@ -181,16 +185,33 @@ def test_generate_and_merge_when_capture_changes_then_manifest_never_stale(tmp_p
     capture_a.write_text(json.dumps(CAPTURE))
     capture_b_data = json.loads(json.dumps(CAPTURE))
     capture_b_data["modules"]["fontlab"]["namespace"]["names"].append("extra")
-    capture_b_data["modules"]["fontlab"]["namespace"]["functions"].append({"name": "extra"})
+    capture_b_data["modules"]["fontlab"]["namespace"]["functions"].append(
+        {"name": "extra"}
+    )
     capture_b = tmp_path / "b.json"
     capture_b.write_text(json.dumps(capture_b_data))
     raw, output = tmp_path / "raw", tmp_path / "merged"
-    main(["pipeline", "--capture", str(capture_a), "--raw", str(raw), "--output", str(output)])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(capture_a),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+        ]
+    )
     main(["generate", str(capture_b), str(raw)])
     main(["merge", str(raw), str(output)])
-    assert not (output / MANIFEST).exists(), "merge left a manifest from another capture"
+    assert not (output / MANIFEST).exists(), (
+        "merge left a manifest from another capture"
+    )
     provenance = json.loads((output / "_provenance.json").read_text())
-    assert provenance["capture_identity"]["sha256"] == hashlib.sha256(capture_b.read_bytes()).hexdigest()
+    assert (
+        provenance["capture_identity"]["sha256"]
+        == hashlib.sha256(capture_b.read_bytes()).hexdigest()
+    )
     main(["identities", str(capture_b), str(output)])
     with pytest.raises(ValueError, match="not the generation input"):
         verify_identities(capture_a, output)
@@ -199,12 +220,27 @@ def test_generate_and_merge_when_capture_changes_then_manifest_never_stale(tmp_p
 
 def test_derive_when_capture_lacks_names_arrays_then_declarations_supply_them(tmp_path):
     """R-L5 P2: legacy-style captures without `names` must not lose identities."""
-    legacy = {"schema": 1, "modules": {"fontlab": {"available": True, "namespace": {
-        "classes": [{"name": "Node", "methods": [{"name": "move"}, {"name": "raise"}],
-                     "attributes": [{"name": "x"}], "constructors": [{"name": "__init__"}]}],
-        "functions": [{"name": "get_value"}],
-        "attributes": [{"name": "VERSION"}],
-    }, "subpackages": {}}}}
+    legacy = {
+        "schema": 1,
+        "modules": {
+            "fontlab": {
+                "available": True,
+                "namespace": {
+                    "classes": [
+                        {
+                            "name": "Node",
+                            "methods": [{"name": "move"}, {"name": "raise"}],
+                            "attributes": [{"name": "x"}],
+                            "constructors": [{"name": "__init__"}],
+                        }
+                    ],
+                    "functions": [{"name": "get_value"}],
+                    "attributes": [{"name": "VERSION"}],
+                },
+                "subpackages": {},
+            }
+        },
+    }
     capture, package = _package(tmp_path, legacy)
     manifest = derive_identities(capture, package)
     scope = manifest["scopes"]["fontlab"]
@@ -218,7 +254,17 @@ def test_pipeline_when_module_retained_then_old_rows_kept_and_tampering_fails(tm
     first = tmp_path / "a.json"
     first.write_text(json.dumps(CAPTURE))
     raw, output = tmp_path / "raw", tmp_path / "merged"
-    main(["pipeline", "--capture", str(first), "--raw", str(raw), "--output", str(output)])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(first),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+        ]
+    )
     old_raw = (raw / "fontlab.py").read_bytes()
     old_row = json.loads((output / MANIFEST).read_text())["scopes"]["fontlab"]
     newer = json.loads(json.dumps(CAPTURE))
@@ -227,12 +273,27 @@ def test_pipeline_when_module_retained_then_old_rows_kept_and_tampering_fails(tm
     newer["modules"]["fontlabpr"] = {"available": True, "namespace": {"names": []}}
     second = tmp_path / "b.json"
     second.write_text(json.dumps(newer))
-    main(["pipeline", "--capture", str(second), "--raw", str(raw), "--output", str(output),
-          "--retain", "fontlab"])
-    assert (raw / "fontlab.py").read_bytes() == old_raw, "retained raw module was regenerated"
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(second),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+            "--retain",
+            "fontlab",
+        ]
+    )
+    assert (raw / "fontlab.py").read_bytes() == old_raw, (
+        "retained raw module was regenerated"
+    )
     manifest = verify_identities(second, output)
     assert manifest["scopes"]["fontlab"] == old_row
-    assert manifest["scopes"]["fontlabpr"]["available"] is True, "other modules use the new capture"
+    assert manifest["scopes"]["fontlabpr"]["available"] is True, (
+        "other modules use the new capture"
+    )
     old_sha = hashlib.sha256(first.read_bytes()).hexdigest()
     assert manifest["retained_scopes"]["fontlab"]["capture_sha256"] == old_sha
     coverage = json.loads((raw / "coverage.json").read_text())
@@ -248,13 +309,34 @@ def test_verify_when_native_scope_tampered_with_module_retained_then_fails(tmp_p
     first = tmp_path / "a.json"
     first.write_text(json.dumps(CAPTURE))
     raw, output = tmp_path / "raw", tmp_path / "merged"
-    main(["pipeline", "--capture", str(first), "--raw", str(raw), "--output", str(output)])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(first),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+        ]
+    )
     newer = json.loads(json.dumps(CAPTURE))
     newer["modules"]["fontlabpr"] = {"available": True, "namespace": {"names": []}}
     second = tmp_path / "b.json"
     second.write_text(json.dumps(newer))
-    main(["pipeline", "--capture", str(second), "--raw", str(raw), "--output", str(output),
-          "--retain", "fontlab"])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(second),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+            "--retain",
+            "fontlab",
+        ]
+    )
     verify_identities(second, output)
     manifest = json.loads((output / MANIFEST).read_text())
     manifest["scopes"]["fontlabpr"]["available"] = False
@@ -266,7 +348,10 @@ def test_verify_when_native_scope_tampered_with_module_retained_then_fails(tmp_p
 @pytest.mark.parametrize(
     ("extra", "message"),
     [
-        (["--retain", "PythonQt", "--qt-cache", "cache"], "cannot be combined with --qt-cache"),
+        (
+            ["--retain", "PythonQt", "--qt-cache", "cache"],
+            "cannot be combined with --qt-cache",
+        ),
         (["--retain", "PythonQt.private"], "top-level module names"),
         (["--retain", "nosuch"], "no earlier coverage"),
     ],
@@ -278,10 +363,30 @@ def test_pipeline_when_retain_invalid_then_argument_error_and_nothing_written(
     first = tmp_path / "a.json"
     first.write_text(json.dumps(CAPTURE))
     raw, output = tmp_path / "raw", tmp_path / "merged"
-    main(["pipeline", "--capture", str(first), "--raw", str(raw), "--output", str(output)])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(first),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+        ]
+    )
     with pytest.raises(SystemExit):
-        main(["pipeline", "--capture", str(first), "--raw", str(raw), "--output", str(output),
-              *[str(tmp_path / x) if x == "cache" else x for x in extra]])
+        main(
+            [
+                "pipeline",
+                "--capture",
+                str(first),
+                "--raw",
+                str(raw),
+                "--output",
+                str(output),
+                *[str(tmp_path / x) if x == "cache" else x for x in extra],
+            ]
+        )
     assert message in capsys.readouterr().err
     assert not (output / "_retained_identities.json").exists()
 
@@ -291,15 +396,32 @@ def test_merge_when_extension_registry_changes_then_manifest_is_dropped(tmp_path
     capture = tmp_path / "capture.json"
     capture.write_text(json.dumps(CAPTURE))
     raw, output = tmp_path / "raw", tmp_path / "merged"
-    main(["pipeline", "--capture", str(capture), "--raw", str(raw), "--output", str(output)])
+    main(
+        [
+            "pipeline",
+            "--capture",
+            str(capture),
+            "--raw",
+            str(raw),
+            "--output",
+            str(output),
+        ]
+    )
     assert (output / MANIFEST).exists(), "pipeline should write the manifest"
     main(["merge", str(raw), str(output)])
     assert (output / MANIFEST).exists(), "an unchanged re-merge must keep the manifest"
     overlay = tmp_path / "overlay.json"
-    overlay.write_text(json.dumps({"fontlab.Node": {"extensions": [
-        "def helper(self) -> int:\n    return 1"]}}))
+    overlay.write_text(
+        json.dumps(
+            {"fontlab.Node": {"extensions": ["def helper(self) -> int:\n    return 1"]}}
+        )
+    )
     main(["merge", str(raw), str(output), "--overlay", str(overlay)])
-    assert not (output / MANIFEST).exists(), "merge kept a manifest with an old extension registry"
+    assert not (output / MANIFEST).exists(), (
+        "merge kept a manifest with an old extension registry"
+    )
     main(["identities", str(capture), str(output)])
-    assert json.loads((output / MANIFEST).read_text())["maintained_extensions"] == ["fontlab.Node.helper"]
+    assert json.loads((output / MANIFEST).read_text())["maintained_extensions"] == [
+        "fontlab.Node.helper"
+    ]
     verify_identities(capture, output)

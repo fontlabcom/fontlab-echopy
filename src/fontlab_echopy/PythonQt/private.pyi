@@ -1,13 +1,14 @@
 # this_file: src/fontlab_echopy/PythonQt/private.pyi
 # Generated from native metadata and independent enrichment inputs.
 """Native API for PythonQt.private."""
+
 from __future__ import annotations
 from typing import Any
 
 class ActionAddNodes:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -580,7 +581,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -607,7 +608,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -1135,7 +1138,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionAdjustMetrics:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -1708,7 +1711,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -1735,7 +1738,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -2263,7 +2268,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionBase:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -2836,7 +2841,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -2863,7 +2868,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -3391,7 +3398,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionBlur:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -3964,7 +3971,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -3991,7 +3998,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -4519,7 +4528,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionBold:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -5092,7 +5101,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -5119,7 +5128,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -5647,7 +5658,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionContour:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -6220,7 +6231,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -6247,7 +6258,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -6775,7 +6788,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionConvertNodes:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -7348,7 +7361,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -7375,7 +7388,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -7903,7 +7918,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionDetect:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -8476,7 +8491,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -8503,7 +8518,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -9031,7 +9048,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionDirection:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -9604,7 +9621,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -9631,7 +9648,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -10159,7 +10178,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionDisconnect:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -10732,7 +10751,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -10759,7 +10778,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -11287,7 +11308,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionEngraving:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -11860,7 +11881,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -11887,7 +11908,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -12415,7 +12438,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionExtremes:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -12988,7 +13011,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -13015,7 +13038,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -13543,7 +13568,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionExtrude:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -14116,7 +14141,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -14143,7 +14168,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -14671,7 +14698,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionFontAudit:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -15244,7 +15271,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -15271,7 +15298,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -15799,7 +15828,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionHeight:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -16372,7 +16401,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -16399,7 +16428,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -16927,7 +16958,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionLocation:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -17500,7 +17531,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -17527,7 +17558,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -18055,7 +18088,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionLockMetrics:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -18628,7 +18661,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -18655,7 +18688,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -19183,7 +19218,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionNonSpacing:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -19756,7 +19791,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -19783,7 +19818,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -20311,7 +20348,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionOblique:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -20884,7 +20921,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -20911,7 +20948,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -21439,7 +21478,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionOutline:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -22012,7 +22051,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -22039,7 +22078,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -22567,7 +22608,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionParameter:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -23140,7 +23181,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -23167,7 +23208,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -23695,7 +23738,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionPerspective:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -24268,7 +24311,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -24295,7 +24338,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -24823,7 +24868,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionPowerGuides:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -25396,7 +25441,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -25423,7 +25468,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -25951,7 +25998,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRemoveAnchors:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -26524,7 +26571,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -26551,7 +26598,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -27079,7 +27128,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRemoveContent:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -27652,7 +27701,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -27679,7 +27728,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -28207,7 +28258,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRemoveCorners:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -28780,7 +28831,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -28807,7 +28858,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -29335,7 +29388,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRemoveGuides:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -29908,7 +29961,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -29935,7 +29988,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -30463,7 +30518,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRemoveHints:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -31036,7 +31091,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -31063,7 +31118,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -31591,7 +31648,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionRotate:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -32164,7 +32221,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -32191,7 +32248,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -32719,7 +32778,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionScale:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -33292,7 +33351,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -33319,7 +33378,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -33847,7 +33908,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionScribble:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -34420,7 +34481,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -34447,7 +34508,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -34975,7 +35038,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionSetMetrics:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -35548,7 +35611,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -35575,7 +35638,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -36103,7 +36168,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionSetWidth:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -36676,7 +36741,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -36703,7 +36768,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -37231,7 +37298,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionShadow:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -37804,7 +37871,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -37831,7 +37898,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -38359,7 +38428,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionShift:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -38932,7 +39001,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -38959,7 +39028,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -39487,7 +39558,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionSlant:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -40060,7 +40131,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -40087,7 +40158,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -40615,7 +40688,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionStems:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -41188,7 +41261,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -41215,7 +41288,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -41743,7 +41818,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionSyncMetrics:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -42316,7 +42391,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -42343,7 +42418,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -42871,7 +42948,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionTTHReset:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -43444,7 +43521,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -43471,7 +43548,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -43999,7 +44078,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionTth:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -44572,7 +44651,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -44599,7 +44678,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -45127,7 +45208,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionWarp:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -45700,7 +45781,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -45727,7 +45808,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -46255,7 +46338,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ActionWidth:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -46828,7 +46911,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -46855,7 +46938,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -47383,7 +47468,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class AuditPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -47960,7 +48045,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -47987,7 +48072,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -48503,7 +48590,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class Balloon:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -49076,7 +49163,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -49103,7 +49190,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -49615,7 +49704,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class BrowserGlyphListFrame:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -50188,7 +50277,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -50215,7 +50304,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -50731,7 +50822,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class BrushProperties:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -51308,7 +51399,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -51335,7 +51426,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -51855,7 +51948,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CIconView:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -52456,7 +52549,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -52483,7 +52576,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -53007,7 +53102,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CIconViewWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -53632,7 +53727,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -53659,7 +53754,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -54211,7 +54308,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CellChart:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -54804,7 +54901,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -54831,7 +54928,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -55391,7 +55490,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CellChartScrollBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -55980,7 +56079,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def rangeChanged(self, *args: Any, **kwargs: Any) -> Any:
@@ -56011,7 +56110,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -56630,7 +56731,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ChatPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -57203,7 +57304,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -57230,7 +57331,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -57742,7 +57845,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ClassesPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -58343,7 +58446,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -58370,7 +58473,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -58886,7 +58991,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CloseButton:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -59503,7 +59608,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -59534,7 +59639,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -60109,7 +60216,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class CodeEditor:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -60858,7 +60965,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -60893,7 +61000,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -61689,7 +61798,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ColorPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -62262,7 +62371,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -62289,7 +62398,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -62821,7 +62932,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ColorPickerButton:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -63410,7 +63521,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -63437,7 +63548,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -63997,7 +64110,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ColorPickerItem:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -64586,7 +64699,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -64613,7 +64726,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -65181,7 +65296,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ColorPickerPopup:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -65794,7 +65909,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -65829,7 +65944,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -66374,7 +66491,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DisplayWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -66947,7 +67064,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -66974,7 +67091,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -67491,7 +67610,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgActions:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -68096,7 +68215,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -68131,7 +68250,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -68680,7 +68801,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgAuditSelector:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -69285,7 +69406,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -69320,7 +69441,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -69857,7 +69980,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgBrushes:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -70462,7 +70585,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -70497,7 +70620,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -71042,7 +71167,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgChooseGlyph:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -71651,7 +71776,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -71686,7 +71811,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -72223,7 +72350,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgCreateInstance:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -72796,7 +72923,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -72823,7 +72950,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -73339,7 +73468,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgLayers:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -73944,7 +74073,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -73979,7 +74108,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -74520,7 +74651,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgLocation:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -75125,7 +75256,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -75160,7 +75291,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -75713,7 +75846,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgMeasureSelector:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -76318,7 +76451,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -76353,7 +76486,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -76894,7 +77029,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgMetricsTexts:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -77499,7 +77634,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -77534,7 +77669,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -78079,7 +78216,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgNameGlyph:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -78704,7 +78841,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -78739,7 +78876,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -79280,7 +79419,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgNote:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -79897,7 +80036,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -79932,7 +80071,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -80477,7 +80618,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgPickGlyph:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -81094,7 +81235,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -81129,7 +81270,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -81666,7 +81809,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgProfiles:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -82271,7 +82414,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -82306,7 +82449,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -82843,7 +82988,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class DlgTags:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -83460,7 +83605,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -83495,7 +83640,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -84036,7 +84183,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class EditingLayersPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -84609,7 +84756,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -84636,7 +84783,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -85160,7 +85309,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class EncodingsToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -85753,7 +85902,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -85780,7 +85929,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -86304,7 +86455,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FeaturesPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -86909,7 +87060,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -86936,7 +87087,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -87456,7 +87609,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FilterEmpty:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -88029,7 +88182,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -88056,7 +88209,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -88568,7 +88723,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FilterImageBlur:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -89141,7 +89296,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -89168,7 +89323,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -89684,7 +89841,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FilterPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -90257,7 +90414,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -90284,7 +90441,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -90796,7 +90955,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FilterRemoveBackground:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -91369,7 +91528,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -91396,7 +91555,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -91916,7 +92077,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FilterThreshold:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -92489,7 +92650,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -92516,7 +92677,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -93036,7 +93199,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontBrowser:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -93609,7 +93772,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -93636,7 +93799,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -94148,7 +94313,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontCellChart:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -94761,7 +94926,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -94792,7 +94957,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -95498,7 +95665,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontInfoPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -96075,7 +96242,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -96102,7 +96269,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -96618,7 +96787,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontPreviewWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -97271,7 +97440,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -97298,7 +97467,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -97962,7 +98133,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -98535,7 +98706,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -98562,7 +98733,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -99078,7 +99251,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontWindow:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -99280,7 +99453,15 @@ Native bases: PythonQtInstanceWrapper"""
         """X.doPaste(ignore_destination, paste_glyphs)"""
         ...
 
-    def doPasteObjects(self, objects: Any, selection: Any, ignore_destination: Any, upm: Any, package_id: Any, paste_glyphs: Any) -> Any:
+    def doPasteObjects(
+        self,
+        objects: Any,
+        selection: Any,
+        ignore_destination: Any,
+        upm: Any,
+        package_id: Any,
+        paste_glyphs: Any,
+    ) -> Any:
         """X.doPasteObjects(objects, selection, ignore_destination, upm, package_id, paste_glyphs)"""
         ...
 
@@ -99288,7 +99469,16 @@ Native bases: PythonQtInstanceWrapper"""
         """X.doPinchZoom(direction)"""
         ...
 
-    def doPlaceGlyphs(self, do_paste: Any, selection: Any, ignore_destination: Any, glyphs: Any, upm: Any, package_id: Any, place_glyphs: Any) -> Any:
+    def doPlaceGlyphs(
+        self,
+        do_paste: Any,
+        selection: Any,
+        ignore_destination: Any,
+        glyphs: Any,
+        upm: Any,
+        package_id: Any,
+        place_glyphs: Any,
+    ) -> Any:
         """X.doPlaceGlyphs(do_paste, selection, ignore_destination, glyphs, upm, package_id, place_glyphs)"""
         ...
 
@@ -99803,7 +99993,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -99830,7 +100020,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -100402,7 +100594,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -100975,7 +101167,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -101002,7 +101194,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -101522,7 +101716,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class FontsToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -102095,7 +102289,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -102122,7 +102316,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -102638,7 +102834,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class GalleryPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -103223,7 +103419,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -103250,7 +103446,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -103762,7 +103960,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class GlyphHeaderView:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -104132,7 +104330,9 @@ Native bases: PythonQtInstanceWrapper"""
         """X.hasMouseTracking() -> bool"""
         ...
 
-    def headerDataChanged(self, orientation: Any, logicalFirst: Any, logicalLast: Any) -> Any:
+    def headerDataChanged(
+        self, orientation: Any, logicalFirst: Any, logicalLast: Any
+    ) -> Any:
         """X.headerDataChanged(orientation, logicalFirst, logicalLast)"""
         ...
 
@@ -104535,7 +104735,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -104562,7 +104762,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -105689,7 +105891,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class GlyphPreviewWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -106274,7 +106476,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -106301,7 +106503,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -106813,7 +107017,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class GlyphToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -107386,7 +107590,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -107413,7 +107617,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -107933,7 +108139,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class HistoryPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -108518,7 +108724,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -108545,7 +108751,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -109057,7 +109265,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class InspectorGlyph:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -109654,7 +109862,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -109681,7 +109889,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -110201,7 +110411,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class InspectorGuide:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -110790,7 +111000,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -110817,7 +111027,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -111341,7 +111553,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class InspectorLayers:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -111954,7 +112166,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -111981,7 +112193,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -112505,7 +112719,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class InspectorNode:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -113098,7 +113312,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -113125,7 +113339,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -113649,7 +113865,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class KerningPairList:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -114610,7 +114826,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -114641,7 +114857,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItemWidget(item, column)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -115761,7 +115979,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class KerningPairPreview:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -116342,7 +116560,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -116369,7 +116587,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -116881,7 +117101,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class KerningPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -117506,7 +117726,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -117533,7 +117753,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -118057,7 +118279,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class KeystrokePreview:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -118630,7 +118852,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -118657,7 +118879,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -119169,7 +119393,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class LayersTree:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -120126,7 +120350,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -120157,7 +120381,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItemWidget(item, column)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -121257,7 +121483,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class LocationPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -121830,7 +122056,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -121857,7 +122083,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -122369,7 +122597,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class LookupVisualEditor:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -122954,7 +123182,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -122981,7 +123209,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -123497,7 +123727,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class LookupsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -124074,7 +124304,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -124101,7 +124331,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -124613,7 +124845,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class MainWindow:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -124783,7 +125015,9 @@ Native bases: PythonQtInstanceWrapper"""
         """X.contextMenuEvent(event)"""
         ...
 
-    def contourAction(self, package: Any, glyph: Any, layer: Any, actionCode: Any, parameter: Any) -> bool:
+    def contourAction(
+        self, package: Any, glyph: Any, layer: Any, actionCode: Any, parameter: Any
+    ) -> bool:
         """X.contourAction(package, glyph, layer, actionCode, parameter) -> bool"""
         ...
 
@@ -124923,7 +125157,16 @@ Native bases: PythonQtInstanceWrapper"""
         """X.doCompileFeatures(package)"""
         ...
 
-    def doCreateGlyphs(self, list: Any, create: Any, enforce_new_frame: Any, metrics_mode: Any, glyph_window: Any, arg5: flag, active_offset: Any) -> Any:
+    def doCreateGlyphs(
+        self,
+        list: Any,
+        create: Any,
+        enforce_new_frame: Any,
+        metrics_mode: Any,
+        glyph_window: Any,
+        arg5: flag,
+        active_offset: Any,
+    ) -> Any:
         """X.doCreateGlyphs(list, create, enforce_new_frame, metrics_mode, glyph_window, flag, active_offset)"""
         ...
 
@@ -124935,7 +125178,9 @@ Native bases: PythonQtInstanceWrapper"""
         """X.doError(s)"""
         ...
 
-    def doExportFont(self, arg0: fl_package, incoming_controls: Any, update_ui: Any) -> Any:
+    def doExportFont(
+        self, arg0: fl_package, incoming_controls: Any, update_ui: Any
+    ) -> Any:
         """X.doExportFont(fl_package, incoming_controls, update_ui)"""
         ...
 
@@ -125011,15 +125256,25 @@ Native bases: PythonQtInstanceWrapper"""
         """X.doRedo()"""
         ...
 
-    def doRequestContent(self, content: Any, symbol_index: Any, format_mode: Any) -> Any:
+    def doRequestContent(
+        self, content: Any, symbol_index: Any, format_mode: Any
+    ) -> Any:
         """X.doRequestContent(content, symbol_index, format_mode)"""
         ...
 
-    def doRequestSubContent(self, content: Any, symbol_offset: Any, format_mode: Any) -> Any:
+    def doRequestSubContent(
+        self, content: Any, symbol_offset: Any, format_mode: Any
+    ) -> Any:
         """X.doRequestSubContent(content, symbol_offset, format_mode)"""
         ...
 
-    def doRoundPackage(self, package: Any, changed_glyphs: Any, changed_glyph_names: Any, ignore_fg_data: Any) -> Any:
+    def doRoundPackage(
+        self,
+        package: Any,
+        changed_glyphs: Any,
+        changed_glyph_names: Any,
+        ignore_fg_data: Any,
+    ) -> Any:
         """X.doRoundPackage(package, changed_glyphs, changed_glyph_names, ignore_fg_data)"""
         ...
 
@@ -126270,7 +126525,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -126309,7 +126564,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeToolBarBreak(before)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -127151,7 +127408,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class MeasureHeaderView:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -127521,7 +127778,9 @@ Native bases: PythonQtInstanceWrapper"""
         """X.hasMouseTracking() -> bool"""
         ...
 
-    def headerDataChanged(self, orientation: Any, logicalFirst: Any, logicalLast: Any) -> Any:
+    def headerDataChanged(
+        self, orientation: Any, logicalFirst: Any, logicalLast: Any
+    ) -> Any:
         """X.headerDataChanged(orientation, logicalFirst, logicalLast)"""
         ...
 
@@ -127924,7 +128183,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -127951,7 +128210,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -129082,7 +129343,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class MeasurePanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -129655,7 +129916,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -129682,7 +129943,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -130194,7 +130457,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class MeasureWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -130767,7 +131030,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -130794,7 +131057,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -131314,7 +131579,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class MetricsDataPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -131891,7 +132156,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -131918,7 +132183,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -132434,7 +132701,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class OutputPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -133043,7 +133310,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -133070,7 +133337,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -133582,7 +133851,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PairsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -134179,7 +134448,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -134206,7 +134475,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -134730,7 +135001,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PanelTransform:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -135307,7 +135578,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -135334,7 +135605,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -135850,7 +136123,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PanelsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -136423,7 +136696,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -136450,7 +136723,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -136962,7 +137237,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PerspectiveWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -137535,7 +137810,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -137562,7 +137837,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -138078,7 +138355,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PinShapePopup:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -138655,7 +138932,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -138682,7 +138959,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -139198,7 +139477,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PinShapeWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -139775,7 +140054,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -139802,7 +140081,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -140314,7 +140595,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PinsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -140903,7 +141184,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -140930,7 +141211,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -141446,7 +141729,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PosPreviewWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -142023,7 +142306,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -142050,7 +142333,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -142562,7 +142847,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PreviewPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -143143,7 +143428,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -143170,7 +143455,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -143706,7 +143993,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ProgressWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -144279,7 +144566,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -144306,7 +144593,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -144846,7 +145135,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PythonConsolePane:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -145615,7 +145904,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -145650,7 +145939,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -146438,7 +146729,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PythonPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -147027,7 +147318,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -147054,7 +147345,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -147566,7 +147859,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class PythonQtConfigAPI:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -147740,7 +148033,7 @@ Native bases: PythonQtInstanceWrapper"""
 class PythonQtDebugAPI:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -147938,7 +148231,7 @@ Native bases: PythonQtInstanceWrapper"""
 class QComboBoxListView:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -148667,7 +148960,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def rectForIndex(self, index: Any) -> Any:
@@ -148698,7 +148991,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -149712,7 +150007,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QComboBoxPrivateContainer:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -150305,7 +150600,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -150332,7 +150627,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -150908,7 +151205,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QDesktopScreenWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -151481,7 +151778,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -151508,7 +151805,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -152020,172 +152319,172 @@ Native spelling: raise; access it through getattr on the native object."""
 class QObject:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper
+    Native bases: PythonQtInstanceWrapper
 
-Supplemental documentation:
-Qt 5 reference:
+    Supplemental documentation:
+    Qt 5 reference:
 
-## Detailed Description
+    ## Detailed Description
 
-QObject is the heart of the Qt [Object
-Model](https://doc.qt.io/archives/qt-5.15/object.html). The central feature in this
-model is a very powerful mechanism for seamless object communication called [signals and
-slots](https://doc.qt.io/archives/qt-5.15/signalsandslots.html). You can connect a
-signal to a slot with
-[connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)() and destroy the
-connection with
-[disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(). To avoid
-never ending notification loops you can temporarily block signals with
-[blockSignals](https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals)(). The
-protected functions
-[connectNotify](https://doc.qt.io/archives/qt-5.15/qobject.html#connectNotify)() and
-[disconnectNotify](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnectNotify)()
-make it possible to track connections.
+    QObject is the heart of the Qt [Object
+    Model](https://doc.qt.io/archives/qt-5.15/object.html). The central feature in this
+    model is a very powerful mechanism for seamless object communication called [signals and
+    slots](https://doc.qt.io/archives/qt-5.15/signalsandslots.html). You can connect a
+    signal to a slot with
+    [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)() and destroy the
+    connection with
+    [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(). To avoid
+    never ending notification loops you can temporarily block signals with
+    [blockSignals](https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals)(). The
+    protected functions
+    [connectNotify](https://doc.qt.io/archives/qt-5.15/qobject.html#connectNotify)() and
+    [disconnectNotify](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnectNotify)()
+    make it possible to track connections.
 
-QObjects organize themselves in [object
-trees](https://doc.qt.io/archives/qt-5.15/objecttrees.html). When you create a QObject
-with another object as parent, the object will automatically add itself to the parent's
-[children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)() list. The parent
-takes ownership of the object; i.e., it will automatically delete its children in its
-destructor. You can look for an object by name and optionally type using
-[findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)() or
-[findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)().
+    QObjects organize themselves in [object
+    trees](https://doc.qt.io/archives/qt-5.15/objecttrees.html). When you create a QObject
+    with another object as parent, the object will automatically add itself to the parent's
+    [children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)() list. The parent
+    takes ownership of the object; i.e., it will automatically delete its children in its
+    destructor. You can look for an object by name and optionally type using
+    [findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)() or
+    [findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)().
 
-Every object has an
-[objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop)() and its
-class name can be found via the corresponding
-[metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() (see
-[QMetaObject::className](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#className)()).
-You can determine whether the object's class inherits another class in the QObject
-inheritance hierarchy by using the
-[inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)() function.
+    Every object has an
+    [objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop)() and its
+    class name can be found via the corresponding
+    [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() (see
+    [QMetaObject::className](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#className)()).
+    You can determine whether the object's class inherits another class in the QObject
+    inheritance hierarchy by using the
+    [inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)() function.
 
-When an object is deleted, it emits a
-[destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)() signal. You can
-catch this signal to avoid dangling references to QObjects.
+    When an object is deleted, it emits a
+    [destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)() signal. You can
+    catch this signal to avoid dangling references to QObjects.
 
-QObjects can receive events through
-[event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)() and filter the events
-of other objects. See
-[installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)()
-and [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() for
-details. A convenience handler,
-[childEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#childEvent)(), can be
-reimplemented to catch child events.
+    QObjects can receive events through
+    [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)() and filter the events
+    of other objects. See
+    [installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)()
+    and [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() for
+    details. A convenience handler,
+    [childEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#childEvent)(), can be
+    reimplemented to catch child events.
 
-Last but not least, QObject provides the basic timer support in Qt; see
-[QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) for high-level support for
-timers.
+    Last but not least, QObject provides the basic timer support in Qt; see
+    [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) for high-level support for
+    timers.
 
-Notice that the [Q\\_OBJECT](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_OBJECT)
-macro is mandatory for any object that implements signals, slots or properties. You also
-need to run the [Meta Object Compiler](https://doc.qt.io/archives/qt-5.15/moc.html) on
-the source file. We strongly recommend the use of this macro in all subclasses of
-QObject regardless of whether or not they actually use signals, slots and properties,
-since failure to do so may lead certain functions to exhibit strange behavior.
+    Notice that the [Q\\_OBJECT](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_OBJECT)
+    macro is mandatory for any object that implements signals, slots or properties. You also
+    need to run the [Meta Object Compiler](https://doc.qt.io/archives/qt-5.15/moc.html) on
+    the source file. We strongly recommend the use of this macro in all subclasses of
+    QObject regardless of whether or not they actually use signals, slots and properties,
+    since failure to do so may lead certain functions to exhibit strange behavior.
 
-All Qt widgets inherit QObject. The convenience function
-[isWidgetType](https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType)() returns
-whether an object is actually a widget. It is much faster than
-[qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)\\<[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html)
-\\*\\>(*obj*) or
-*obj*-\\>[inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)("[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html)").
+    All Qt widgets inherit QObject. The convenience function
+    [isWidgetType](https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType)() returns
+    whether an object is actually a widget. It is much faster than
+    [qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)\\<[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html)
+    \\*\\>(*obj*) or
+    *obj*-\\>[inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)("[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html)").
 
-Some QObject functions, e.g.
-[children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)(), return a
-[QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef).
-[QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) is a
-typedef for [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<QObject \\*\\>.
+    Some QObject functions, e.g.
+    [children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)(), return a
+    [QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef).
+    [QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) is a
+    typedef for [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<QObject \\*\\>.
 
-### Thread Affinity
+    ### Thread Affinity
 
-A QObject instance is said to have a *thread affinity*, or that it *lives* in a certain
-thread. When a QObject receives a [queued
-signal](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) or a [posted
-event](https://doc.qt.io/archives/qt-5.15/eventsandfilters.html#sending-events), the
-slot or event handler will run in the thread that the object lives in.
+    A QObject instance is said to have a *thread affinity*, or that it *lives* in a certain
+    thread. When a QObject receives a [queued
+    signal](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) or a [posted
+    event](https://doc.qt.io/archives/qt-5.15/eventsandfilters.html#sending-events), the
+    slot or event handler will run in the thread that the object lives in.
 
-**Note:** If a QObject has no thread affinity (that is, if
-[thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() returns zero), or if
-it lives in a thread that has no running event loop, then it cannot receive queued
-signals or posted events.
+    **Note:** If a QObject has no thread affinity (that is, if
+    [thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() returns zero), or if
+    it lives in a thread that has no running event loop, then it cannot receive queued
+    signals or posted events.
 
-By default, a QObject lives in the thread in which it is created. An object's thread
-affinity can be queried using
-[thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() and changed using
-[moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)().
+    By default, a QObject lives in the thread in which it is created. An object's thread
+    affinity can be queried using
+    [thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() and changed using
+    [moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)().
 
-All QObjects must live in the same thread as their parent. Consequently:
+    All QObjects must live in the same thread as their parent. Consequently:
 
-- [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)() will fail if the two QObjects involved live in different threads.
-- When a QObject is moved to another thread, all its children will be automatically moved too.
-- [moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)() will fail if the QObject has a parent.
-- If QObjects are created within [QThread::run](https://doc.qt.io/archives/qt-5.15/qthread.html#run)(), they cannot become children of the [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) object because the [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) does not live in the thread that calls [QThread::run](https://doc.qt.io/archives/qt-5.15/qthread.html#run)().
+    - [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)() will fail if the two QObjects involved live in different threads.
+    - When a QObject is moved to another thread, all its children will be automatically moved too.
+    - [moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)() will fail if the QObject has a parent.
+    - If QObjects are created within [QThread::run](https://doc.qt.io/archives/qt-5.15/qthread.html#run)(), they cannot become children of the [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) object because the [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) does not live in the thread that calls [QThread::run](https://doc.qt.io/archives/qt-5.15/qthread.html#run)().
 
-**Note:** A QObject's member variables *do not* automatically become its children. The
-parent-child relationship must be set by either passing a pointer to the child's
-[constructor](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject), or by calling
-[setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)(). Without this
-step, the object's member variables will remain in the old thread when
-[moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)() is
-called.
+    **Note:** A QObject's member variables *do not* automatically become its children. The
+    parent-child relationship must be set by either passing a pointer to the child's
+    [constructor](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject), or by calling
+    [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)(). Without this
+    step, the object's member variables will remain in the old thread when
+    [moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)() is
+    called.
 
-### No Copy Constructor or Assignment Operator
+    ### No Copy Constructor or Assignment Operator
 
-QObject has neither a copy constructor nor an assignment operator. This is by design.
-Actually, they are declared, but in a `private` section with the macro
-[Q\\_DISABLE\\_COPY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_DISABLE_COPY)(). In
-fact, all Qt classes derived from QObject (direct or indirect) use this macro to declare
-their copy constructor and assignment operator to be private. The reasoning is found in
-the discussion on [Identity vs
-Value](https://doc.qt.io/archives/qt-5.15/object.html#identity-vs-value) on the Qt
-[Object Model](https://doc.qt.io/archives/qt-5.15/object.html) page.
+    QObject has neither a copy constructor nor an assignment operator. This is by design.
+    Actually, they are declared, but in a `private` section with the macro
+    [Q\\_DISABLE\\_COPY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_DISABLE_COPY)(). In
+    fact, all Qt classes derived from QObject (direct or indirect) use this macro to declare
+    their copy constructor and assignment operator to be private. The reasoning is found in
+    the discussion on [Identity vs
+    Value](https://doc.qt.io/archives/qt-5.15/object.html#identity-vs-value) on the Qt
+    [Object Model](https://doc.qt.io/archives/qt-5.15/object.html) page.
 
-The main consequence is that you should use pointers to QObject (or to your QObject
-subclass) where you might otherwise be tempted to use your QObject subclass as a value.
-For example, without a copy constructor, you can't use a subclass of QObject as the
-value to be stored in one of the container classes. You must store pointers.
+    The main consequence is that you should use pointers to QObject (or to your QObject
+    subclass) where you might otherwise be tempted to use your QObject subclass as a value.
+    For example, without a copy constructor, you can't use a subclass of QObject as the
+    value to be stored in one of the container classes. You must store pointers.
 
-### Auto-Connection
+    ### Auto-Connection
 
-Qt's meta-object system provides a mechanism to automatically connect signals and slots
-between QObject subclasses and their children. As long as objects are defined with
-suitable object names, and slots follow a simple naming convention, this connection can
-be performed at run-time by the
-[QMetaObject::connectSlotsByName](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#connectSlotsByName)()
-function.
+    Qt's meta-object system provides a mechanism to automatically connect signals and slots
+    between QObject subclasses and their children. As long as objects are defined with
+    suitable object names, and slots follow a simple naming convention, this connection can
+    be performed at run-time by the
+    [QMetaObject::connectSlotsByName](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#connectSlotsByName)()
+    function.
 
-[uic](https://doc.qt.io/archives/qt-5.15/uic.html) generates code that invokes this
-function to enable auto-connection to be performed between widgets on forms created with
-*Qt Designer*. More information about using auto-connection with *Qt Designer* is given
-in the [Using a Designer UI File in Your C\\+\\+
-Application](https://doc.qt.io/archives/qt-5.15/designer-using-a-ui-file.html) section
-of the *Qt Designer* manual.
+    [uic](https://doc.qt.io/archives/qt-5.15/uic.html) generates code that invokes this
+    function to enable auto-connection to be performed between widgets on forms created with
+    *Qt Designer*. More information about using auto-connection with *Qt Designer* is given
+    in the [Using a Designer UI File in Your C\\+\\+
+    Application](https://doc.qt.io/archives/qt-5.15/designer-using-a-ui-file.html) section
+    of the *Qt Designer* manual.
 
-### Dynamic Properties
+    ### Dynamic Properties
 
-From Qt 4.2, dynamic properties can be added to and removed from QObject instances at
-run-time. Dynamic properties do not need to be declared at compile-time, yet they
-provide the same advantages as static properties and are manipulated using the same API
-\\- using [property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)() to read
-them and [setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)() to
-write them.
+    From Qt 4.2, dynamic properties can be added to and removed from QObject instances at
+    run-time. Dynamic properties do not need to be declared at compile-time, yet they
+    provide the same advantages as static properties and are manipulated using the same API
+    \\- using [property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)() to read
+    them and [setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)() to
+    write them.
 
-From Qt 4.3, dynamic properties are supported by [Qt
-Designer](https://doc.qt.io/archives/qt-5.15/designer-widget-mode.html#the-property-editor),
-and both standard Qt widgets and user-created forms can be given dynamic properties.
+    From Qt 4.3, dynamic properties are supported by [Qt
+    Designer](https://doc.qt.io/archives/qt-5.15/designer-widget-mode.html#the-property-editor),
+    and both standard Qt widgets and user-created forms can be given dynamic properties.
 
-### Internationalization (I18n)
+    ### Internationalization (I18n)
 
-All QObject subclasses support Qt's translation features, making it possible to
-translate an application's user interface into different languages.
+    All QObject subclasses support Qt's translation features, making it possible to
+    translate an application's user interface into different languages.
 
-To make user-visible text translatable, it must be wrapped in calls to the
-[tr](https://doc.qt.io/archives/qt-5.15/qobject.html#tr)() function. This is explained
-in detail in the [Writing Source Code for
-Translation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html) document.
+    To make user-visible text translatable, it must be wrapped in calls to the
+    [tr](https://doc.qt.io/archives/qt-5.15/qobject.html#tr)() function. This is explained
+    in detail in the [Writing Source Code for
+    Translation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html) document.
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html"""
+    Source: https://doc.qt.io/archives/qt-5.15/qobject.html"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -152194,125 +152493,125 @@ Source: https://doc.qt.io/archives/qt-5.15/qobject.html"""
     def blockSignals(self, b: bool) -> bool:
         """X.blockSignals(b) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::blockSignals(bool *block*)
+        ### bool QObject::blockSignals(bool *block*)
 
-If *block* is true, signals emitted by this object are blocked (i.e., emitting a signal
-will not invoke anything connected to it). If *block* is false, no such blocking will
-occur.
+        If *block* is true, signals emitted by this object are blocked (i.e., emitting a signal
+        will not invoke anything connected to it). If *block* is false, no such blocking will
+        occur.
 
-The return value is the previous value of
-[signalsBlocked](https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked)().
+        The return value is the previous value of
+        [signalsBlocked](https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked)().
 
-Note that the [destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)()
-signal will be emitted even if the signals for this object have been blocked.
+        Note that the [destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)()
+        signal will be emitted even if the signals for this object have been blocked.
 
-Signals emitted while being blocked are not buffered.
+        Signals emitted while being blocked are not buffered.
 
-**See also**
-[signalsBlocked](https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked)() and
-[QSignalBlocker](https://doc.qt.io/archives/qt-5.15/qsignalblocker.html).
+        **See also**
+        [signalsBlocked](https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked)() and
+        [QSignalBlocker](https://doc.qt.io/archives/qt-5.15/qsignalblocker.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-blockSignals(self, b: bool) -> bool
-```
+        ```python
+        blockSignals(self, b: bool) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals"""
         ...
 
     def childEvent(self, event: Any) -> None:
         """X.childEvent(event)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual protected]` void QObject::childEvent([QChildEvent](https://doc.qt.io/archives/qt-5.15/qchildevent.html) \\**event*)
+        ### `[virtual protected]` void QObject::childEvent([QChildEvent](https://doc.qt.io/archives/qt-5.15/qchildevent.html) \\**event*)
 
-This event handler can be reimplemented in a subclass to receive child events. The event
-is passed in the *event* parameter.
+        This event handler can be reimplemented in a subclass to receive child events. The event
+        is passed in the *event* parameter.
 
-[QEvent::ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) and
-[QEvent::ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events
-are sent to objects when children are added or removed. In both cases you can only rely
-on the child being a [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html), or if
-[isWidgetType](https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType)() returns
-`true`, a [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html). (This is because,
-in the [ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) case, the
-child is not yet fully constructed, and in the
-[ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) case it might
-have been destructed already).
+        [QEvent::ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) and
+        [QEvent::ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events
+        are sent to objects when children are added or removed. In both cases you can only rely
+        on the child being a [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html), or if
+        [isWidgetType](https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType)() returns
+        `true`, a [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html). (This is because,
+        in the [ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) case, the
+        child is not yet fully constructed, and in the
+        [ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) case it might
+        have been destructed already).
 
-[QEvent::ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events
-are sent to widgets when children are polished, or when polished children are added. If
-you receive a child polished event, the child's construction is usually completed.
-However, this is not guaranteed, and multiple polish events may be delivered during the
-execution of a widget's constructor.
+        [QEvent::ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events
+        are sent to widgets when children are polished, or when polished children are added. If
+        you receive a child polished event, the child's construction is usually completed.
+        However, this is not guaranteed, and multiple polish events may be delivered during the
+        execution of a widget's constructor.
 
-For every child widget, you receive one
-[ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event, zero or
-more [ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events,
-and one [ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event.
+        For every child widget, you receive one
+        [ChildAdded](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event, zero or
+        more [ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) events,
+        and one [ChildRemoved](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event.
 
-The [ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event is
-omitted if a child is removed immediately after it is added. If a child is polished
-several times during construction and destruction, you may receive several child
-polished events for the same child, each time with a different virtual table.
+        The [ChildPolished](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event is
+        omitted if a child is removed immediately after it is added. If a child is polished
+        several times during construction and destruction, you may receive several child
+        polished events for the same child, each time with a different virtual table.
 
-**See also** [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
+        **See also** [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-childEvent(self, event: PySide2.QtCore.QChildEvent) -> None
-```
+        ```python
+        childEvent(self, event: PySide2.QtCore.QChildEvent) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#childEvent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#childEvent"""
         ...
 
     def children(self) -> tuple:
         """X.children() -> tuple
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### const [QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) \\&QObject::children() const
+        ### const [QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) \\&QObject::children() const
 
-Returns a list of child objects. The
-[QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) class
-is defined in the `<QObject>` header file as the following:
+        Returns a list of child objects. The
+        [QObjectList](https://doc.qt.io/archives/qt-5.15/qobject.html#QObjectList-typedef) class
+        is defined in the `<QObject>` header file as the following:
 
-```
-typedef QList<QObject*> QObjectList;
-```
+        ```
+        typedef QList<QObject*> QObjectList;
+        ```
 
-The first child added is the
-[first](https://doc.qt.io/archives/qt-5.15/qlist.html#first) object in the list and the
-last child added is the [last](https://doc.qt.io/archives/qt-5.15/qlist.html#last)
-object in the list, i.e. new children are appended at the end.
+        The first child added is the
+        [first](https://doc.qt.io/archives/qt-5.15/qlist.html#first) object in the list and the
+        last child added is the [last](https://doc.qt.io/archives/qt-5.15/qlist.html#last)
+        object in the list, i.e. new children are appended at the end.
 
-Note that the list order changes when
-[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) children are
-[raised](https://doc.qt.io/archives/qt-5.15/qwidget.html#raise) or
-[lowered](https://doc.qt.io/archives/qt-5.15/qwidget.html#lower). A widget that is
-raised becomes the last object in the list, and a widget that is lowered becomes the
-first object in the list.
+        Note that the list order changes when
+        [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) children are
+        [raised](https://doc.qt.io/archives/qt-5.15/qwidget.html#raise) or
+        [lowered](https://doc.qt.io/archives/qt-5.15/qwidget.html#lower). A widget that is
+        raised becomes the last object in the list, and a widget that is lowered becomes the
+        first object in the list.
 
-**See also** [findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)(),
-[findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)(),
-[parent](https://doc.qt.io/archives/qt-5.15/qobject.html#parent)(), and
-[setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)().
+        **See also** [findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)(),
+        [findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)(),
+        [parent](https://doc.qt.io/archives/qt-5.15/qobject.html#parent)(), and
+        [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-children(self) -> typing.List[PySide2.QtCore.QObject]
-```
+        ```python
+        children(self) -> typing.List[PySide2.QtCore.QObject]
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#children"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#children"""
         ...
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
@@ -152322,358 +152621,358 @@ Source: https://doc.qt.io/archives/qt-5.15/qobject.html#children"""
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
         """X.connect(signal, receiver, slot, type) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
-
-### `[static]` [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
-
-Creates a connection of the given *type* from the *signal* in the *sender* object to the
-*method* in the *receiver* object. Returns a handle to the connection that can be used
-to disconnect it later.
-
-You must use the `SIGNAL()` and `SLOT()` macros when specifying the *signal* and the
-*method*, for example:
-
-```
-QLabel *label = new QLabel;
-QScrollBar *scrollBar = new QScrollBar;
-QObject::connect(scrollBar, SIGNAL(valueChanged(int)),
-                 label,  SLOT(setNum(int)));
-```
-
-This example ensures that the label always displays the current scroll bar value. Note
-that the signal and slots parameters must not contain any variable names, only the type.
-E.g. the following would not work and return false:
-
-```
-// WRONG
-QObject::connect(scrollBar, SIGNAL(valueChanged(int value)),
-                 label, SLOT(setNum(int value)));
-```
-
-A signal can also be connected to another signal:
-
-```
-class MyWidget : public QWidget
-{
-    Q_OBJECT
-
-public:
-    MyWidget();
-
-signals:
-    void buttonClicked();
-
-private:
-    QPushButton *myButton;
-};
-
-MyWidget::MyWidget()
-{
-    myButton = new QPushButton(this);
-    connect(myButton, SIGNAL(clicked()),
-            this, SIGNAL(buttonClicked()));
-}
-```
+        Supplemental documentation:
+        Qt 5 reference:
+
+        ### `[static]` [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
+
+        Creates a connection of the given *type* from the *signal* in the *sender* object to the
+        *method* in the *receiver* object. Returns a handle to the connection that can be used
+        to disconnect it later.
+
+        You must use the `SIGNAL()` and `SLOT()` macros when specifying the *signal* and the
+        *method*, for example:
+
+        ```
+        QLabel *label = new QLabel;
+        QScrollBar *scrollBar = new QScrollBar;
+        QObject::connect(scrollBar, SIGNAL(valueChanged(int)),
+                         label,  SLOT(setNum(int)));
+        ```
+
+        This example ensures that the label always displays the current scroll bar value. Note
+        that the signal and slots parameters must not contain any variable names, only the type.
+        E.g. the following would not work and return false:
+
+        ```
+        // WRONG
+        QObject::connect(scrollBar, SIGNAL(valueChanged(int value)),
+                         label, SLOT(setNum(int value)));
+        ```
+
+        A signal can also be connected to another signal:
+
+        ```
+        class MyWidget : public QWidget
+        {
+            Q_OBJECT
+
+        public:
+            MyWidget();
+
+        signals:
+            void buttonClicked();
+
+        private:
+            QPushButton *myButton;
+        };
+
+        MyWidget::MyWidget()
+        {
+            myButton = new QPushButton(this);
+            connect(myButton, SIGNAL(clicked()),
+                    this, SIGNAL(buttonClicked()));
+        }
+        ```
 
-In this example, the `MyWidget` constructor relays a signal from a private member
-variable, and makes it available under a name that relates to `MyWidget`.
+        In this example, the `MyWidget` constructor relays a signal from a private member
+        variable, and makes it available under a name that relates to `MyWidget`.
 
-A signal can be connected to many slots and signals. Many signals can be connected to
-one slot.
+        A signal can be connected to many slots and signals. Many signals can be connected to
+        one slot.
 
-If a signal is connected to several slots, the slots are activated in the same order in
-which the connections were made, when the signal is emitted.
-
-The function returns a
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
-that represents a handle to a connection if it successfully connects the signal to the
-slot. The connection handle will be invalid if it cannot create the connection, for
-example, if [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) is unable to
-verify the existence of either *signal* or *method*, or if their signatures aren't
-compatible. You can check if the handle is valid by casting it to a bool.
-
-By default, a signal is emitted for every connection you make; two signals are emitted
-for duplicate connections. You can break all of these connections with a single
-[disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)() call. If you
-pass the
-[Qt::UniqueConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
-*type*, the connection will only be made if it is not a duplicate. If there is already a
-duplicate (exact same signal to the exact same slot on the same objects), the connection
-will fail and connect will return an invalid
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html).
+        If a signal is connected to several slots, the slots are activated in the same order in
+        which the connections were made, when the signal is emitted.
+
+        The function returns a
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
+        that represents a handle to a connection if it successfully connects the signal to the
+        slot. The connection handle will be invalid if it cannot create the connection, for
+        example, if [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) is unable to
+        verify the existence of either *signal* or *method*, or if their signatures aren't
+        compatible. You can check if the handle is valid by casting it to a bool.
+
+        By default, a signal is emitted for every connection you make; two signals are emitted
+        for duplicate connections. You can break all of these connections with a single
+        [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)() call. If you
+        pass the
+        [Qt::UniqueConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
+        *type*, the connection will only be made if it is not a duplicate. If there is already a
+        duplicate (exact same signal to the exact same slot on the same objects), the connection
+        will fail and connect will return an invalid
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html).
 
-**Note:** Qt::UniqueConnections do not work for lambdas, non-member functions and
-functors; they only apply to connecting to member functions.
+        **Note:** Qt::UniqueConnections do not work for lambdas, non-member functions and
+        functors; they only apply to connecting to member functions.
 
-The optional *type* parameter describes the type of connection to establish. In
-particular, it determines whether a particular signal is delivered to a slot immediately
-or queued for delivery at a later time. If the signal is queued, the parameters must be
-of types that are known to Qt's meta-object system, because Qt needs to copy the
-arguments to store them in an event behind the scenes. If you try to use a queued
-connection and get the error message
-
-```
-QObject::connect: Cannot queue arguments of type 'MyType'
-(Make sure 'MyType' is registered using qRegisterMetaType().)
-```
-
-call
-[qRegisterMetaType](https://doc.qt.io/archives/qt-5.15/qmetatype.html#qRegisterMetaType-1)()
-to register the data type before you establish the connection.
-
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        The optional *type* parameter describes the type of connection to establish. In
+        particular, it determines whether a particular signal is delivered to a slot immediately
+        or queued for delivery at a later time. If the signal is queued, the parameters must be
+        of types that are known to Qt's meta-object system, because Qt needs to copy the
+        arguments to store them in an event behind the scenes. If you try to use a queued
+        connection and get the error message
+
+        ```
+        QObject::connect: Cannot queue arguments of type 'MyType'
+        (Make sure 'MyType' is registered using qRegisterMetaType().)
+        ```
+
+        call
+        [qRegisterMetaType](https://doc.qt.io/archives/qt-5.15/qmetatype.html#qRegisterMetaType-1)()
+        to register the data type before you establish the connection.
+
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(),
-[sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(),
-[qRegisterMetaType](https://doc.qt.io/archives/qt-5.15/qmetatype.html#qRegisterMetaType-1)(),
-[Q\\_DECLARE\\_METATYPE](https://doc.qt.io/archives/qt-5.15/qmetatype.html#Q_DECLARE_METATYPE)(),
-and [Differences between String-Based and Functor-Based
-Connections](https://doc.qt.io/archives/qt-5.15/signalsandslots-syntaxes.html).
-
-### `[static]` [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
+        **See also** [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(),
+        [sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(),
+        [qRegisterMetaType](https://doc.qt.io/archives/qt-5.15/qmetatype.html#qRegisterMetaType-1)(),
+        [Q\\_DECLARE\\_METATYPE](https://doc.qt.io/archives/qt-5.15/qmetatype.html#Q_DECLARE_METATYPE)(),
+        and [Differences between String-Based and Functor-Based
+        Connections](https://doc.qt.io/archives/qt-5.15/signalsandslots-syntaxes.html).
+
+        ### `[static]` [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
 
-Creates a connection of the given *type* from the *signal* in the *sender* object to the
-*method* in the *receiver* object. Returns a handle to the connection that can be used
-to disconnect it later.
+        Creates a connection of the given *type* from the *signal* in the *sender* object to the
+        *method* in the *receiver* object. Returns a handle to the connection that can be used
+        to disconnect it later.
 
-The Connection handle will be invalid if it cannot create the connection, for example,
-the parameters were invalid. You can check if the
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
-is valid by casting it to a bool.
+        The Connection handle will be invalid if it cannot create the connection, for example,
+        the parameters were invalid. You can check if the
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
+        is valid by casting it to a bool.
 
-This function works in the same way as `connect(const QObject *sender, const char
-*signal, const QObject *receiver, const char *method, Qt::ConnectionType type)` but it
-uses [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) to specify
-signal and method.
+        This function works in the same way as `connect(const QObject *sender, const char
+        *signal, const QObject *receiver, const char *method, Qt::ConnectionType type)` but it
+        uses [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) to specify
+        signal and method.
 
-This function was introduced in Qt 4.8.
+        This function was introduced in Qt 4.8.
 
-**See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)(const
-QObject \\*sender, const char \\*signal, const QObject \\*receiver, const char \\*method,
-Qt::ConnectionType type).
+        **See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)(const
+        QObject \\*sender, const char \\*signal, const QObject \\*receiver, const char \\*method,
+        Qt::ConnectionType type).
 
-### [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const char \\**method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection) const
+        ### [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const char \\**method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection) const
 
-This function overloads connect().
+        This function overloads connect().
 
-Connects *signal* from the *sender* object to this object's *method*.
+        Connects *signal* from the *sender* object to this object's *method*.
 
-Equivalent to connect(*sender*, *signal*, `this`, *method*, *type*).
+        Equivalent to connect(*sender*, *signal*, `this`, *method*, *type*).
 
-Every connection you make emits a signal, so duplicate connections emit two signals. You
-can break a connection using
-[disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)().
+        Every connection you make emits a signal, so duplicate connections emit two signals. You
+        can break a connection using
+        [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)().
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)().
+        **See also** [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)().
 
-### `[static]` template \\<typename PointerToMemberFunction\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, PointerToMemberFunction *method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
+        ### `[static]` template \\<typename PointerToMemberFunction\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, PointerToMemberFunction *method*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
 
-This function overloads connect().
+        This function overloads connect().
 
-Creates a connection of the given *type* from the *signal* in the *sender* object to the
-*method* in the *receiver* object. Returns a handle to the connection that can be used
-to disconnect it later.
+        Creates a connection of the given *type* from the *signal* in the *sender* object to the
+        *method* in the *receiver* object. Returns a handle to the connection that can be used
+        to disconnect it later.
 
-The signal must be a function declared as a signal in the header. The slot function can
-be any member function that can be connected to the signal. A slot can be connected to a
-given signal if the signal has at least as many arguments as the slot, and there is an
-implicit conversion between the types of the corresponding arguments in the signal and
-the slot.
+        The signal must be a function declared as a signal in the header. The slot function can
+        be any member function that can be connected to the signal. A slot can be connected to a
+        given signal if the signal has at least as many arguments as the slot, and there is an
+        implicit conversion between the types of the corresponding arguments in the signal and
+        the slot.
 
-Example:
+        Example:
 
-```
-QLabel *label = new QLabel;
-QLineEdit *lineEdit = new QLineEdit;
-QObject::connect(lineEdit, &QLineEdit::textChanged,
-                 label,  &QLabel::setText);
-```
+        ```
+        QLabel *label = new QLabel;
+        QLineEdit *lineEdit = new QLineEdit;
+        QObject::connect(lineEdit, &QLineEdit::textChanged,
+                         label,  &QLabel::setText);
+        ```
 
-This example ensures that the label always displays the current line edit text.
+        This example ensures that the label always displays the current line edit text.
 
-A signal can be connected to many slots and signals. Many signals can be connected to
-one slot.
+        A signal can be connected to many slots and signals. Many signals can be connected to
+        one slot.
 
-If a signal is connected to several slots, the slots are activated in the same order as
-the order the connection was made, when the signal is emitted
+        If a signal is connected to several slots, the slots are activated in the same order as
+        the order the connection was made, when the signal is emitted
 
-The function returns an handle to a connection if it successfully connects the signal to
-the slot. The Connection handle will be invalid if it cannot create the connection, for
-example, if [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) is unable to
-verify the existence of *signal* (if it was not declared as a signal) You can check if
-the
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
-is valid by casting it to a bool.
+        The function returns an handle to a connection if it successfully connects the signal to
+        the slot. The Connection handle will be invalid if it cannot create the connection, for
+        example, if [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) is unable to
+        verify the existence of *signal* (if it was not declared as a signal) You can check if
+        the
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
+        is valid by casting it to a bool.
 
-By default, a signal is emitted for every connection you make; two signals are emitted
-for duplicate connections. You can break all of these connections with a single
-[disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)() call. If you
-pass the
-[Qt::UniqueConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
-*type*, the connection will only be made if it is not a duplicate. If there is already a
-duplicate (exact same signal to the exact same slot on the same objects), the connection
-will fail and connect will return an invalid
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html).
+        By default, a signal is emitted for every connection you make; two signals are emitted
+        for duplicate connections. You can break all of these connections with a single
+        [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)() call. If you
+        pass the
+        [Qt::UniqueConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
+        *type*, the connection will only be made if it is not a duplicate. If there is already a
+        duplicate (exact same signal to the exact same slot on the same objects), the connection
+        will fail and connect will return an invalid
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html).
 
-The optional *type* parameter describes the type of connection to establish. In
-particular, it determines whether a particular signal is delivered to a slot immediately
-or queued for delivery at a later time. If the signal is queued, the parameters must be
-of types that are known to Qt's meta-object system, because Qt needs to copy the
-arguments to store them in an event behind the scenes. If you try to use a queued
-connection and get the error message
+        The optional *type* parameter describes the type of connection to establish. In
+        particular, it determines whether a particular signal is delivered to a slot immediately
+        or queued for delivery at a later time. If the signal is queued, the parameters must be
+        of types that are known to Qt's meta-object system, because Qt needs to copy the
+        arguments to store them in an event behind the scenes. If you try to use a queued
+        connection and get the error message
 
-```
-QObject::connect: Cannot queue arguments of type 'MyType'
-(Make sure 'MyType' is registered using qRegisterMetaType().)
-```
+        ```
+        QObject::connect: Cannot queue arguments of type 'MyType'
+        (Make sure 'MyType' is registered using qRegisterMetaType().)
+        ```
 
-make sure to declare the argument type with
-[Q\\_DECLARE\\_METATYPE](https://doc.qt.io/archives/qt-5.15/qmetatype.html#Q_DECLARE_METATYPE)
+        make sure to declare the argument type with
+        [Q\\_DECLARE\\_METATYPE](https://doc.qt.io/archives/qt-5.15/qmetatype.html#Q_DECLARE_METATYPE)
 
-Overloaded functions can be resolved with help of
-[qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
+        Overloaded functions can be resolved with help of
+        [qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [Differences between String-Based and Functor-Based
-Connections](https://doc.qt.io/archives/qt-5.15/signalsandslots-syntaxes.html).
+        **See also** [Differences between String-Based and Functor-Based
+        Connections](https://doc.qt.io/archives/qt-5.15/signalsandslots-syntaxes.html).
 
-### `[static]` template \\<typename PointerToMemberFunction, typename Functor\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, Functor *functor*)
+        ### `[static]` template \\<typename PointerToMemberFunction, typename Functor\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, Functor *functor*)
 
-This function overloads connect().
+        This function overloads connect().
 
-Creates a connection from *signal* in *sender* object to *functor*, and returns a handle
-to the connection
+        Creates a connection from *signal* in *sender* object to *functor*, and returns a handle
+        to the connection
 
-The signal must be a function declared as a signal in the header. The slot function can
-be any function or functor that can be connected to the signal. A function can be
-connected to a given signal if the signal has at least as many argument as the slot. A
-functor can be connected to a signal if they have exactly the same number of arguments.
-There must exist implicit conversion between the types of the corresponding arguments in
-the signal and the slot.
+        The signal must be a function declared as a signal in the header. The slot function can
+        be any function or functor that can be connected to the signal. A function can be
+        connected to a given signal if the signal has at least as many argument as the slot. A
+        functor can be connected to a signal if they have exactly the same number of arguments.
+        There must exist implicit conversion between the types of the corresponding arguments in
+        the signal and the slot.
 
-Example:
+        Example:
 
-```
-void someFunction();
-QPushButton *button = new QPushButton;
-QObject::connect(button, &QPushButton::clicked, someFunction);
-```
+        ```
+        void someFunction();
+        QPushButton *button = new QPushButton;
+        QObject::connect(button, &QPushButton::clicked, someFunction);
+        ```
 
-Lambda expressions can also be used:
+        Lambda expressions can also be used:
 
-```
-QByteArray page = ...;
-QTcpSocket *socket = new QTcpSocket;
-socket->connectToHost("qt-project.org", 80);
-QObject::connect(socket, &QTcpSocket::connected, [=] () {
-        socket->write("GET " + page + "\\r\\n");
-    });
-```
+        ```
+        QByteArray page = ...;
+        QTcpSocket *socket = new QTcpSocket;
+        socket->connectToHost("qt-project.org", 80);
+        QObject::connect(socket, &QTcpSocket::connected, [=] () {
+                socket->write("GET " + page + "\\r\\n");
+            });
+        ```
 
-The connection will automatically disconnect if the sender is destroyed. However, you
-should take care that any objects used within the functor are still alive when the
-signal is emitted.
+        The connection will automatically disconnect if the sender is destroyed. However, you
+        should take care that any objects used within the functor are still alive when the
+        signal is emitted.
 
-Overloaded functions can be resolved with help of
-[qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
+        Overloaded functions can be resolved with help of
+        [qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-### `[static]` template \\<typename PointerToMemberFunction, typename Functor\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**context*, Functor *functor*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
+        ### `[static]` template \\<typename PointerToMemberFunction, typename Functor\\> [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) QObject::connect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**context*, Functor *functor*, [Qt::ConnectionType](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum) *type* \\= Qt::AutoConnection)
 
-This function overloads connect().
+        This function overloads connect().
 
-Creates a connection of a given *type* from *signal* in *sender* object to *functor* to
-be placed in a specific event loop of *context*, and returns a handle to the connection.
+        Creates a connection of a given *type* from *signal* in *sender* object to *functor* to
+        be placed in a specific event loop of *context*, and returns a handle to the connection.
 
-**Note:** Qt::UniqueConnections do not work for lambdas, non-member functions and
-functors; they only apply to connecting to member functions.
+        **Note:** Qt::UniqueConnections do not work for lambdas, non-member functions and
+        functors; they only apply to connecting to member functions.
 
-The signal must be a function declared as a signal in the header. The slot function can
-be any function or functor that can be connected to the signal. A function can be
-connected to a given signal if the signal has at least as many argument as the slot. A
-functor can be connected to a signal if they have exactly the same number of arguments.
-There must exist implicit conversion between the types of the corresponding arguments in
-the signal and the slot.
+        The signal must be a function declared as a signal in the header. The slot function can
+        be any function or functor that can be connected to the signal. A function can be
+        connected to a given signal if the signal has at least as many argument as the slot. A
+        functor can be connected to a signal if they have exactly the same number of arguments.
+        There must exist implicit conversion between the types of the corresponding arguments in
+        the signal and the slot.
 
-Example:
+        Example:
 
-```
-void someFunction();
-QPushButton *button = new QPushButton;
-QObject::connect(button, &QPushButton::clicked, this, someFunction, Qt::QueuedConnection);
-```
+        ```
+        void someFunction();
+        QPushButton *button = new QPushButton;
+        QObject::connect(button, &QPushButton::clicked, this, someFunction, Qt::QueuedConnection);
+        ```
 
-Lambda expressions can also be used:
+        Lambda expressions can also be used:
 
-```
-QByteArray page = ...;
-QTcpSocket *socket = new QTcpSocket;
-socket->connectToHost("qt-project.org", 80);
-QObject::connect(socket, &QTcpSocket::connected, this, [=] () {
-        socket->write("GET " + page + "\\r\\n");
-    }, Qt::AutoConnection);
-```
+        ```
+        QByteArray page = ...;
+        QTcpSocket *socket = new QTcpSocket;
+        socket->connectToHost("qt-project.org", 80);
+        QObject::connect(socket, &QTcpSocket::connected, this, [=] () {
+                socket->write("GET " + page + "\\r\\n");
+            }, Qt::AutoConnection);
+        ```
 
-The connection will automatically disconnect if the sender or the context is destroyed.
-However, you should take care that any objects used within the functor are still alive
-when the signal is emitted.
+        The connection will automatically disconnect if the sender or the context is destroyed.
+        However, you should take care that any objects used within the functor are still alive
+        when the signal is emitted.
 
-Overloaded functions can be resolved with help of
-[qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
+        Overloaded functions can be resolved with help of
+        [qOverload](https://doc.qt.io/archives/qt-5.15/qtglobal.html#qOverload).
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-This function was introduced in Qt 5.2.
+        This function was introduced in Qt 5.2.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-connect(arg__1: PySide2.QtCore.QObject, arg__2: str, arg__3: typing.Callable, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
-connect(self, arg__1: str, arg__2: typing.Callable, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
-connect(self, arg__1: str, arg__2: PySide2.QtCore.QObject, arg__3: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
-connect(self, sender: PySide2.QtCore.QObject, signal: str, member: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
-connect(sender: PySide2.QtCore.QObject, signal: PySide2.QtCore.QMetaMethod, receiver: PySide2.QtCore.QObject, method: PySide2.QtCore.QMetaMethod, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
-connect(sender: PySide2.QtCore.QObject, signal: str, receiver: PySide2.QtCore.QObject, member: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
-```
+        ```python
+        connect(arg__1: PySide2.QtCore.QObject, arg__2: str, arg__3: typing.Callable, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
+        connect(self, arg__1: str, arg__2: typing.Callable, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
+        connect(self, arg__1: str, arg__2: PySide2.QtCore.QObject, arg__3: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> bool
+        connect(self, sender: PySide2.QtCore.QObject, signal: str, member: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
+        connect(sender: PySide2.QtCore.QObject, signal: PySide2.QtCore.QMetaMethod, receiver: PySide2.QtCore.QObject, method: PySide2.QtCore.QMetaMethod, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
+        connect(sender: PySide2.QtCore.QObject, signal: str, receiver: PySide2.QtCore.QObject, member: str, type: PySide2.QtCore.Qt.ConnectionType=...) -> PySide2.QtCore.QMetaObject.Connection
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#connect"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#connect"""
         ...
 
     def customEvent(self, event: Any) -> None:
         """X.customEvent(event)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual protected]` void QObject::customEvent([QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**event*)
+        ### `[virtual protected]` void QObject::customEvent([QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**event*)
 
-This event handler can be reimplemented in a subclass to receive custom events. Custom
-events are user-defined events with a type value at least as large as the
-[QEvent::User](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) item of the
-[QEvent::Type](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) enum, and is
-typically a [QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) subclass. The event
-is passed in the *event* parameter.
+        This event handler can be reimplemented in a subclass to receive custom events. Custom
+        events are user-defined events with a type value at least as large as the
+        [QEvent::User](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) item of the
+        [QEvent::Type](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) enum, and is
+        typically a [QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) subclass. The event
+        is passed in the *event* parameter.
 
-**See also** [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)() and
-[QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html).
+        **See also** [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)() and
+        [QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-customEvent(self, event: PySide2.QtCore.QEvent) -> None
-```
+        ```python
+        customEvent(self, event: PySide2.QtCore.QEvent) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#customEvent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#customEvent"""
         ...
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
@@ -152683,590 +152982,590 @@ Source: https://doc.qt.io/archives/qt-5.15/qobject.html#customEvent"""
     def deleteLater(self) -> None:
         """X.deleteLater()
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[slot]` void QObject::deleteLater()
+        ### `[slot]` void QObject::deleteLater()
 
-Schedules this object for deletion.
+        Schedules this object for deletion.
 
-The object will be deleted when control returns to the event loop. If the event loop is
-not running when this function is called (e.g. deleteLater() is called on an object
-before
-[QCoreApplication::exec](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#exec)()),
-the object will be deleted once the event loop is started. If deleteLater() is called
-after the main event loop has stopped, the object will not be deleted. Since Qt 4.8, if
-deleteLater() is called on an object that lives in a thread with no running event loop,
-the object will be destroyed when the thread finishes.
+        The object will be deleted when control returns to the event loop. If the event loop is
+        not running when this function is called (e.g. deleteLater() is called on an object
+        before
+        [QCoreApplication::exec](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#exec)()),
+        the object will be deleted once the event loop is started. If deleteLater() is called
+        after the main event loop has stopped, the object will not be deleted. Since Qt 4.8, if
+        deleteLater() is called on an object that lives in a thread with no running event loop,
+        the object will be destroyed when the thread finishes.
 
-Note that entering and leaving a new event loop (e.g., by opening a modal dialog) will
-*not* perform the deferred deletion; for the object to be deleted, the control must
-return to the event loop from which deleteLater() was called. This does not apply to
-objects deleted while a previous, nested event loop was still running: the Qt event loop
-will delete those objects as soon as the new nested event loop starts.
+        Note that entering and leaving a new event loop (e.g., by opening a modal dialog) will
+        *not* perform the deferred deletion; for the object to be deleted, the control must
+        return to the event loop from which deleteLater() was called. This does not apply to
+        objects deleted while a previous, nested event loop was still running: the Qt event loop
+        will delete those objects as soon as the new nested event loop starts.
 
-**Note:** It is safe to call this function more than once; when the first deferred
-deletion event is delivered, any pending events for the object are removed from the
-event queue.
+        **Note:** It is safe to call this function more than once; when the first deferred
+        deletion event is delivered, any pending events for the object are removed from the
+        event queue.
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)()
-and [QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html).
+        **See also** [destroyed](https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed)()
+        and [QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-deleteLater(self) -> None
-```
+        ```python
+        deleteLater(self) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#deleteLater"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#deleteLater"""
         ...
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
         """Native PythonQt.private.QObject.destroyed; argument details are not documented.
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[signal]` void QObject::destroyed([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**obj* \\= nullptr)
+        ### `[signal]` void QObject::destroyed([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**obj* \\= nullptr)
 
-This signal is emitted immediately before the object *obj* is destroyed, after any
-instances of [QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html) have been
-notified, and cannot be blocked.
+        This signal is emitted immediately before the object *obj* is destroyed, after any
+        instances of [QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html) have been
+        notified, and cannot be blocked.
 
-All the objects's children are destroyed immediately after this signal is emitted.
+        All the objects's children are destroyed immediately after this signal is emitted.
 
-**See also**
-[deleteLater](https://doc.qt.io/archives/qt-5.15/qobject.html#deleteLater)() and
-[QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html).
+        **See also**
+        [deleteLater](https://doc.qt.io/archives/qt-5.15/qobject.html#deleteLater)() and
+        [QPointer](https://doc.qt.io/archives/qt-5.15/qpointer.html).
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#destroyed"""
         ...
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
         """X.disconnect(signal, receiver, slot) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[static]` bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method*)
+        ### `[static]` bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const char \\**signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method*)
 
-Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
-`true` if the connection is successfully broken; otherwise returns `false`.
+        Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
+        `true` if the connection is successfully broken; otherwise returns `false`.
 
-A signal-slot connection is removed when either of the objects involved are destroyed.
+        A signal-slot connection is removed when either of the objects involved are destroyed.
 
-disconnect() is typically used in three ways, as the following examples demonstrate.
+        disconnect() is typically used in three ways, as the following examples demonstrate.
 
-1. Disconnect everything connected to an object's signals:
+        1. Disconnect everything connected to an object's signals:
 
-   ```
-   disconnect(myObject, nullptr, nullptr, nullptr);
-   ```
+           ```
+           disconnect(myObject, nullptr, nullptr, nullptr);
+           ```
 
-   equivalent to the non-static overloaded function
+           equivalent to the non-static overloaded function
 
-   ```
-   myObject->disconnect();
-   ```
-2. Disconnect everything connected to a specific signal:
+           ```
+           myObject->disconnect();
+           ```
+        2. Disconnect everything connected to a specific signal:
 
-   ```
-   disconnect(myObject, SIGNAL(mySignal()), nullptr, nullptr);
-   ```
+           ```
+           disconnect(myObject, SIGNAL(mySignal()), nullptr, nullptr);
+           ```
 
-   equivalent to the non-static overloaded function
+           equivalent to the non-static overloaded function
 
-   ```
-   myObject->disconnect(SIGNAL(mySignal()));
-   ```
-3. Disconnect a specific receiver:
+           ```
+           myObject->disconnect(SIGNAL(mySignal()));
+           ```
+        3. Disconnect a specific receiver:
 
-   ```
-   disconnect(myObject, nullptr, myReceiver, nullptr);
-   ```
+           ```
+           disconnect(myObject, nullptr, myReceiver, nullptr);
+           ```
 
-   equivalent to the non-static overloaded function
+           equivalent to the non-static overloaded function
 
-   ```
-   myObject->disconnect(myReceiver);
-   ```
+           ```
+           myObject->disconnect(myReceiver);
+           ```
 
-`nullptr` may be used as a wildcard, meaning "any signal", "any receiving object", or
-"any slot in the receiving object", respectively.
+        `nullptr` may be used as a wildcard, meaning "any signal", "any receiving object", or
+        "any slot in the receiving object", respectively.
 
-The *sender* may never be `nullptr`. (You cannot disconnect signals from more than one
-object in a single call.)
+        The *sender* may never be `nullptr`. (You cannot disconnect signals from more than one
+        object in a single call.)
 
-If *signal* is `nullptr`, it disconnects *receiver* and *method* from any signal. If
-not, only the specified signal is disconnected.
+        If *signal* is `nullptr`, it disconnects *receiver* and *method* from any signal. If
+        not, only the specified signal is disconnected.
 
-If *receiver* is `nullptr`, it disconnects anything connected to *signal*. If not, slots
-in objects other than *receiver* are not disconnected.
+        If *receiver* is `nullptr`, it disconnects anything connected to *signal*. If not, slots
+        in objects other than *receiver* are not disconnected.
 
-If *method* is `nullptr`, it disconnects anything that is connected to *receiver*. If
-not, only slots named *method* will be disconnected, and all other slots are left alone.
-The *method* must be `nullptr` if *receiver* is left out, so you cannot disconnect a
-specifically-named slot on all objects.
+        If *method* is `nullptr`, it disconnects anything that is connected to *receiver*. If
+        not, only slots named *method* will be disconnected, and all other slots are left alone.
+        The *method* must be `nullptr` if *receiver* is left out, so you cannot disconnect a
+        specifically-named slot on all objects.
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
+        **See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
 
-### `[static]` bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*method*)
+        ### `[static]` bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*method*)
 
-Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
-`true` if the connection is successfully broken; otherwise returns `false`.
+        Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
+        `true` if the connection is successfully broken; otherwise returns `false`.
 
-This function provides the same possibilities like `disconnect(const QObject *sender,
-const char *signal, const QObject *receiver, const char *method)` but uses
-[QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) to represent the
-signal and the method to be disconnected.
+        This function provides the same possibilities like `disconnect(const QObject *sender,
+        const char *signal, const QObject *receiver, const char *method)` but uses
+        [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) to represent the
+        signal and the method to be disconnected.
 
-Additionally this function returns false and no signals and slots disconnected if:
+        Additionally this function returns false and no signals and slots disconnected if:
 
-1. *signal* is not a member of sender class or one of its parent classes.
-2. *method* is not a member of receiver class or one of its parent classes.
-3. *signal* instance represents not a signal.
+        1. *signal* is not a member of sender class or one of its parent classes.
+        2. *method* is not a member of receiver class or one of its parent classes.
+        3. *signal* instance represents not a signal.
 
-QMetaMethod() may be used as wildcard in the meaning "any signal" or "any slot in
-receiving object". In the same way `nullptr` can be used for *receiver* in the meaning
-"any receiving object". In this case method should also be QMetaMethod(). *sender*
-parameter should be never `nullptr`.
+        QMetaMethod() may be used as wildcard in the meaning "any signal" or "any slot in
+        receiving object". In the same way `nullptr` can be used for *receiver* in the meaning
+        "any receiving object". In this case method should also be QMetaMethod(). *sender*
+        parameter should be never `nullptr`.
 
-This function was introduced in Qt 4.8.
+        This function was introduced in Qt 4.8.
 
-**See also**
-[disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(const QObject
-\\*sender, const char \\*signal, const QObject \\*receiver, const char \\*method).
+        **See also**
+        [disconnect](https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect)(const QObject
+        \\*sender, const char \\*signal, const QObject \\*receiver, const char \\*method).
 
-### bool QObject::disconnect(const char \\**signal* \\= nullptr, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver* \\= nullptr, const char \\**method* \\= nullptr) const
+        ### bool QObject::disconnect(const char \\**signal* \\= nullptr, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver* \\= nullptr, const char \\**method* \\= nullptr) const
 
-This function overloads disconnect().
+        This function overloads disconnect().
 
-Disconnects *signal* from *method* of *receiver*.
+        Disconnects *signal* from *method* of *receiver*.
 
-A signal-slot connection is removed when either of the objects involved are destroyed.
+        A signal-slot connection is removed when either of the objects involved are destroyed.
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-### bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method* \\= nullptr) const
+        ### bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, const char \\**method* \\= nullptr) const
 
-This function overloads disconnect().
+        This function overloads disconnect().
 
-Disconnects all signals in this object from *receiver*'s *method*.
+        Disconnects all signals in this object from *receiver*'s *method*.
 
-A signal-slot connection is removed when either of the objects involved are destroyed.
+        A signal-slot connection is removed when either of the objects involved are destroyed.
 
-### `[static]` bool QObject::disconnect(const [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) \\&*connection*)
+        ### `[static]` bool QObject::disconnect(const [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html) \\&*connection*)
 
-Disconnect a connection.
+        Disconnect a connection.
 
-If the *connection* is invalid or has already been disconnected, do nothing and return
-false.
+        If the *connection* is invalid or has already been disconnected, do nothing and return
+        false.
 
-**See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
+        **See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
 
-### `[static]` template \\<typename PointerToMemberFunction\\> bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, PointerToMemberFunction *method*)
+        ### `[static]` template \\<typename PointerToMemberFunction\\> bool QObject::disconnect(const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**sender*, PointerToMemberFunction *signal*, const [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**receiver*, PointerToMemberFunction *method*)
 
-This function overloads disconnect().
+        This function overloads disconnect().
 
-Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
-`true` if the connection is successfully broken; otherwise returns `false`.
+        Disconnects *signal* in object *sender* from *method* in object *receiver*. Returns
+        `true` if the connection is successfully broken; otherwise returns `false`.
 
-A signal-slot connection is removed when either of the objects involved are destroyed.
+        A signal-slot connection is removed when either of the objects involved are destroyed.
 
-disconnect() is typically used in three ways, as the following examples demonstrate.
+        disconnect() is typically used in three ways, as the following examples demonstrate.
 
-1. Disconnect everything connected to an object's signals:
+        1. Disconnect everything connected to an object's signals:
 
-   ```
-   disconnect(myObject, nullptr, nullptr, nullptr);
-   ```
-2. Disconnect everything connected to a specific signal:
+           ```
+           disconnect(myObject, nullptr, nullptr, nullptr);
+           ```
+        2. Disconnect everything connected to a specific signal:
 
-   ```
-   disconnect(myObject, &MyObject::mySignal(), nullptr, nullptr);
-   ```
-3. Disconnect a specific receiver:
+           ```
+           disconnect(myObject, &MyObject::mySignal(), nullptr, nullptr);
+           ```
+        3. Disconnect a specific receiver:
 
-   ```
-   disconnect(myObject, nullptr, myReceiver, nullptr);
-   ```
-4. Disconnect a connection from one specific signal to a specific slot:
+           ```
+           disconnect(myObject, nullptr, myReceiver, nullptr);
+           ```
+        4. Disconnect a connection from one specific signal to a specific slot:
 
-   ```
-   QObject::disconnect(lineEdit, &QLineEdit::textChanged,
-                    label,  &QLabel::setText);
-   ```
+           ```
+           QObject::disconnect(lineEdit, &QLineEdit::textChanged,
+                            label,  &QLabel::setText);
+           ```
 
-`nullptr` may be used as a wildcard, meaning "any signal", "any receiving object", or
-"any slot in the receiving object", respectively.
+        `nullptr` may be used as a wildcard, meaning "any signal", "any receiving object", or
+        "any slot in the receiving object", respectively.
 
-The *sender* may never be `nullptr`. (You cannot disconnect signals from more than one
-object in a single call.)
+        The *sender* may never be `nullptr`. (You cannot disconnect signals from more than one
+        object in a single call.)
 
-If *signal* is `nullptr`, it disconnects *receiver* and *method* from any signal. If
-not, only the specified signal is disconnected.
+        If *signal* is `nullptr`, it disconnects *receiver* and *method* from any signal. If
+        not, only the specified signal is disconnected.
 
-If *receiver* is `nullptr`, it disconnects anything connected to *signal*. If not, slots
-in objects other than *receiver* are not disconnected.
+        If *receiver* is `nullptr`, it disconnects anything connected to *signal*. If not, slots
+        in objects other than *receiver* are not disconnected.
 
-If *method* is `nullptr`, it disconnects anything that is connected to *receiver*. If
-not, only slots named *method* will be disconnected, and all other slots are left alone.
-The *method* must be `nullptr` if *receiver* is left out, so you cannot disconnect a
-specifically-named slot on all objects.
+        If *method* is `nullptr`, it disconnects anything that is connected to *receiver*. If
+        not, only slots named *method* will be disconnected, and all other slots are left alone.
+        The *method* must be `nullptr` if *receiver* is left out, so you cannot disconnect a
+        specifically-named slot on all objects.
 
-**Note:** It is not possible to use this overload to disconnect signals connected to
-functors or lambda expressions. That is because it is not possible to compare them.
-Instead, use the overload that takes a
-[QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
+        **Note:** It is not possible to use this overload to disconnect signals connected to
+        functors or lambda expressions. That is because it is not possible to compare them.
+        Instead, use the overload that takes a
+        [QMetaObject::Connection](https://doc.qt.io/archives/qt-5.15/qmetaobject-connection.html)
 
-**Note:** This function is
-[thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
+        **Note:** This function is
+        [thread-safe](https://doc.qt.io/archives/qt-5.15/threads-reentrancy.html).
 
-**See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
+        **See also** [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-disconnect(arg__1: PySide2.QtCore.QMetaObject.Connection) -> bool
-disconnect(arg__1: PySide2.QtCore.QObject, arg__2: str, arg__3: typing.Callable) -> bool
-disconnect(self, arg__1: str, arg__2: typing.Callable) -> bool
-disconnect(self, receiver: PySide2.QtCore.QObject, member: typing.Optional[str]=...) -> bool
-disconnect(self, signal: str, receiver: PySide2.QtCore.QObject, member: str) -> bool
-disconnect(sender: PySide2.QtCore.QObject, signal: PySide2.QtCore.QMetaMethod, receiver: PySide2.QtCore.QObject, member: PySide2.QtCore.QMetaMethod) -> bool
-disconnect(sender: PySide2.QtCore.QObject, signal: str, receiver: PySide2.QtCore.QObject, member: str) -> bool
-```
+        ```python
+        disconnect(arg__1: PySide2.QtCore.QMetaObject.Connection) -> bool
+        disconnect(arg__1: PySide2.QtCore.QObject, arg__2: str, arg__3: typing.Callable) -> bool
+        disconnect(self, arg__1: str, arg__2: typing.Callable) -> bool
+        disconnect(self, receiver: PySide2.QtCore.QObject, member: typing.Optional[str]=...) -> bool
+        disconnect(self, signal: str, receiver: PySide2.QtCore.QObject, member: str) -> bool
+        disconnect(sender: PySide2.QtCore.QObject, signal: PySide2.QtCore.QMetaMethod, receiver: PySide2.QtCore.QObject, member: PySide2.QtCore.QMetaMethod) -> bool
+        disconnect(sender: PySide2.QtCore.QObject, signal: str, receiver: PySide2.QtCore.QObject, member: str) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#disconnect"""
         ...
 
     def dumpObjectInfo(self) -> None:
         """X.dumpObjectInfo()
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::dumpObjectInfo() const
+        ### void QObject::dumpObjectInfo() const
 
-Dumps information about signal connections, etc. for this object to the debug output.
+        Dumps information about signal connections, etc. for this object to the debug output.
 
-**Note:** Before Qt 5.9, this function was not const.
+        **Note:** Before Qt 5.9, this function was not const.
 
-**See also**
-[dumpObjectTree](https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectTree)().
+        **See also**
+        [dumpObjectTree](https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectTree)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-dumpObjectInfo(self) -> None
-```
+        ```python
+        dumpObjectInfo(self) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectInfo"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectInfo"""
         ...
 
     def dumpObjectTree(self) -> None:
         """X.dumpObjectTree()
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::dumpObjectTree() const
+        ### void QObject::dumpObjectTree() const
 
-Dumps a tree of children to the debug output.
+        Dumps a tree of children to the debug output.
 
-**Note:** Before Qt 5.9, this function was not const.
+        **Note:** Before Qt 5.9, this function was not const.
 
-**See also**
-[dumpObjectInfo](https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectInfo)().
+        **See also**
+        [dumpObjectInfo](https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectInfo)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-dumpObjectTree(self) -> None
-```
+        ```python
+        dumpObjectTree(self) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectTree"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dumpObjectTree"""
         ...
 
     def dynamicPropertyNames(self) -> Any:
         """X.dynamicPropertyNames()
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<[QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html)\\> QObject::dynamicPropertyNames() const
+        ### [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<[QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html)\\> QObject::dynamicPropertyNames() const
 
-Returns the names of all properties that were dynamically added to the object using
-[setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)().
+        Returns the names of all properties that were dynamically added to the object using
+        [setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)().
 
-This function was introduced in Qt 4.2.
+        This function was introduced in Qt 4.2.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-dynamicPropertyNames(self) -> typing.List[PySide2.QtCore.QByteArray]
-```
+        ```python
+        dynamicPropertyNames(self) -> typing.List[PySide2.QtCore.QByteArray]
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames"""
         ...
 
     def event(self, event: Any) -> bool:
         """X.event(event) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual]` bool QObject::event([QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**e*)
+        ### `[virtual]` bool QObject::event([QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**e*)
 
-This virtual function receives events to an object and should return true if the event
-*e* was recognized and processed.
+        This virtual function receives events to an object and should return true if the event
+        *e* was recognized and processed.
 
-The event() function can be reimplemented to customize the behavior of an object.
+        The event() function can be reimplemented to customize the behavior of an object.
 
-Make sure you call the parent event class implementation for all the events you did not
-handle.
+        Make sure you call the parent event class implementation for all the events you did not
+        handle.
 
-Example:
+        Example:
 
-```
-class MyClass : public QWidget
-{
-    Q_OBJECT
+        ```
+        class MyClass : public QWidget
+        {
+            Q_OBJECT
 
-public:
-    MyClass(QWidget *parent = nullptr);
-    ~MyClass();
+        public:
+            MyClass(QWidget *parent = nullptr);
+            ~MyClass();
 
-    bool event(QEvent* ev) override
-    {
-        if (ev->type() == QEvent::PolishRequest) {
-            // overwrite handling of PolishRequest if any
-            doThings();
-            return true;
-        } else  if (ev->type() == QEvent::Show) {
-            // complement handling of Show if any
-            doThings2();
-            QWidget::event(ev);
-            return true;
-        }
-        // Make sure the rest of events are handled
-        return QWidget::event(ev);
-    }
-};
-```
+            bool event(QEvent* ev) override
+            {
+                if (ev->type() == QEvent::PolishRequest) {
+                    // overwrite handling of PolishRequest if any
+                    doThings();
+                    return true;
+                } else  if (ev->type() == QEvent::Show) {
+                    // complement handling of Show if any
+                    doThings2();
+                    QWidget::event(ev);
+                    return true;
+                }
+                // Make sure the rest of events are handled
+                return QWidget::event(ev);
+            }
+        };
+        ```
 
-**See also**
-[installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)(),
-[timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)(),
-[QCoreApplication::sendEvent](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#sendEvent)(),
-and
-[QCoreApplication::postEvent](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#postEvent)().
+        **See also**
+        [installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)(),
+        [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)(),
+        [QCoreApplication::sendEvent](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#sendEvent)(),
+        and
+        [QCoreApplication::postEvent](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#postEvent)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-event(self, event: PySide2.QtCore.QEvent) -> bool
-```
+        ```python
+        event(self, event: PySide2.QtCore.QEvent) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#event"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#event"""
         ...
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
         """X.eventFilter(watched, event) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual]` bool QObject::eventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**watched*, [QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**event*)
+        ### `[virtual]` bool QObject::eventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**watched*, [QEvent](https://doc.qt.io/archives/qt-5.15/qevent.html) \\**event*)
 
-Filters events if this object has been installed as an event filter for the *watched*
-object.
+        Filters events if this object has been installed as an event filter for the *watched*
+        object.
 
-In your reimplementation of this function, if you want to filter the *event* out, i.e.
-stop it being handled further, return true; otherwise return false.
+        In your reimplementation of this function, if you want to filter the *event* out, i.e.
+        stop it being handled further, return true; otherwise return false.
 
-Example:
+        Example:
 
-```
-class MainWindow : public QMainWindow
-{
-public:
-    MainWindow();
+        ```
+        class MainWindow : public QMainWindow
+        {
+        public:
+            MainWindow();
 
-protected:
-    bool eventFilter(QObject *obj, QEvent *ev) override;
+        protected:
+            bool eventFilter(QObject *obj, QEvent *ev) override;
 
-private:
-    QTextEdit *textEdit;
-};
+        private:
+            QTextEdit *textEdit;
+        };
 
-MainWindow::MainWindow()
-{
-    textEdit = new QTextEdit;
-    setCentralWidget(textEdit);
+        MainWindow::MainWindow()
+        {
+            textEdit = new QTextEdit;
+            setCentralWidget(textEdit);
 
-    textEdit->installEventFilter(this);
-}
-
-bool MainWindow::eventFilter(QObject *obj, QEvent *event)
-{
-    if (obj == textEdit) {
-        if (event->type() == QEvent::KeyPress) {
-            QKeyEvent *keyEvent = static_cast<QKeyEvent*>(event);
-            qDebug() << "Ate key press" << keyEvent->key();
-            return true;
-        } else {
-            return false;
+            textEdit->installEventFilter(this);
         }
-    } else {
-        // pass the event on to the parent class
-        return QMainWindow::eventFilter(obj, event);
-    }
-}
-```
 
-Notice in the example above that unhandled events are passed to the base class's
-eventFilter() function, since the base class might have reimplemented eventFilter() for
-its own internal purposes.
+        bool MainWindow::eventFilter(QObject *obj, QEvent *event)
+        {
+            if (obj == textEdit) {
+                if (event->type() == QEvent::KeyPress) {
+                    QKeyEvent *keyEvent = static_cast<QKeyEvent*>(event);
+                    qDebug() << "Ate key press" << keyEvent->key();
+                    return true;
+                } else {
+                    return false;
+                }
+            } else {
+                // pass the event on to the parent class
+                return QMainWindow::eventFilter(obj, event);
+            }
+        }
+        ```
 
-Some events, such as
-[QEvent::ShortcutOverride](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum)
-must be explicitly accepted (by calling
-[accept()](https://doc.qt.io/archives/qt-5.15/qevent.html#accept) on them) in order to
-prevent propagation.
+        Notice in the example above that unhandled events are passed to the base class's
+        eventFilter() function, since the base class might have reimplemented eventFilter() for
+        its own internal purposes.
 
-**Warning:** If you delete the receiver object in this function, be sure to return true.
-Otherwise, Qt will forward the event to the deleted object and the program might crash.
+        Some events, such as
+        [QEvent::ShortcutOverride](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum)
+        must be explicitly accepted (by calling
+        [accept()](https://doc.qt.io/archives/qt-5.15/qevent.html#accept) on them) in order to
+        prevent propagation.
 
-**See also**
-[installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)().
+        **Warning:** If you delete the receiver object in this function, be sure to return true.
+        Otherwise, Qt will forward the event to the deleted object and the program might crash.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        **See also**
+        [installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)().
 
-```python
-eventFilter(self, watched: PySide2.QtCore.QObject, event: PySide2.QtCore.QEvent) -> bool
-```
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter"""
+        ```python
+        eventFilter(self, watched: PySide2.QtCore.QObject, event: PySide2.QtCore.QEvent) -> bool
+        ```
+
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter"""
         ...
 
     def findChild(self, type: Any, name: Any) -> Any:
         """X.findChild(type, name) -> PythonQt.private.QObject
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### template \\<typename T\\> T QObject::findChild(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*name* \\= QString(), [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= ...) const
+        ### template \\<typename T\\> T QObject::findChild(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*name* \\= QString(), [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= ...) const
 
-Returns the child of this object that can be cast into type T and that is called *name*,
-or `nullptr` if there is no such object. Omitting the *name* argument causes all object
-names to be matched. The search is performed recursively, unless *options* specifies the
-option FindDirectChildrenOnly.
+        Returns the child of this object that can be cast into type T and that is called *name*,
+        or `nullptr` if there is no such object. Omitting the *name* argument causes all object
+        names to be matched. The search is performed recursively, unless *options* specifies the
+        option FindDirectChildrenOnly.
 
-If there is more than one child matching the search, the most direct ancestor is
-returned. If there are several direct ancestors, it is undefined which one will be
-returned. In that case,
-[findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)() should be
-used.
+        If there is more than one child matching the search, the most direct ancestor is
+        returned. If there are several direct ancestors, it is undefined which one will be
+        returned. In that case,
+        [findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)() should be
+        used.
 
-This example returns a child `QPushButton` of `parentWidget` named `"button1"`, even if
-the button isn't a direct child of the parent:
+        This example returns a child `QPushButton` of `parentWidget` named `"button1"`, even if
+        the button isn't a direct child of the parent:
 
-```
-QPushButton *button = parentWidget->findChild<QPushButton *>("button1");
-```
+        ```
+        QPushButton *button = parentWidget->findChild<QPushButton *>("button1");
+        ```
 
-This example returns a `QListWidget` child of `parentWidget`:
+        This example returns a `QListWidget` child of `parentWidget`:
 
-```
-QListWidget *list = parentWidget->findChild<QListWidget *>();
-```
+        ```
+        QListWidget *list = parentWidget->findChild<QListWidget *>();
+        ```
 
-This example returns a child `QPushButton` of `parentWidget` (its direct parent) named
-`"button1"`:
+        This example returns a child `QPushButton` of `parentWidget` (its direct parent) named
+        `"button1"`:
 
-```
-QPushButton *button = parentWidget->findChild<QPushButton *>("button1", Qt::FindDirectChildrenOnly);
-```
+        ```
+        QPushButton *button = parentWidget->findChild<QPushButton *>("button1", Qt::FindDirectChildrenOnly);
+        ```
 
-This example returns a `QListWidget` child of `parentWidget`, its direct parent:
+        This example returns a `QListWidget` child of `parentWidget`, its direct parent:
 
-```
-QListWidget *list = parentWidget->findChild<QListWidget *>(QString(), Qt::FindDirectChildrenOnly);
-```
+        ```
+        QListWidget *list = parentWidget->findChild<QListWidget *>(QString(), Qt::FindDirectChildrenOnly);
+        ```
 
-**See also**
-[findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)().
+        **See also**
+        [findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-findChild(self, arg__1: type, arg__2: str=...) -> object
-```
+        ```python
+        findChild(self, arg__1: type, arg__2: str=...) -> object
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#findChild"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#findChild"""
         ...
 
     def findChildren(self, type: Any, name: Any) -> tuple:
         """X.findChildren(type, name) -> tuple
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### template \\<typename T\\> [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<T\\> QObject::findChildren(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*name* \\= QString(), [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= Qt::FindChildrenRecursively) const
+        ### template \\<typename T\\> [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<T\\> QObject::findChildren(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*name* \\= QString(), [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= Qt::FindChildrenRecursively) const
 
-Returns all children of this object with the given *name* that can be cast to type T, or
-an empty list if there are no such objects. Omitting the *name* argument causes all
-object names to be matched. The search is performed recursively, unless *options*
-specifies the option FindDirectChildrenOnly.
+        Returns all children of this object with the given *name* that can be cast to type T, or
+        an empty list if there are no such objects. Omitting the *name* argument causes all
+        object names to be matched. The search is performed recursively, unless *options*
+        specifies the option FindDirectChildrenOnly.
 
-The following example shows how to find a list of child `QWidget`s of the specified
-`parentWidget` named `widgetname`:
+        The following example shows how to find a list of child `QWidget`s of the specified
+        `parentWidget` named `widgetname`:
 
-```
-QList<QWidget *> widgets = parentWidget.findChildren<QWidget *>("widgetname");
-```
+        ```
+        QList<QWidget *> widgets = parentWidget.findChildren<QWidget *>("widgetname");
+        ```
 
-This example returns all `QPushButton`s that are children of `parentWidget`:
+        This example returns all `QPushButton`s that are children of `parentWidget`:
 
-```
-QList<QPushButton *> allPButtons = parentWidget.findChildren<QPushButton *>();
-```
+        ```
+        QList<QPushButton *> allPButtons = parentWidget.findChildren<QPushButton *>();
+        ```
 
-This example returns all `QPushButton`s that are immediate children of `parentWidget`:
+        This example returns all `QPushButton`s that are immediate children of `parentWidget`:
 
-```
-QList<QPushButton *> childButtons = parentWidget.findChildren<QPushButton *>(QString(), Qt::FindDirectChildrenOnly);
-```
+        ```
+        QList<QPushButton *> childButtons = parentWidget.findChildren<QPushButton *>(QString(), Qt::FindDirectChildrenOnly);
+        ```
 
-**See also** [findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)().
+        **See also** [findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)().
 
-### template \\<typename T\\> [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<T\\> QObject::findChildren(const [QRegularExpression](https://doc.qt.io/archives/qt-5.15/qregularexpression.html) \\&*re*, [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= Qt::FindChildrenRecursively) const
+        ### template \\<typename T\\> [QList](https://doc.qt.io/archives/qt-5.15/qlist.html)\\<T\\> QObject::findChildren(const [QRegularExpression](https://doc.qt.io/archives/qt-5.15/qregularexpression.html) \\&*re*, [Qt::FindChildOptions](https://doc.qt.io/archives/qt-5.15/qt.html#FindChildOption-enum) *options* \\= Qt::FindChildrenRecursively) const
 
-This function overloads findChildren().
+        This function overloads findChildren().
 
-Returns the children of this object that can be cast to type T and that have names
-matching the regular expression *re*, or an empty list if there are no such objects. The
-search is performed recursively, unless *options* specifies the option
-FindDirectChildrenOnly.
+        Returns the children of this object that can be cast to type T and that have names
+        matching the regular expression *re*, or an empty list if there are no such objects. The
+        search is performed recursively, unless *options* specifies the option
+        FindDirectChildrenOnly.
 
-This function was introduced in Qt 5.0.
+        This function was introduced in Qt 5.0.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-findChildren(self, arg__1: type, arg__2: PySide2.QtCore.QRegExp) -> typing.Iterable
-findChildren(self, arg__1: type, arg__2: PySide2.QtCore.QRegularExpression) -> typing.Iterable
-findChildren(self, arg__1: type, arg__2: str=...) -> typing.Iterable
-```
+        ```python
+        findChildren(self, arg__1: type, arg__2: PySide2.QtCore.QRegExp) -> typing.Iterable
+        findChildren(self, arg__1: type, arg__2: PySide2.QtCore.QRegularExpression) -> typing.Iterable
+        findChildren(self, arg__1: type, arg__2: str=...) -> typing.Iterable
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren"""
         ...
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
@@ -153276,846 +153575,846 @@ Source: https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren"""
     def inherits(self, *args: Any, **kwargs: Any) -> bool:
         """Returns if the class inherits or is of given type name
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::inherits(const char \\**className*) const
+        ### bool QObject::inherits(const char \\**className*) const
 
-Returns `true` if this object is an instance of a class that inherits *className* or a
-[QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) subclass that inherits
-*className*; otherwise returns `false`.
+        Returns `true` if this object is an instance of a class that inherits *className* or a
+        [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) subclass that inherits
+        *className*; otherwise returns `false`.
 
-A class is considered to inherit itself.
+        A class is considered to inherit itself.
 
-Example:
+        Example:
 
-```
-QTimer *timer = new QTimer;         // QTimer inherits QObject
-timer->inherits("QTimer");          // returns true
-timer->inherits("QObject");         // returns true
-timer->inherits("QAbstractButton"); // returns false
+        ```
+        QTimer *timer = new QTimer;         // QTimer inherits QObject
+        timer->inherits("QTimer");          // returns true
+        timer->inherits("QObject");         // returns true
+        timer->inherits("QAbstractButton"); // returns false
 
-// QVBoxLayout inherits QObject and QLayoutItem
-QVBoxLayout *layout = new QVBoxLayout;
-layout->inherits("QObject");        // returns true
-layout->inherits("QLayoutItem");    // returns true (even though QLayoutItem is not a QObject)
-```
+        // QVBoxLayout inherits QObject and QLayoutItem
+        QVBoxLayout *layout = new QVBoxLayout;
+        layout->inherits("QObject");        // returns true
+        layout->inherits("QLayoutItem");    // returns true (even though QLayoutItem is not a QObject)
+        ```
 
-If you need to determine whether an object is an instance of a particular class for the
-purpose of casting it, consider using
-[qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)\\<Type
-\\*\\>(object) instead.
+        If you need to determine whether an object is an instance of a particular class for the
+        purpose of casting it, consider using
+        [qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)\\<Type
+        \\*\\>(object) instead.
 
-**See also** [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)()
-and [qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)().
+        **See also** [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)()
+        and [qobject\\_cast](https://doc.qt.io/archives/qt-5.15/qobject.html#qobject_cast)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-inherits(self, classname: str) -> bool
-```
+        ```python
+        inherits(self, classname: str) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#inherits"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#inherits"""
         ...
 
     def installEventFilter(self, filterObj: Any) -> None:
         """X.installEventFilter(filterObj)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::installEventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**filterObj*)
+        ### void QObject::installEventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**filterObj*)
 
-Installs an event filter *filterObj* on this object. For example:
+        Installs an event filter *filterObj* on this object. For example:
 
-```
-monitoredObj->installEventFilter(filterObj);
-```
+        ```
+        monitoredObj->installEventFilter(filterObj);
+        ```
 
-An event filter is an object that receives all events that are sent to this object. The
-filter can either stop the event or forward it to this object. The event filter
-*filterObj* receives events via its
-[eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() function.
-The [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)()
-function must return true if the event should be filtered, (i.e. stopped); otherwise it
-must return false.
+        An event filter is an object that receives all events that are sent to this object. The
+        filter can either stop the event or forward it to this object. The event filter
+        *filterObj* receives events via its
+        [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() function.
+        The [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)()
+        function must return true if the event should be filtered, (i.e. stopped); otherwise it
+        must return false.
 
-If multiple event filters are installed on a single object, the filter that was
-installed last is activated first.
+        If multiple event filters are installed on a single object, the filter that was
+        installed last is activated first.
 
-If *filterObj* has already been installed for this object, this function moves it so it
-acts as if it was installed last.
+        If *filterObj* has already been installed for this object, this function moves it so it
+        acts as if it was installed last.
 
-Here's a `KeyPressEater` class that eats the key presses of its monitored objects:
+        Here's a `KeyPressEater` class that eats the key presses of its monitored objects:
 
-```
-class KeyPressEater : public QObject
-{
-    Q_OBJECT
-    ...
+        ```
+        class KeyPressEater : public QObject
+        {
+            Q_OBJECT
+            ...
 
-protected:
-    bool eventFilter(QObject *obj, QEvent *event) override;
-};
+        protected:
+            bool eventFilter(QObject *obj, QEvent *event) override;
+        };
 
-bool KeyPressEater::eventFilter(QObject *obj, QEvent *event)
-{
-    if (event->type() == QEvent::KeyPress) {
-        QKeyEvent *keyEvent = static_cast<QKeyEvent *>(event);
-        qDebug("Ate key press %d", keyEvent->key());
-        return true;
-    } else {
-        // standard event processing
-        return QObject::eventFilter(obj, event);
-    }
-}
-```
+        bool KeyPressEater::eventFilter(QObject *obj, QEvent *event)
+        {
+            if (event->type() == QEvent::KeyPress) {
+                QKeyEvent *keyEvent = static_cast<QKeyEvent *>(event);
+                qDebug("Ate key press %d", keyEvent->key());
+                return true;
+            } else {
+                // standard event processing
+                return QObject::eventFilter(obj, event);
+            }
+        }
+        ```
 
-And here's how to install it on two widgets:
+        And here's how to install it on two widgets:
 
-```
-KeyPressEater *keyPressEater = new KeyPressEater(this);
-QPushButton *pushButton = new QPushButton(this);
-QListView *listView = new QListView(this);
+        ```
+        KeyPressEater *keyPressEater = new KeyPressEater(this);
+        QPushButton *pushButton = new QPushButton(this);
+        QListView *listView = new QListView(this);
 
-pushButton->installEventFilter(keyPressEater);
-listView->installEventFilter(keyPressEater);
-```
+        pushButton->installEventFilter(keyPressEater);
+        listView->installEventFilter(keyPressEater);
+        ```
 
-The [QShortcut](https://doc.qt.io/archives/qt-5.15/qshortcut.html) class, for example,
-uses this technique to intercept shortcut key presses.
+        The [QShortcut](https://doc.qt.io/archives/qt-5.15/qshortcut.html) class, for example,
+        uses this technique to intercept shortcut key presses.
 
-**Warning:** If you delete the receiver object in your
-[eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() function,
-be sure to return true. If you return false, Qt sends the event to the deleted object
-and the program will crash.
+        **Warning:** If you delete the receiver object in your
+        [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)() function,
+        be sure to return true. If you return false, Qt sends the event to the deleted object
+        and the program will crash.
 
-Note that the filtering object must be in the same thread as this object. If *filterObj*
-is in a different thread, this function does nothing. If either *filterObj* or this
-object are moved to a different thread after calling this function, the event filter
-will not be called until both objects have the same thread affinity again (it is *not*
-removed).
+        Note that the filtering object must be in the same thread as this object. If *filterObj*
+        is in a different thread, this function does nothing. If either *filterObj* or this
+        object are moved to a different thread after calling this function, the event filter
+        will not be called until both objects have the same thread affinity again (it is *not*
+        removed).
 
-**See also**
-[removeEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#removeEventFilter)(),
-[eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)(), and
-[event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
+        **See also**
+        [removeEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#removeEventFilter)(),
+        [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)(), and
+        [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-installEventFilter(self, filterObj: PySide2.QtCore.QObject) -> None
-```
+        ```python
+        installEventFilter(self, filterObj: PySide2.QtCore.QObject) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter"""
         ...
 
     def isSignalConnected(self, signal: Any) -> bool:
         """X.isSignalConnected(signal) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[protected]` bool QObject::isSignalConnected(const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*) const
+        ### `[protected]` bool QObject::isSignalConnected(const [QMetaMethod](https://doc.qt.io/archives/qt-5.15/qmetamethod.html) \\&*signal*) const
 
-Returns `true` if the *signal* is connected to at least one receiver, otherwise returns
-`false`.
+        Returns `true` if the *signal* is connected to at least one receiver, otherwise returns
+        `false`.
 
-*signal* must be a signal member of this object, otherwise the behaviour is undefined.
+        *signal* must be a signal member of this object, otherwise the behaviour is undefined.
 
-```
-static const QMetaMethod valueChangedSignal = QMetaMethod::fromSignal(&MyObject::valueChanged);
-if (isSignalConnected(valueChangedSignal)) {
-    QByteArray data;
-    data = get_the_value();       // expensive operation
-    emit valueChanged(data);
-}
-```
+        ```
+        static const QMetaMethod valueChangedSignal = QMetaMethod::fromSignal(&MyObject::valueChanged);
+        if (isSignalConnected(valueChangedSignal)) {
+            QByteArray data;
+            data = get_the_value();       // expensive operation
+            emit valueChanged(data);
+        }
+        ```
 
-As the code snippet above illustrates, you can use this function to avoid emitting a
-signal that nobody listens to.
+        As the code snippet above illustrates, you can use this function to avoid emitting a
+        signal that nobody listens to.
 
-**Warning:** This function violates the object-oriented principle of modularity.
-However, it might be useful when you need to perform expensive initialization only if
-something is connected to a signal.
+        **Warning:** This function violates the object-oriented principle of modularity.
+        However, it might be useful when you need to perform expensive initialization only if
+        something is connected to a signal.
 
-This function was introduced in Qt 5.0.
+        This function was introduced in Qt 5.0.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-isSignalConnected(self, signal: PySide2.QtCore.QMetaMethod) -> bool
-```
+        ```python
+        isSignalConnected(self, signal: PySide2.QtCore.QMetaMethod) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isSignalConnected"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isSignalConnected"""
         ...
 
     def isWidgetType(self) -> bool:
         """X.isWidgetType() -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::isWidgetType() const
+        ### bool QObject::isWidgetType() const
 
-Returns `true` if the object is a widget; otherwise returns `false`.
+        Returns `true` if the object is a widget; otherwise returns `false`.
 
-Calling this function is equivalent to calling `inherits("QWidget")`, except that it is
-much faster.
+        Calling this function is equivalent to calling `inherits("QWidget")`, except that it is
+        much faster.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-isWidgetType(self) -> bool
-```
+        ```python
+        isWidgetType(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isWidgetType"""
         ...
 
     def isWindowType(self) -> bool:
         """X.isWindowType() -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::isWindowType() const
+        ### bool QObject::isWindowType() const
 
-Returns `true` if the object is a window; otherwise returns `false`.
+        Returns `true` if the object is a window; otherwise returns `false`.
 
-Calling this function is equivalent to calling `inherits("QWindow")`, except that it is
-much faster.
+        Calling this function is equivalent to calling `inherits("QWindow")`, except that it is
+        much faster.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-isWindowType(self) -> bool
-```
+        ```python
+        isWindowType(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isWindowType"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#isWindowType"""
         ...
 
     def killTimer(self, id: int) -> None:
         """X.killTimer(id)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::killTimer(int *id*)
+        ### void QObject::killTimer(int *id*)
 
-Kills the timer with timer identifier, *id*.
+        Kills the timer with timer identifier, *id*.
 
-The timer identifier is returned by
-[startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)() when a timer
-event is started.
+        The timer identifier is returned by
+        [startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)() when a timer
+        event is started.
 
-**See also** [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)()
-and [startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)().
+        **See also** [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)()
+        and [startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-killTimer(self, id: int) -> None
-```
+        ```python
+        killTimer(self, id: int) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer"""
         ...
 
     def metaObject(self) -> Any:
         """X.metaObject() -> PythonQt.QtCore.QMetaObject
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual]` const [QMetaObject](https://doc.qt.io/archives/qt-5.15/qmetaobject.html) \\*QObject::metaObject() const
+        ### `[virtual]` const [QMetaObject](https://doc.qt.io/archives/qt-5.15/qmetaobject.html) \\*QObject::metaObject() const
 
-Returns a pointer to the meta-object of this object.
+        Returns a pointer to the meta-object of this object.
 
-A meta-object contains information about a class that inherits
-[QObject](https://doc.qt.io/archives/qt-5.15/qobject.html), e.g. class name, superclass
-name, properties, signals and slots. Every
-[QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) subclass that contains the
-[Q\\_OBJECT](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_OBJECT) macro will have a
-meta-object.
+        A meta-object contains information about a class that inherits
+        [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html), e.g. class name, superclass
+        name, properties, signals and slots. Every
+        [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html) subclass that contains the
+        [Q\\_OBJECT](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_OBJECT) macro will have a
+        meta-object.
 
-The meta-object information is required by the signal/slot connection mechanism and the
-property system. The
-[inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)() function also
-makes use of the meta-object.
+        The meta-object information is required by the signal/slot connection mechanism and the
+        property system. The
+        [inherits](https://doc.qt.io/archives/qt-5.15/qobject.html#inherits)() function also
+        makes use of the meta-object.
 
-If you have no pointer to an actual object instance but still want to access the
-meta-object of a class, you can use
-[staticMetaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#staticMetaObject-var).
+        If you have no pointer to an actual object instance but still want to access the
+        meta-object of a class, you can use
+        [staticMetaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#staticMetaObject-var).
 
-Example:
+        Example:
 
-```
-QObject *obj = new QPushButton;
-obj->metaObject()->className();             // returns "QPushButton"
+        ```
+        QObject *obj = new QPushButton;
+        obj->metaObject()->className();             // returns "QPushButton"
 
-QPushButton::staticMetaObject.className();  // returns "QPushButton"
-```
+        QPushButton::staticMetaObject.className();  // returns "QPushButton"
+        ```
 
-**See also**
-[staticMetaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#staticMetaObject-var).
+        **See also**
+        [staticMetaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#staticMetaObject-var).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-metaObject(self) -> PySide2.QtCore.QMetaObject
-```
+        ```python
+        metaObject(self) -> PySide2.QtCore.QMetaObject
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject"""
         ...
 
     def moveToThread(self, thread: Any) -> None:
         """X.moveToThread(thread)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::moveToThread([QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) \\**targetThread*)
+        ### void QObject::moveToThread([QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) \\**targetThread*)
 
-Changes the thread affinity for this object and its children. The object cannot be moved
-if it has a parent. Event processing will continue in the *targetThread*.
+        Changes the thread affinity for this object and its children. The object cannot be moved
+        if it has a parent. Event processing will continue in the *targetThread*.
 
-To move an object to the main thread, use
-[QApplication::instance](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#instance)()
-to retrieve a pointer to the current application, and then use
-[QApplication::thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() to
-retrieve the thread in which the application lives. For example:
+        To move an object to the main thread, use
+        [QApplication::instance](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#instance)()
+        to retrieve a pointer to the current application, and then use
+        [QApplication::thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)() to
+        retrieve the thread in which the application lives. For example:
 
-```
-myObject->moveToThread(QApplication::instance()->thread());
-```
+        ```
+        myObject->moveToThread(QApplication::instance()->thread());
+        ```
 
-If *targetThread* is `nullptr`, all event processing for this object and its children
-stops, as they are no longer associated with any thread.
+        If *targetThread* is `nullptr`, all event processing for this object and its children
+        stops, as they are no longer associated with any thread.
 
-Note that all active timers for the object will be reset. The timers are first stopped
-in the current thread and restarted (with the same interval) in the *targetThread*. As a
-result, constantly moving an object between threads can postpone timer events
-indefinitely.
+        Note that all active timers for the object will be reset. The timers are first stopped
+        in the current thread and restarted (with the same interval) in the *targetThread*. As a
+        result, constantly moving an object between threads can postpone timer events
+        indefinitely.
 
-A [QEvent::ThreadChange](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event
-is sent to this object just before the thread affinity is changed. You can handle this
-event to perform any special processing. Note that any new events that are posted to
-this object will be handled in the *targetThread*, provided it is not `nullptr`: when it
-is `nullptr`, no event processing for this object or its children can happen, as they
-are no longer associated with any thread.
+        A [QEvent::ThreadChange](https://doc.qt.io/archives/qt-5.15/qevent.html#Type-enum) event
+        is sent to this object just before the thread affinity is changed. You can handle this
+        event to perform any special processing. Note that any new events that are posted to
+        this object will be handled in the *targetThread*, provided it is not `nullptr`: when it
+        is `nullptr`, no event processing for this object or its children can happen, as they
+        are no longer associated with any thread.
 
-**Warning:** This function is *not* thread-safe; the current thread must be same as the
-current thread affinity. In other words, this function can only "push" an object from
-the current thread to another thread, it cannot "pull" an object from any arbitrary
-thread to the current thread. There is one exception to this rule however: objects with
-no thread affinity can be "pulled" to the current thread.
+        **Warning:** This function is *not* thread-safe; the current thread must be same as the
+        current thread affinity. In other words, this function can only "push" an object from
+        the current thread to another thread, it cannot "pull" an object from any arbitrary
+        thread to the current thread. There is one exception to this rule however: objects with
+        no thread affinity can be "pulled" to the current thread.
 
-**See also** [thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)().
+        **See also** [thread](https://doc.qt.io/archives/qt-5.15/qobject.html#thread)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-moveToThread(self, thread: PySide2.QtCore.QThread) -> None
-```
+        ```python
+        moveToThread(self, thread: PySide2.QtCore.QThread) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread"""
         ...
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
         """Native PythonQt.private.QObject.objectNameChanged; argument details are not documented.
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[signal]` void QObject::objectNameChanged(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*objectName*)
+        ### `[signal]` void QObject::objectNameChanged(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*objectName*)
 
-This signal is emitted after the object's name has been changed. The new object name is
-passed as *objectName*.
+        This signal is emitted after the object's name has been changed. The new object name is
+        passed as *objectName*.
 
-**Note:** This is a private signal. It can be used in signal connections but cannot be
-emitted by the user.
+        **Note:** This is a private signal. It can be used in signal connections but cannot be
+        emitted by the user.
 
-**Note:** Notifier signal for property
-[objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop).
+        **Note:** Notifier signal for property
+        [objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop).
 
-**See also**
-[QObject::objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop).
+        **See also**
+        [QObject::objectName](https://doc.qt.io/archives/qt-5.15/qobject.html#objectName-prop).
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#objectNameChanged"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#objectNameChanged"""
         ...
 
     def parent(self) -> Any:
         """X.parent() -> PythonQt.private.QObject
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\*QObject::parent() const
+        ### [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\*QObject::parent() const
 
-Returns a pointer to the parent object.
+        Returns a pointer to the parent object.
 
-**See also** [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)()
-and [children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)().
+        **See also** [setParent](https://doc.qt.io/archives/qt-5.15/qobject.html#setParent)()
+        and [children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-parent(self) -> PySide2.QtCore.QObject
-```
+        ```python
+        parent(self) -> PySide2.QtCore.QObject
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#parent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#parent"""
         ...
 
     def property(self, name: str) -> Any:
         """X.property(name) -> object
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html) QObject::property(const char \\**name*) const
+        ### [QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html) QObject::property(const char \\**name*) const
 
-Returns the value of the object's *name* property.
+        Returns the value of the object's *name* property.
 
-If no such property exists, the returned variant is invalid.
+        If no such property exists, the returned variant is invalid.
 
-Information about all available properties is provided through the
-[metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() and
-[dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
+        Information about all available properties is provided through the
+        [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() and
+        [dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
 
-**See also**
-[setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)(),
-[QVariant::isValid](https://doc.qt.io/archives/qt-5.15/qvariant.html#isValid)(),
-[metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)(), and
-[dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
+        **See also**
+        [setProperty](https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty)(),
+        [QVariant::isValid](https://doc.qt.io/archives/qt-5.15/qvariant.html#isValid)(),
+        [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)(), and
+        [dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-property(self, name: str) -> typing.Any
-```
+        ```python
+        property(self, name: str) -> typing.Any
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#property"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#property"""
         ...
 
     def removeEventFilter(self, obj: Any) -> None:
         """X.removeEventFilter(obj)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::removeEventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**obj*)
+        ### void QObject::removeEventFilter([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**obj*)
 
-Removes an event filter object *obj* from this object. The request is ignored if such an
-event filter has not been installed.
+        Removes an event filter object *obj* from this object. The request is ignored if such an
+        event filter has not been installed.
 
-All event filters for this object are automatically removed when this object is
-destroyed.
+        All event filters for this object are automatically removed when this object is
+        destroyed.
 
-It is always safe to remove an event filter, even during event filter activation (i.e.
-from the [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)()
-function).
+        It is always safe to remove an event filter, even during event filter activation (i.e.
+        from the [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)()
+        function).
 
-**See also**
-[installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)(),
-[eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)(), and
-[event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
+        **See also**
+        [installEventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#installEventFilter)(),
+        [eventFilter](https://doc.qt.io/archives/qt-5.15/qobject.html#eventFilter)(), and
+        [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-removeEventFilter(self, obj: PySide2.QtCore.QObject) -> None
-```
+        ```python
+        removeEventFilter(self, obj: PySide2.QtCore.QObject) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#removeEventFilter"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#removeEventFilter"""
         ...
 
     def sender(self) -> Any:
         """X.sender() -> PythonQt.private.QObject
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[protected]` [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\*QObject::sender() const
+        ### `[protected]` [QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\*QObject::sender() const
 
-Returns a pointer to the object that sent the signal, if called in a slot activated by a
-signal; otherwise it returns `nullptr`. The pointer is valid only during the execution
-of the slot that calls this function from this object's thread context.
+        Returns a pointer to the object that sent the signal, if called in a slot activated by a
+        signal; otherwise it returns `nullptr`. The pointer is valid only during the execution
+        of the slot that calls this function from this object's thread context.
 
-The pointer returned by this function becomes invalid if the sender is destroyed, or if
-the slot is disconnected from the sender's signal.
+        The pointer returned by this function becomes invalid if the sender is destroyed, or if
+        the slot is disconnected from the sender's signal.
 
-**Warning:** This function violates the object-oriented principle of modularity.
-However, getting access to the sender might be useful when many signals are connected to
-a single slot.
+        **Warning:** This function violates the object-oriented principle of modularity.
+        However, getting access to the sender might be useful when many signals are connected to
+        a single slot.
 
-**Warning:** As mentioned above, the return value of this function is not valid when the
-slot is called via a
-[Qt::DirectConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
-from a thread different from this object's thread. Do not use this function in this type
-of scenario.
+        **Warning:** As mentioned above, the return value of this function is not valid when the
+        slot is called via a
+        [Qt::DirectConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
+        from a thread different from this object's thread. Do not use this function in this type
+        of scenario.
 
-**See also**
-[senderSignalIndex](https://doc.qt.io/archives/qt-5.15/qobject.html#senderSignalIndex)().
+        **See also**
+        [senderSignalIndex](https://doc.qt.io/archives/qt-5.15/qobject.html#senderSignalIndex)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-sender(self) -> PySide2.QtCore.QObject
-```
+        ```python
+        sender(self) -> PySide2.QtCore.QObject
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#sender"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#sender"""
         ...
 
     def senderSignalIndex(self) -> int:
         """X.senderSignalIndex() -> int
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[protected]` int QObject::senderSignalIndex() const
+        ### `[protected]` int QObject::senderSignalIndex() const
 
-Returns the meta-method index of the signal that called the currently executing slot,
-which is a member of the class returned by
-[sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(). If called outside of
-a slot activated by a signal, -1 is returned.
+        Returns the meta-method index of the signal that called the currently executing slot,
+        which is a member of the class returned by
+        [sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(). If called outside of
+        a slot activated by a signal, -1 is returned.
 
-For signals with default parameters, this function will always return the index with all
-parameters, regardless of which was used with
-[connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)(). For example, the
-signal `destroyed(QObject *obj = \\nullptr)` will have two different indexes (with and
-without the parameter), but this function will always return the index with a parameter.
-This does not apply when overloading signals with different parameters.
+        For signals with default parameters, this function will always return the index with all
+        parameters, regardless of which was used with
+        [connect](https://doc.qt.io/archives/qt-5.15/qobject.html#connect)(). For example, the
+        signal `destroyed(QObject *obj = \\nullptr)` will have two different indexes (with and
+        without the parameter), but this function will always return the index with a parameter.
+        This does not apply when overloading signals with different parameters.
 
-**Warning:** This function violates the object-oriented principle of modularity.
-However, getting access to the signal index might be useful when many signals are
-connected to a single slot.
+        **Warning:** This function violates the object-oriented principle of modularity.
+        However, getting access to the signal index might be useful when many signals are
+        connected to a single slot.
 
-**Warning:** The return value of this function is not valid when the slot is called via
-a [Qt::DirectConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
-from a thread different from this object's thread. Do not use this function in this type
-of scenario.
+        **Warning:** The return value of this function is not valid when the slot is called via
+        a [Qt::DirectConnection](https://doc.qt.io/archives/qt-5.15/qt.html#ConnectionType-enum)
+        from a thread different from this object's thread. Do not use this function in this type
+        of scenario.
 
-This function was introduced in Qt 4.8.
+        This function was introduced in Qt 4.8.
 
-**See also** [sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(),
-[QMetaObject::indexOfSignal](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#indexOfSignal)(),
-and [QMetaObject::method](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#method)().
+        **See also** [sender](https://doc.qt.io/archives/qt-5.15/qobject.html#sender)(),
+        [QMetaObject::indexOfSignal](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#indexOfSignal)(),
+        and [QMetaObject::method](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#method)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-senderSignalIndex(self) -> int
-```
+        ```python
+        senderSignalIndex(self) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#senderSignalIndex"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#senderSignalIndex"""
         ...
 
     def setObjectName(self, name: str) -> None:
         """X.setObjectName(name)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setObjectName(self, name: str) -> None
-```
+        ```python
+        setObjectName(self, name: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setObjectName"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setObjectName"""
         ...
 
     def setParent(self, parent: Any) -> None:
         """X.setParent(parent)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QObject::setParent([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**parent*)
+        ### void QObject::setParent([QObject](https://doc.qt.io/archives/qt-5.15/qobject.html#QObject) \\**parent*)
 
-Makes the object a child of *parent*.
+        Makes the object a child of *parent*.
 
-**See also** [parent](https://doc.qt.io/archives/qt-5.15/qobject.html#parent)() and
-[children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)().
+        **See also** [parent](https://doc.qt.io/archives/qt-5.15/qobject.html#parent)() and
+        [children](https://doc.qt.io/archives/qt-5.15/qobject.html#children)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setParent(self, parent: PySide2.QtCore.QObject) -> None
-```
+        ```python
+        setParent(self, parent: PySide2.QtCore.QObject) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setParent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setParent"""
         ...
 
     def setProperty(self, name: str, value: Any) -> bool:
         """X.setProperty(name, value) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::setProperty(const char \\**name*, const [QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html) \\&*value*)
+        ### bool QObject::setProperty(const char \\**name*, const [QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html) \\&*value*)
 
-Sets the value of the object's *name* property to *value*.
+        Sets the value of the object's *name* property to *value*.
 
-If the property is defined in the class using
-[Q\\_PROPERTY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_PROPERTY) then true is
-returned on success and false otherwise. If the property is not defined using
-[Q\\_PROPERTY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_PROPERTY), and therefore
-not listed in the meta-object, it is added as a dynamic property and false is returned.
+        If the property is defined in the class using
+        [Q\\_PROPERTY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_PROPERTY) then true is
+        returned on success and false otherwise. If the property is not defined using
+        [Q\\_PROPERTY](https://doc.qt.io/archives/qt-5.15/qobject.html#Q_PROPERTY), and therefore
+        not listed in the meta-object, it is added as a dynamic property and false is returned.
 
-Information about all available properties is provided through the
-[metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() and
-[dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
+        Information about all available properties is provided through the
+        [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)() and
+        [dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)().
 
-Dynamic properties can be queried again using
-[property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)() and can be
-removed by setting the property value to an invalid
-[QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html). Changing the value of a
-dynamic property causes a
-[QDynamicPropertyChangeEvent](https://doc.qt.io/archives/qt-5.15/qdynamicpropertychangeevent.html)
-to be sent to the object.
+        Dynamic properties can be queried again using
+        [property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)() and can be
+        removed by setting the property value to an invalid
+        [QVariant](https://doc.qt.io/archives/qt-5.15/qvariant.html). Changing the value of a
+        dynamic property causes a
+        [QDynamicPropertyChangeEvent](https://doc.qt.io/archives/qt-5.15/qdynamicpropertychangeevent.html)
+        to be sent to the object.
 
-**Note:** Dynamic properties starting with "\\_q\\_" are reserved for internal purposes.
+        **Note:** Dynamic properties starting with "\\_q\\_" are reserved for internal purposes.
 
-**See also** [property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)(),
-[metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)(),
-[dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)(),
-and
-[QMetaProperty::write](https://doc.qt.io/archives/qt-5.15/qmetaproperty.html#write)().
+        **See also** [property](https://doc.qt.io/archives/qt-5.15/qobject.html#property)(),
+        [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)(),
+        [dynamicPropertyNames](https://doc.qt.io/archives/qt-5.15/qobject.html#dynamicPropertyNames)(),
+        and
+        [QMetaProperty::write](https://doc.qt.io/archives/qt-5.15/qmetaproperty.html#write)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setProperty(self, name: str, value: typing.Any) -> bool
-```
+        ```python
+        setProperty(self, name: str, value: typing.Any) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#setProperty"""
         ...
 
     def signalsBlocked(self) -> bool:
         """X.signalsBlocked() -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QObject::signalsBlocked() const
+        ### bool QObject::signalsBlocked() const
 
-Returns `true` if signals are blocked; otherwise returns `false`.
+        Returns `true` if signals are blocked; otherwise returns `false`.
 
-Signals are not blocked by default.
+        Signals are not blocked by default.
 
-**See also**
-[blockSignals](https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals)() and
-[QSignalBlocker](https://doc.qt.io/archives/qt-5.15/qsignalblocker.html).
+        **See also**
+        [blockSignals](https://doc.qt.io/archives/qt-5.15/qobject.html#blockSignals)() and
+        [QSignalBlocker](https://doc.qt.io/archives/qt-5.15/qsignalblocker.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-signalsBlocked(self) -> bool
-```
+        ```python
+        signalsBlocked(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#signalsBlocked"""
         ...
 
     def startTimer(self, interval: int, timerType: Any) -> int:
         """X.startTimer(interval, timerType) -> int
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### int QObject::startTimer(int *time*, [Qt::TimerType](https://doc.qt.io/archives/qt-5.15/qt.html#TimerType-enum) *timerType* \\= Qt::CoarseTimer)
+        ### int QObject::startTimer(int *time*, [Qt::TimerType](https://doc.qt.io/archives/qt-5.15/qt.html#TimerType-enum) *timerType* \\= Qt::CoarseTimer)
 
-This is an overloaded function.
+        This is an overloaded function.
 
-Starts a timer and returns a timer identifier, or returns zero if it could not start a
-timer.
+        Starts a timer and returns a timer identifier, or returns zero if it could not start a
+        timer.
 
-A timer event will occur every *time* interval until
-[killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)() is called. If
-*time* is equal to `std::chrono::duration::zero()`, then the timer event occurs once
-every time there are no more window system events to process.
+        A timer event will occur every *time* interval until
+        [killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)() is called. If
+        *time* is equal to `std::chrono::duration::zero()`, then the timer event occurs once
+        every time there are no more window system events to process.
 
-The virtual [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)()
-function is called with the
-[QTimerEvent](https://doc.qt.io/archives/qt-5.15/qtimerevent.html) event parameter class
-when a timer event occurs. Reimplement this function to get timer events.
+        The virtual [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)()
+        function is called with the
+        [QTimerEvent](https://doc.qt.io/archives/qt-5.15/qtimerevent.html) event parameter class
+        when a timer event occurs. Reimplement this function to get timer events.
 
-If multiple timers are running, the
-[QTimerEvent::timerId](https://doc.qt.io/archives/qt-5.15/qtimerevent.html#timerId)()
-can be used to find out which timer was activated.
+        If multiple timers are running, the
+        [QTimerEvent::timerId](https://doc.qt.io/archives/qt-5.15/qtimerevent.html#timerId)()
+        can be used to find out which timer was activated.
 
-Example:
+        Example:
 
-```
-class MyObject : public QObject
-{
-    Q_OBJECT
+        ```
+        class MyObject : public QObject
+        {
+            Q_OBJECT
 
-public:
-    MyObject(QObject *parent = nullptr);
+        public:
+            MyObject(QObject *parent = nullptr);
 
-protected:
-    void timerEvent(QTimerEvent *event) override;
-};
+        protected:
+            void timerEvent(QTimerEvent *event) override;
+        };
 
-MyObject::MyObject(QObject *parent)
-    : QObject(parent)
-{
-    startTimer(50);     // 50-millisecond timer
-    startTimer(1000);   // 1-second timer
-    startTimer(60000);  // 1-minute timer
+        MyObject::MyObject(QObject *parent)
+            : QObject(parent)
+        {
+            startTimer(50);     // 50-millisecond timer
+            startTimer(1000);   // 1-second timer
+            startTimer(60000);  // 1-minute timer
 
-    using namespace std::chrono;
-    startTimer(milliseconds(50));
-    startTimer(seconds(1));
-    startTimer(minutes(1));
+            using namespace std::chrono;
+            startTimer(milliseconds(50));
+            startTimer(seconds(1));
+            startTimer(minutes(1));
 
-    // since C++14 we can use std::chrono::duration literals, e.g.:
-    startTimer(100ms);
-    startTimer(5s);
-    startTimer(2min);
-    startTimer(1h);
-}
+            // since C++14 we can use std::chrono::duration literals, e.g.:
+            startTimer(100ms);
+            startTimer(5s);
+            startTimer(2min);
+            startTimer(1h);
+        }
 
-void MyObject::timerEvent(QTimerEvent *event)
-{
-    qDebug() << "Timer ID:" << event->timerId();
-}
-```
+        void MyObject::timerEvent(QTimerEvent *event)
+        {
+            qDebug() << "Timer ID:" << event->timerId();
+        }
+        ```
 
-Note that [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html)'s accuracy depends on
-the underlying operating system and hardware. The *timerType* argument allows you to
-customize the accuracy of the timer. See
-[Qt::TimerType](https://doc.qt.io/archives/qt-5.15/qt.html#TimerType-enum) for
-information on the different timer types. Most platforms support an accuracy of 20
-milliseconds; some provide more. If Qt is unable to deliver the requested number of
-timer events, it will silently discard some.
+        Note that [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html)'s accuracy depends on
+        the underlying operating system and hardware. The *timerType* argument allows you to
+        customize the accuracy of the timer. See
+        [Qt::TimerType](https://doc.qt.io/archives/qt-5.15/qt.html#TimerType-enum) for
+        information on the different timer types. Most platforms support an accuracy of 20
+        milliseconds; some provide more. If Qt is unable to deliver the requested number of
+        timer events, it will silently discard some.
 
-The [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) class provides a high-level
-programming interface with single-shot timers and timer signals instead of events. There
-is also a [QBasicTimer](https://doc.qt.io/archives/qt-5.15/qbasictimer.html) class that
-is more lightweight than [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) and
-less clumsy than using timer IDs directly.
+        The [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) class provides a high-level
+        programming interface with single-shot timers and timer signals instead of events. There
+        is also a [QBasicTimer](https://doc.qt.io/archives/qt-5.15/qbasictimer.html) class that
+        is more lightweight than [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) and
+        less clumsy than using timer IDs directly.
 
-This function was introduced in Qt 5.9.
+        This function was introduced in Qt 5.9.
 
-**See also** [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)(),
-[killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)(), and
-[QTimer::singleShot](https://doc.qt.io/archives/qt-5.15/qtimer.html#singleShot)().
+        **See also** [timerEvent](https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent)(),
+        [killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)(), and
+        [QTimer::singleShot](https://doc.qt.io/archives/qt-5.15/qtimer.html#singleShot)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-startTimer(self, interval: int, timerType: PySide2.QtCore.Qt.TimerType=...) -> int
-```
+        ```python
+        startTimer(self, interval: int, timerType: PySide2.QtCore.Qt.TimerType=...) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer"""
         ...
 
     def thread(self) -> Any:
         """X.thread()
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) \\*QObject::thread() const
+        ### [QThread](https://doc.qt.io/archives/qt-5.15/qthread.html) \\*QObject::thread() const
 
-Returns the thread in which the object lives.
+        Returns the thread in which the object lives.
 
-**See also**
-[moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)().
+        **See also**
+        [moveToThread](https://doc.qt.io/archives/qt-5.15/qobject.html#moveToThread)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-thread(self) -> PySide2.QtCore.QThread
-```
+        ```python
+        thread(self) -> PySide2.QtCore.QThread
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#thread"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#thread"""
         ...
 
     def timerEvent(self, event: Any) -> None:
         """X.timerEvent(event)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[virtual protected]` void QObject::timerEvent([QTimerEvent](https://doc.qt.io/archives/qt-5.15/qtimerevent.html) \\**event*)
+        ### `[virtual protected]` void QObject::timerEvent([QTimerEvent](https://doc.qt.io/archives/qt-5.15/qtimerevent.html) \\**event*)
 
-This event handler can be reimplemented in a subclass to receive timer events for the
-object.
+        This event handler can be reimplemented in a subclass to receive timer events for the
+        object.
 
-[QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) provides a higher-level
-interface to the timer functionality, and also more general information about timers.
-The timer event is passed in the *event* parameter.
+        [QTimer](https://doc.qt.io/archives/qt-5.15/qtimer.html) provides a higher-level
+        interface to the timer functionality, and also more general information about timers.
+        The timer event is passed in the *event* parameter.
 
-**See also** [startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)(),
-[killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)(), and
-[event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
+        **See also** [startTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#startTimer)(),
+        [killTimer](https://doc.qt.io/archives/qt-5.15/qobject.html#killTimer)(), and
+        [event](https://doc.qt.io/archives/qt-5.15/qobject.html#event)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-timerEvent(self, event: PySide2.QtCore.QTimerEvent) -> None
-```
+        ```python
+        timerEvent(self, event: PySide2.QtCore.QTimerEvent) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#timerEvent"""
         ...
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
         """X.tr(text, ambig, n) -> str
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[static]` [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) QObject::tr(const char \\**sourceText*, const char \\**disambiguation* \\= nullptr, int *n* \\= -1)
+        ### `[static]` [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) QObject::tr(const char \\**sourceText*, const char \\**disambiguation* \\= nullptr, int *n* \\= -1)
 
-Returns a translated version of *sourceText*, optionally based on a *disambiguation*
-string and value of *n* for strings containing plurals; otherwise returns
-[QString::fromUtf8](https://doc.qt.io/archives/qt-5.15/qstring.html#fromUtf8)(*sourceText*)
-if no appropriate translated string is available.
+        Returns a translated version of *sourceText*, optionally based on a *disambiguation*
+        string and value of *n* for strings containing plurals; otherwise returns
+        [QString::fromUtf8](https://doc.qt.io/archives/qt-5.15/qstring.html#fromUtf8)(*sourceText*)
+        if no appropriate translated string is available.
 
-Example:
+        Example:
 
-```
-void MainWindow::createActions()
-{
-    QMenu *fileMenu = menuBar()->addMenu(tr("&File"));
-    ...
-```
+        ```
+        void MainWindow::createActions()
+        {
+            QMenu *fileMenu = menuBar()->addMenu(tr("&File"));
+            ...
+        ```
 
-If the same *sourceText* is used in different roles within the same context, an
-additional identifying string may be passed in *disambiguation* (`nullptr` by default).
-In Qt 4.4 and earlier, this was the preferred way to pass comments to translators.
+        If the same *sourceText* is used in different roles within the same context, an
+        additional identifying string may be passed in *disambiguation* (`nullptr` by default).
+        In Qt 4.4 and earlier, this was the preferred way to pass comments to translators.
 
-Example:
+        Example:
 
-```
-MyWindow::MyWindow()
-{
-    QLabel *senderLabel = new QLabel(tr("Name:"));
-    QLabel *recipientLabel = new QLabel(tr("Name:", "recipient"));
-    ...
-```
+        ```
+        MyWindow::MyWindow()
+        {
+            QLabel *senderLabel = new QLabel(tr("Name:"));
+            QLabel *recipientLabel = new QLabel(tr("Name:", "recipient"));
+            ...
+        ```
 
-See [Writing Source Code for
-Translation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html) for a
-detailed description of Qt's translation mechanisms in general, and the
-[Disambiguation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html#disambiguation)
-section for information on disambiguation.
+        See [Writing Source Code for
+        Translation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html) for a
+        detailed description of Qt's translation mechanisms in general, and the
+        [Disambiguation](https://doc.qt.io/archives/qt-5.15/i18n-source-translation.html#disambiguation)
+        section for information on disambiguation.
 
-**Warning:** This method is reentrant only if all translators are installed *before*
-calling this method. Installing or removing translators while performing translations is
-not supported. Doing so will probably result in crashes or other undesirable behavior.
+        **Warning:** This method is reentrant only if all translators are installed *before*
+        calling this method. Installing or removing translators while performing translations is
+        not supported. Doing so will probably result in crashes or other undesirable behavior.
 
-**See also**
-[QCoreApplication::translate](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#translate)()
-and [Internationalization with
-Qt](https://doc.qt.io/archives/qt-5.15/internationalization.html).
+        **See also**
+        [QCoreApplication::translate](https://doc.qt.io/archives/qt-5.15/qcoreapplication.html#translate)()
+        and [Internationalization with
+        Qt](https://doc.qt.io/archives/qt-5.15/internationalization.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-tr(self, arg__1: str, arg__2: str=..., arg__3: int=...) -> str
-```
+        ```python
+        tr(self, arg__1: str, arg__2: str=..., arg__3: int=...) -> str
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qobject.html#tr"""
+        Source: https://doc.qt.io/archives/qt-5.15/qobject.html#tr"""
         ...
     objectName: str
     'Qt 5 reference:\n\n### objectName : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)\n\nThis property holds the name of this object\n\nYou can find an object by name (and type) using\n[findChild](https://doc.qt.io/archives/qt-5.15/qobject.html#findChild)(). You can find a\nset of objects with\n[findChildren](https://doc.qt.io/archives/qt-5.15/qobject.html#findChildren)().\n\n```\nqDebug("MyClass::setPrecision(): (%s) invalid precision %f",\n       qPrintable(objectName()), newPrecision);\n```\n\nBy default, this property contains an empty string.\n\n**Access functions:**\n\n| QString | **objectName**() const |\n| --- | --- |\n| void | **setObjectName**(const QString \\&*name*) |\n\n**Notifier signal:**\n\n| void | **[objectNameChanged](https://doc.qt.io/archives/qt-5.15/qobject.html#objectNameChanged)**(const QString \\&*objectName*) | \\[see note below\\] |\n| --- | --- | --- |\n\n**Note:** This is a private signal. It can be used in signal connections but cannot be\nemitted by the user.\n\n**See also** [metaObject](https://doc.qt.io/archives/qt-5.15/qobject.html#metaObject)()\nand\n[QMetaObject::className](https://doc.qt.io/archives/qt-5.15/qmetaobject.html#className)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qobject.html#objectName'
@@ -154123,7 +154422,7 @@ Source: https://doc.qt.io/archives/qt-5.15/qobject.html#tr"""
 class QTableCornerButton:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -154740,7 +155039,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -154771,7 +155070,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -155346,7 +155647,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QsciScintilla:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -156183,7 +156484,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -156218,7 +156519,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeSelectedText()"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -156622,7 +156925,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.setReadOnly(ro)"""
         ...
 
-    def setSelection(self, lineFrom: Any, indexFrom: Any, lineTo: Any, indexTo: Any) -> Any:
+    def setSelection(
+        self, lineFrom: Any, indexFrom: Any, lineTo: Any, indexTo: Any
+    ) -> Any:
         """X.setSelection(lineFrom, indexFrom, lineTo, indexTo)"""
         ...
 
@@ -157082,7 +157387,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QsciScintillaBase:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -157815,7 +158120,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -157842,7 +158147,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -158474,7 +158781,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QtColorPicker:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -159111,7 +159418,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -159142,7 +159449,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -159775,7 +160084,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QtSingleApplication:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -160482,7 +160791,7 @@ Native bases: PythonQtInstanceWrapper"""
 class QtnPropertyView:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -161119,7 +161428,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -161146,7 +161455,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -161778,7 +162089,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class QuickTipsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -162351,7 +162662,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -162378,7 +162689,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -162890,7 +163203,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class RenderWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -163471,7 +163784,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -163498,7 +163811,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -164018,7 +164333,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ResizableWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -164591,7 +164906,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -164618,7 +164933,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -165135,7 +165452,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SamplesToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -165708,7 +166025,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -165735,7 +166052,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -166251,7 +166570,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SavePreviewPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -166824,7 +167143,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -166851,7 +167170,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -167367,7 +167688,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SearchResult:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -167952,7 +168273,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -167979,7 +168300,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -168503,7 +168826,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SelectionsPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -169080,7 +169403,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -169107,7 +169430,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -169619,7 +169944,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ShadeWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -170192,7 +170517,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -170219,7 +170544,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -170731,7 +171058,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ShapeCellChart:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -171324,7 +171651,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -171351,7 +171678,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -171919,7 +172248,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ShapesPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -172536,7 +172865,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -172563,7 +172892,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -173087,7 +173418,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ShapesTree:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -174036,7 +174367,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -174067,7 +174398,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItemWidget(item, column)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -175171,7 +175504,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SimpleToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -175744,7 +176077,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -175771,7 +176104,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -176287,7 +176622,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SourcePanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -176860,7 +177195,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -176887,7 +177222,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -177399,7 +177736,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class StrokePanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -177972,7 +178309,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -177999,7 +178336,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -178515,7 +178854,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class SuperkerningPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -179092,7 +179431,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -179119,7 +179458,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -179635,7 +179976,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class TTHPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -180220,7 +180561,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -180247,7 +180588,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -180759,7 +181102,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class TablesPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -181332,7 +181675,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -181359,7 +181702,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -181871,7 +182216,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class TensionWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -182444,7 +182789,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -182471,7 +182816,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -182999,7 +183346,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class TextsToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -183572,7 +183919,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -183599,7 +183946,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -184119,7 +184468,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class ToolbarPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -184712,7 +185061,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -184739,7 +185088,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -185256,7 +185607,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class UnicodeToolTip:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -185829,7 +186180,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -185856,7 +186207,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -186376,7 +186729,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class VictoriaApplication:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -187095,7 +187448,7 @@ Native bases: PythonQtInstanceWrapper"""
 class WidgetColorBox:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -187672,7 +188025,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -187699,7 +188052,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -188227,7 +188582,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetColorPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -188804,7 +189159,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -188831,7 +189186,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -189379,7 +189736,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetColorPopup:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -189952,7 +190309,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -189979,7 +190336,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -190495,7 +190854,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetColorSliders:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -191068,7 +191427,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -191095,7 +191454,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -191619,7 +191980,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetStrokePanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -192192,7 +192553,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -192219,7 +192580,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -192755,7 +193118,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetStrokePopup:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -193328,7 +193691,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -193355,7 +193718,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -193871,7 +194236,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class WidgetSwatch:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -194444,7 +194809,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -194471,7 +194836,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -194995,7 +195362,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YAngle:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -195568,7 +195935,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -195595,7 +195962,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -196143,7 +196512,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YBaseWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -196716,7 +197085,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -196743,7 +197112,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -197255,7 +197626,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YBrushStrokePreview:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -197828,7 +198199,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -197855,7 +198226,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -198371,7 +198744,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YButtonBlock:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -198944,7 +199317,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -198971,7 +199344,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -199483,7 +199858,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YButtonGroup:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -200064,7 +200439,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -200091,7 +200466,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -200603,7 +200980,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YCenterSelector:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -201176,7 +201553,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -201203,7 +201580,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -201723,7 +202102,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YColorBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -202304,7 +202683,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -202331,7 +202710,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -202851,7 +203232,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YColorButton:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -203480,7 +203861,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -203511,7 +203892,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -204131,7 +204514,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YColorPreview:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -204704,7 +205087,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -204731,7 +205114,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -205263,7 +205648,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YColorRing:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -205844,7 +206229,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -205871,7 +206256,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -206391,7 +206778,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YColorSource:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -206964,7 +207351,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -206991,7 +207378,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -207547,7 +207936,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YComboBox:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -208220,7 +208609,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -208251,7 +208640,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItem(index)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -208911,7 +209302,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YContinueWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -209484,7 +209875,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -209511,7 +209902,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -210027,7 +210420,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YDarkerWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -210600,7 +210993,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -210627,7 +211020,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -211139,7 +211534,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YDialog:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -211744,7 +212139,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -211779,7 +212174,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -212316,7 +212713,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YDisplayLabel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -212929,7 +213326,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -212956,7 +213353,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -213592,7 +213991,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YDock:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -214185,7 +214584,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -214212,7 +214611,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -214728,7 +215129,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YEmptyScrollArea:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -215301,7 +215702,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -215328,7 +215729,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -215840,7 +216243,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YFocusedTable:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -216741,7 +217144,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -216780,7 +217183,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeRow(row)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -217906,7 +218311,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YGradientBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -218479,7 +218884,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -218506,7 +218911,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -219050,7 +219457,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YGripper:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -219627,7 +220034,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -219654,7 +220061,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -220166,7 +220575,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YHoverHighlightWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -220739,7 +221148,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -220766,7 +221175,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -221278,7 +221689,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YHoveredWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -221851,7 +222262,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -221878,7 +222289,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -222395,7 +222808,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YHueBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -222968,7 +223381,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -222995,7 +223408,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -223535,7 +223950,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YIconWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -224112,7 +224527,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -224139,7 +224554,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -224651,7 +225068,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YLighterWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -225224,7 +225641,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -225251,7 +225668,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -225763,7 +226182,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YLineEditArrowDown:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -225940,7 +226359,7 @@ Native bases: PythonQtInstanceWrapper"""
     def del_(self) -> Any:
         """X.del()
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
@@ -226474,7 +226893,7 @@ Native spelling: del; access it through getattr on the native object."""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -226505,7 +226924,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -227154,7 +227575,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YLineEditSuffix:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -227347,7 +227768,7 @@ Native bases: PythonQtInstanceWrapper"""
     def del_(self) -> Any:
         """X.del()
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
@@ -227897,7 +228318,7 @@ Native spelling: del; access it through getattr on the native object."""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -227928,7 +228349,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -228623,7 +229046,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YMainWindow:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -229256,7 +229679,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -229295,7 +229718,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeToolBarBreak(before)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -229937,7 +230362,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YMetaMap:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -230510,7 +230935,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -230537,7 +230962,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -231065,7 +231492,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YNibShape:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -231638,7 +232065,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -231665,7 +232092,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -232185,7 +232614,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YOpacityBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -232766,7 +233195,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -232793,7 +233222,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -233341,7 +233772,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YPanel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -233934,7 +234365,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -233961,7 +234392,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -234473,7 +234906,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YPictureWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -235046,7 +235479,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -235073,7 +235506,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -235597,7 +236032,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YPlainTextEdit:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -236354,7 +236789,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -236389,7 +236824,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -237177,7 +237614,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YPreviewBackgroundWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -237750,7 +238187,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -237777,7 +238214,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -238289,7 +238728,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YRangeSelector:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -238862,7 +239301,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -238889,7 +239328,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -239417,7 +239858,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSaturationBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -239998,7 +240439,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -240025,7 +240466,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -240557,7 +241000,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YScrollSideWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -241130,7 +241573,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -241157,7 +241600,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -241673,7 +242118,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSearchFrame:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -242246,7 +242691,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -242273,7 +242718,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -242789,7 +243236,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSearchWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -243362,7 +243809,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -243389,7 +243836,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -243905,7 +244354,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSelectableList:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -244754,7 +245203,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def rectForIndex(self, index: Any) -> Any:
@@ -244789,7 +245238,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItemWidget(item)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -245858,7 +246309,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSelectableTree:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -246815,7 +247266,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -246846,7 +247297,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeItemWidget(item, column)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -247942,7 +248395,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSelector:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -248583,7 +249036,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -248610,7 +249063,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -249286,7 +249741,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSidebarWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -249859,7 +250314,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -249886,7 +250341,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -250398,7 +250855,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSimpleSlider:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -250999,7 +251456,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def rangeChanged(self, *args: Any, **kwargs: Any) -> Any:
@@ -251030,7 +251487,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -251611,7 +252070,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YSplitter:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -252188,7 +252647,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -252215,7 +252674,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -252727,7 +253188,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YStrokeShape:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -253300,7 +253761,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -253327,7 +253788,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -253847,7 +254310,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTabBar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -254452,7 +254915,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -254483,7 +254946,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeTab(index)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -255180,7 +255645,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTabWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -255797,7 +256262,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -255828,7 +256293,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeTab(index)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -256493,7 +256960,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTableWidgetWithCopyPaste:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -257394,7 +257861,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -257433,7 +257900,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeRow(row)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -258559,7 +259028,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTextEdit:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -259312,7 +259781,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -259347,7 +259816,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -260135,7 +260606,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTitleLabel:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -260756,7 +261227,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -260783,7 +261254,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -261423,7 +261896,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YToolTipsWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -261996,7 +262469,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -262023,7 +262496,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -262535,7 +263010,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YToolbar:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -263128,7 +263603,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -263155,7 +263630,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -263671,7 +264148,7 @@ Native spelling: raise; access it through getattr on the native object."""
 class YTrackingFrame:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper"""
+    Native bases: PythonQtInstanceWrapper"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -264248,7 +264725,7 @@ Native bases: PythonQtInstanceWrapper"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -264275,7 +264752,9 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
@@ -264795,4 +265274,227 @@ Native spelling: raise; access it through getattr on the native object."""
     windowTitle: Any
     x: Any
     y: Any
-__all__ = ['ActionAddNodes', 'ActionAdjustMetrics', 'ActionBase', 'ActionBlur', 'ActionBold', 'ActionContour', 'ActionConvertNodes', 'ActionDetect', 'ActionDirection', 'ActionDisconnect', 'ActionEngraving', 'ActionExtremes', 'ActionExtrude', 'ActionFontAudit', 'ActionHeight', 'ActionLocation', 'ActionLockMetrics', 'ActionNonSpacing', 'ActionOblique', 'ActionOutline', 'ActionParameter', 'ActionPerspective', 'ActionPowerGuides', 'ActionRemoveAnchors', 'ActionRemoveContent', 'ActionRemoveCorners', 'ActionRemoveGuides', 'ActionRemoveHints', 'ActionRotate', 'ActionScale', 'ActionScribble', 'ActionSetMetrics', 'ActionSetWidth', 'ActionShadow', 'ActionShift', 'ActionSlant', 'ActionStems', 'ActionSyncMetrics', 'ActionTTHReset', 'ActionTth', 'ActionWarp', 'ActionWidth', 'AuditPanel', 'Balloon', 'BrowserGlyphListFrame', 'BrushProperties', 'CIconView', 'CIconViewWidget', 'CellChart', 'CellChartScrollBar', 'ChatPanel', 'ClassesPanel', 'CloseButton', 'CodeEditor', 'ColorPanel', 'ColorPickerButton', 'ColorPickerItem', 'ColorPickerPopup', 'DisplayWidget', 'DlgActions', 'DlgAuditSelector', 'DlgBrushes', 'DlgChooseGlyph', 'DlgCreateInstance', 'DlgLayers', 'DlgLocation', 'DlgMeasureSelector', 'DlgMetricsTexts', 'DlgNameGlyph', 'DlgNote', 'DlgPickGlyph', 'DlgProfiles', 'DlgTags', 'EditingLayersPanel', 'EncodingsToolTip', 'FeaturesPanel', 'FilterEmpty', 'FilterImageBlur', 'FilterPanel', 'FilterRemoveBackground', 'FilterThreshold', 'FontBrowser', 'FontCellChart', 'FontInfoPanel', 'FontPreviewWidget', 'FontToolTip', 'FontWindow', 'FontsPanel', 'FontsToolTip', 'GalleryPanel', 'GlyphHeaderView', 'GlyphPreviewWidget', 'GlyphToolTip', 'HistoryPanel', 'InspectorGlyph', 'InspectorGuide', 'InspectorLayers', 'InspectorNode', 'KerningPairList', 'KerningPairPreview', 'KerningPanel', 'KeystrokePreview', 'LayersTree', 'LocationPanel', 'LookupVisualEditor', 'LookupsPanel', 'MainWindow', 'MeasureHeaderView', 'MeasurePanel', 'MeasureWidget', 'MetricsDataPanel', 'OutputPanel', 'PairsPanel', 'PanelTransform', 'PanelsPanel', 'PerspectiveWidget', 'PinShapePopup', 'PinShapeWidget', 'PinsPanel', 'PosPreviewWidget', 'PreviewPanel', 'ProgressWidget', 'PythonConsolePane', 'PythonPanel', 'PythonQtConfigAPI', 'PythonQtDebugAPI', 'QComboBoxListView', 'QComboBoxPrivateContainer', 'QDesktopScreenWidget', 'QObject', 'QTableCornerButton', 'QsciScintilla', 'QsciScintillaBase', 'QtColorPicker', 'QtSingleApplication', 'QtnPropertyView', 'QuickTipsPanel', 'RenderWidget', 'ResizableWidget', 'SamplesToolTip', 'SavePreviewPanel', 'SearchResult', 'SelectionsPanel', 'ShadeWidget', 'ShapeCellChart', 'ShapesPanel', 'ShapesTree', 'SimpleToolTip', 'SourcePanel', 'StrokePanel', 'SuperkerningPanel', 'TTHPanel', 'TablesPanel', 'TensionWidget', 'TextsToolTip', 'ToolbarPanel', 'UnicodeToolTip', 'VictoriaApplication', 'WidgetColorBox', 'WidgetColorPanel', 'WidgetColorPopup', 'WidgetColorSliders', 'WidgetStrokePanel', 'WidgetStrokePopup', 'WidgetSwatch', 'YAngle', 'YBaseWidget', 'YBrushStrokePreview', 'YButtonBlock', 'YButtonGroup', 'YCenterSelector', 'YColorBar', 'YColorButton', 'YColorPreview', 'YColorRing', 'YColorSource', 'YComboBox', 'YContinueWidget', 'YDarkerWidget', 'YDialog', 'YDisplayLabel', 'YDock', 'YEmptyScrollArea', 'YFocusedTable', 'YGradientBar', 'YGripper', 'YHoverHighlightWidget', 'YHoveredWidget', 'YHueBar', 'YIconWidget', 'YLighterWidget', 'YLineEditArrowDown', 'YLineEditSuffix', 'YMainWindow', 'YMetaMap', 'YNibShape', 'YOpacityBar', 'YPanel', 'YPictureWidget', 'YPlainTextEdit', 'YPreviewBackgroundWidget', 'YRangeSelector', 'YSaturationBar', 'YScrollSideWidget', 'YSearchFrame', 'YSearchWidget', 'YSelectableList', 'YSelectableTree', 'YSelector', 'YSidebarWidget', 'YSimpleSlider', 'YSplitter', 'YStrokeShape', 'YTabBar', 'YTabWidget', 'YTableWidgetWithCopyPaste', 'YTextEdit', 'YTitleLabel', 'YToolTipsWidget', 'YToolbar', 'YTrackingFrame']
+
+__all__ = [
+    "ActionAddNodes",
+    "ActionAdjustMetrics",
+    "ActionBase",
+    "ActionBlur",
+    "ActionBold",
+    "ActionContour",
+    "ActionConvertNodes",
+    "ActionDetect",
+    "ActionDirection",
+    "ActionDisconnect",
+    "ActionEngraving",
+    "ActionExtremes",
+    "ActionExtrude",
+    "ActionFontAudit",
+    "ActionHeight",
+    "ActionLocation",
+    "ActionLockMetrics",
+    "ActionNonSpacing",
+    "ActionOblique",
+    "ActionOutline",
+    "ActionParameter",
+    "ActionPerspective",
+    "ActionPowerGuides",
+    "ActionRemoveAnchors",
+    "ActionRemoveContent",
+    "ActionRemoveCorners",
+    "ActionRemoveGuides",
+    "ActionRemoveHints",
+    "ActionRotate",
+    "ActionScale",
+    "ActionScribble",
+    "ActionSetMetrics",
+    "ActionSetWidth",
+    "ActionShadow",
+    "ActionShift",
+    "ActionSlant",
+    "ActionStems",
+    "ActionSyncMetrics",
+    "ActionTTHReset",
+    "ActionTth",
+    "ActionWarp",
+    "ActionWidth",
+    "AuditPanel",
+    "Balloon",
+    "BrowserGlyphListFrame",
+    "BrushProperties",
+    "CIconView",
+    "CIconViewWidget",
+    "CellChart",
+    "CellChartScrollBar",
+    "ChatPanel",
+    "ClassesPanel",
+    "CloseButton",
+    "CodeEditor",
+    "ColorPanel",
+    "ColorPickerButton",
+    "ColorPickerItem",
+    "ColorPickerPopup",
+    "DisplayWidget",
+    "DlgActions",
+    "DlgAuditSelector",
+    "DlgBrushes",
+    "DlgChooseGlyph",
+    "DlgCreateInstance",
+    "DlgLayers",
+    "DlgLocation",
+    "DlgMeasureSelector",
+    "DlgMetricsTexts",
+    "DlgNameGlyph",
+    "DlgNote",
+    "DlgPickGlyph",
+    "DlgProfiles",
+    "DlgTags",
+    "EditingLayersPanel",
+    "EncodingsToolTip",
+    "FeaturesPanel",
+    "FilterEmpty",
+    "FilterImageBlur",
+    "FilterPanel",
+    "FilterRemoveBackground",
+    "FilterThreshold",
+    "FontBrowser",
+    "FontCellChart",
+    "FontInfoPanel",
+    "FontPreviewWidget",
+    "FontToolTip",
+    "FontWindow",
+    "FontsPanel",
+    "FontsToolTip",
+    "GalleryPanel",
+    "GlyphHeaderView",
+    "GlyphPreviewWidget",
+    "GlyphToolTip",
+    "HistoryPanel",
+    "InspectorGlyph",
+    "InspectorGuide",
+    "InspectorLayers",
+    "InspectorNode",
+    "KerningPairList",
+    "KerningPairPreview",
+    "KerningPanel",
+    "KeystrokePreview",
+    "LayersTree",
+    "LocationPanel",
+    "LookupVisualEditor",
+    "LookupsPanel",
+    "MainWindow",
+    "MeasureHeaderView",
+    "MeasurePanel",
+    "MeasureWidget",
+    "MetricsDataPanel",
+    "OutputPanel",
+    "PairsPanel",
+    "PanelTransform",
+    "PanelsPanel",
+    "PerspectiveWidget",
+    "PinShapePopup",
+    "PinShapeWidget",
+    "PinsPanel",
+    "PosPreviewWidget",
+    "PreviewPanel",
+    "ProgressWidget",
+    "PythonConsolePane",
+    "PythonPanel",
+    "PythonQtConfigAPI",
+    "PythonQtDebugAPI",
+    "QComboBoxListView",
+    "QComboBoxPrivateContainer",
+    "QDesktopScreenWidget",
+    "QObject",
+    "QTableCornerButton",
+    "QsciScintilla",
+    "QsciScintillaBase",
+    "QtColorPicker",
+    "QtSingleApplication",
+    "QtnPropertyView",
+    "QuickTipsPanel",
+    "RenderWidget",
+    "ResizableWidget",
+    "SamplesToolTip",
+    "SavePreviewPanel",
+    "SearchResult",
+    "SelectionsPanel",
+    "ShadeWidget",
+    "ShapeCellChart",
+    "ShapesPanel",
+    "ShapesTree",
+    "SimpleToolTip",
+    "SourcePanel",
+    "StrokePanel",
+    "SuperkerningPanel",
+    "TTHPanel",
+    "TablesPanel",
+    "TensionWidget",
+    "TextsToolTip",
+    "ToolbarPanel",
+    "UnicodeToolTip",
+    "VictoriaApplication",
+    "WidgetColorBox",
+    "WidgetColorPanel",
+    "WidgetColorPopup",
+    "WidgetColorSliders",
+    "WidgetStrokePanel",
+    "WidgetStrokePopup",
+    "WidgetSwatch",
+    "YAngle",
+    "YBaseWidget",
+    "YBrushStrokePreview",
+    "YButtonBlock",
+    "YButtonGroup",
+    "YCenterSelector",
+    "YColorBar",
+    "YColorButton",
+    "YColorPreview",
+    "YColorRing",
+    "YColorSource",
+    "YComboBox",
+    "YContinueWidget",
+    "YDarkerWidget",
+    "YDialog",
+    "YDisplayLabel",
+    "YDock",
+    "YEmptyScrollArea",
+    "YFocusedTable",
+    "YGradientBar",
+    "YGripper",
+    "YHoverHighlightWidget",
+    "YHoveredWidget",
+    "YHueBar",
+    "YIconWidget",
+    "YLighterWidget",
+    "YLineEditArrowDown",
+    "YLineEditSuffix",
+    "YMainWindow",
+    "YMetaMap",
+    "YNibShape",
+    "YOpacityBar",
+    "YPanel",
+    "YPictureWidget",
+    "YPlainTextEdit",
+    "YPreviewBackgroundWidget",
+    "YRangeSelector",
+    "YSaturationBar",
+    "YScrollSideWidget",
+    "YSearchFrame",
+    "YSearchWidget",
+    "YSelectableList",
+    "YSelectableTree",
+    "YSelector",
+    "YSidebarWidget",
+    "YSimpleSlider",
+    "YSplitter",
+    "YStrokeShape",
+    "YTabBar",
+    "YTabWidget",
+    "YTableWidgetWithCopyPaste",
+    "YTextEdit",
+    "YTitleLabel",
+    "YToolTipsWidget",
+    "YToolbar",
+    "YTrackingFrame",
+]

@@ -29,7 +29,11 @@ def test_alias_all_when_fl_shim_generated_then_lists_fl(monkeypatch):
 
     assert "FL" in importlib.reload(echopy).__all__, "the generated FL shim is shipped"
     real = pathlib.Path.exists
-    monkeypatch.setattr(pathlib.Path, "exists", lambda self: False if self.name == "FL.py" else real(self))
+    monkeypatch.setattr(
+        pathlib.Path,
+        "exists",
+        lambda self: False if self.name == "FL.py" else real(self),
+    )
     try:
         assert "FL" not in importlib.reload(echopy).__all__
     finally:
@@ -42,5 +46,7 @@ def test_alias_import_when_fresh_then_canonical_package_not_imported():
     import sys
 
     code = "import sys, echopy; assert 'fontlab_echopy' not in sys.modules"
-    result = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True)
+    result = subprocess.run(
+        [sys.executable, "-c", code], capture_output=True, text=True
+    )
     assert result.returncode == 0, result.stderr

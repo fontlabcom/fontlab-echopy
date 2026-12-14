@@ -10,6 +10,7 @@ Opens no fonts and changes no preferences: it lists names, classes and
 signatures only. If FL is absent the output records that. With --base the FL
 entry is added to an existing full capture so the pipeline can consume one file.
 """
+
 from __future__ import annotations
 
 import argparse
@@ -34,17 +35,23 @@ def load_base(parser: argparse.ArgumentParser, path: Path | None) -> dict:
     except (OSError, ValueError) as error:
         parser.error(f"--base {path}: cannot read a capture JSON ({error})")
     if not isinstance(data, dict) or not isinstance(data.get("modules"), dict):
-        parser.error(f"--base {path}: not a capture (expected an object with a 'modules' object)")
+        parser.error(
+            f"--base {path}: not a capture (expected an object with a 'modules' object)"
+        )
     return data
 
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--output", type=Path, default=ROOT / "generated/capture-FL.json")
+    parser.add_argument(
+        "--output", type=Path, default=ROOT / "generated/capture-FL.json"
+    )
     parser.add_argument("--base", type=Path, help="Existing capture JSON to add FL to")
     parser.add_argument("--timeout", type=float, default=30)
     args = parser.parse_args(argv)
-    data = load_base(parser, args.base)  # Checked first: a bad --base must not cost a host session.
+    data = load_base(
+        parser, args.base
+    )  # Checked first: a bad --base must not cost a host session.
     # ValueError is remopy's 32 KiB code limit; a chunk that trips it is split like any failed call.
     failures = (NativeExecutionError, ResultTransportError, ValueError)
     with FontLab(timeout=args.timeout) as fl:
@@ -53,9 +60,17 @@ def main(argv: list[str] | None = None) -> None:
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
     scope = item["namespace"]
-    print(json.dumps({"output": str(args.output), "available": item["available"],
-                      "names": len(scope.get("names", [])), "classes": len(scope.get("classes", [])),
-                      "errors": len(scope.get("errors", []))}))
+    print(
+        json.dumps(
+            {
+                "output": str(args.output),
+                "available": item["available"],
+                "names": len(scope.get("names", [])),
+                "classes": len(scope.get("classes", [])),
+                "errors": len(scope.get("errors", [])),
+            }
+        )
+    )
 
 
 if __name__ == "__main__":

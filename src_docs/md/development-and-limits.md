@@ -51,8 +51,7 @@ fontlab-echopy mcp-docs --mcp-json vendor/mcp/fontlab-mcp.json --output enrichme
 fontlab-echopy llms --output src_docs/md/llms.txt
 ```
 
-Reference prose replaces placeholder class leads such as `flGlyph
-representation`; constructors, native bases, manual notes (under
+Reference prose replaces placeholder class leads such as `flGlyph representation`; constructors, native bases, manual notes (under
 `Supplemental documentation:`) and `Source:` lines follow it. `fontpr` tool
 stubs get keyword-only signatures from the MCP input schemas.
 `src_docs/md/llms.txt` is a compact index of the `fontlab`, `fontgate`, `fontpr`

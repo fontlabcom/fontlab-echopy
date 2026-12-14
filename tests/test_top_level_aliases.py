@@ -237,7 +237,9 @@ def test_ordinary_native_names_do_not_resurrect_cached_values(
     facade, _, _ = _load(tmp_path, monkeypatch, _scope(kind, "ordinary"), stage)
     assert facade.ordinary is first
     delattr(native if deletion == "native" else facade, "ordinary")
-    assert not hasattr(facade, "ordinary"), "Deleted native value leaked from facade cache"
+    assert not hasattr(facade, "ordinary"), (
+        "Deleted native value leaked from facade cache"
+    )
     assert "ordinary" not in dir(facade), "Deleted native name is still advertised"
     with pytest.raises(AttributeError):
         del facade.ordinary

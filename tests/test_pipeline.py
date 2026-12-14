@@ -1,5 +1,6 @@
 # this_file: tests/test_pipeline.py
 """Acceptance tests for native fidelity and deterministic source generation."""
+
 import ast
 import importlib
 import json
@@ -20,14 +21,19 @@ def test_cpp_signature_preserves_types_and_optional_parameters():
     args, result = signature("void move(double dx, double dy = 0)", "move", True)
     assert args == "self, dx: float, dy: float = 0"
     assert result == "None"
-    assert signature("(...)", "move", True) == ("self, *args: Any, **kwargs: Any", "Any")
+    assert signature("(...)", "move", True) == (
+        "self, *args: Any, **kwargs: Any",
+        "Any",
+    )
 
 
 def test_native_symbols_have_identity_and_transparent_results(monkeypatch):
     native = types.ModuleType("fake_echopy_native")
+
     class Point:
         def copy(self):
             return self
+
     native.Point = Point
     native.identity = lambda value: value
     monkeypatch.setitem(sys.modules, native.__name__, native)
@@ -47,9 +53,11 @@ def test_native_symbols_have_identity_and_transparent_results(monkeypatch):
 
 def test_capture_all_names_and_no_method_invocation(monkeypatch):
     module = types.ModuleType("fake_echopy_native")
+
     class Widget:
         def forbidden(self):
             raise AssertionError("capture called a native method")
+
     module.Widget = Widget
     module.answer = 42
     monkeypatch.setitem(sys.modules, module.__name__, module)
@@ -61,12 +69,36 @@ def test_capture_all_names_and_no_method_invocation(monkeypatch):
 
 
 def test_generation_merge_preserve_inputs_and_documentation(tmp_path):
-    data = {"modules": {"sample": {"available": True, "namespace": {
-        "classes": [{"name": "Point", "doc": "Native point.", "methods": [
-            {"name": "move", "doc": "Move the point.", "signature": "void move(double dx)"}]}],
-        "functions": [{"name": "take", "signature": "take(value)", "doc": "Accept a value."}],
-        "attributes": [{"name": "current", "type": "object"}],
-    }}}}
+    data = {
+        "modules": {
+            "sample": {
+                "available": True,
+                "namespace": {
+                    "classes": [
+                        {
+                            "name": "Point",
+                            "doc": "Native point.",
+                            "methods": [
+                                {
+                                    "name": "move",
+                                    "doc": "Move the point.",
+                                    "signature": "void move(double dx)",
+                                }
+                            ],
+                        }
+                    ],
+                    "functions": [
+                        {
+                            "name": "take",
+                            "signature": "take(value)",
+                            "doc": "Accept a value.",
+                        }
+                    ],
+                    "attributes": [{"name": "current", "type": "object"}],
+                },
+            }
+        }
+    }
     raw = tmp_path / "raw"
     generate(data, raw)
     original = (raw / "sample.py").read_bytes()
@@ -78,7 +110,9 @@ def test_generation_merge_preserve_inputs_and_documentation(tmp_path):
     point = next(n for n in tree.body if isinstance(n, ast.ClassDef))
     assert "Native point." in ast.get_docstring(point)
     assert "Enriched point." in ast.get_docstring(point)
-    method = next(n for n in point.body if isinstance(n, ast.FunctionDef) and n.name == "move")
+    method = next(
+        n for n in point.body if isinstance(n, ast.FunctionDef) and n.name == "move"
+    )
     assert ast.unparse(method.args.args[1].annotation) == "float"
     assert ast.get_docstring(method) == "Move the point."
     assert (raw / "sample.py").read_bytes() == original
@@ -89,6 +123,7 @@ def test_generation_merge_preserve_inputs_and_documentation(tmp_path):
 
 def test_documentation_import_fails_clearly_on_operations():
     from fontlab_echopy import fontlab
+
     with pytest.raises(NativeUnavailable, match="FontLab"):
         fontlab.flNode()
 
@@ -99,7 +134,10 @@ def test_all_generated_modules_compile_and_have_explicit_annotations():
     for path in list(root.rglob("*.py")) + list(root.rglob("*.pyi")):
         tree = ast.parse(path.read_text())
         compile(tree, str(path), "exec")
-        if not any(line.startswith("# Generated from") for line in path.read_text().splitlines()[:2]):
+        if not any(
+            line.startswith("# Generated from")
+            for line in path.read_text().splitlines()[:2]
+        ):
             continue
         count += 1
         for node in ast.walk(tree):

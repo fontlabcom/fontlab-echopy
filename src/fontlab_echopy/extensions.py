@@ -4,6 +4,7 @@
 No native method is replaced. Explicit installation adds convenience methods to
 mutable classes and reports immutable classes instead of changing class identity.
 """
+
 from __future__ import annotations
 
 from collections.abc import Callable, Mapping
@@ -27,18 +28,24 @@ def object_name(widget: Any) -> str:
     return str(name() if callable(name) else name)
 
 
-def get_extension(key: str, specs: Mapping[str, Callable[..., Any]] | None = None) -> Callable[..., Any]:
+def get_extension(
+    key: str, specs: Mapping[str, Callable[..., Any]] | None = None
+) -> Callable[..., Any]:
     """Return a merged patch function for direct use on immutable native classes."""
     if specs is None:
         from ._patch_extensions import EXTENSIONS
+
         specs = EXTENSIONS
     return specs[key]
 
 
-def install_extensions(specs: Mapping[str, Callable[..., Any]] | None = None) -> dict[str, str]:
+def install_extensions(
+    specs: Mapping[str, Callable[..., Any]] | None = None,
+) -> dict[str, str]:
     """Add non-colliding helpers; return explicit installed/existing/immutable status."""
     if specs is None:
         from ._patch_extensions import EXTENSIONS
+
         specs = EXTENSIONS
     result = {}
     for key, function in specs.items():
@@ -53,5 +60,7 @@ def install_extensions(specs: Mapping[str, Callable[..., Any]] | None = None) ->
                 setattr(cls, member, function)
                 result[key] = "installed"
             except (TypeError, AttributeError):
-                result[key] = f"immutable; use fontlab_echopy.extensions.get_extension({key!r})"
+                result[key] = (
+                    f"immutable; use fontlab_echopy.extensions.get_extension({key!r})"
+                )
     return result

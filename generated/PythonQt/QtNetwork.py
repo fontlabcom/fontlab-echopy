@@ -1,691 +1,698 @@
 # this_file: generated/PythonQt/QtNetwork.py
 # Generated from native API metadata; edit enrichment inputs, then merge.
-'Native API for PythonQt.QtNetwork.'
+"Native API for PythonQt.QtNetwork."
+
 from __future__ import annotations
 from typing import Any
 from fontlab_echopy._runtime import bind as _bind, unavailable as _unavailable
 
+
 class QAbstractNetworkCache:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.blockSignals")
 
     def cacheSize(self) -> int:
-        'X.cacheSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.cacheSize')
+        "X.cacheSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.cacheSize")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.className")
 
     def clear(self) -> Any:
-        'X.clear()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.clear')
+        "X.clear()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.clear")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.customEvent")
 
     def data(self, url: Any) -> Any:
-        'X.data(url) -> PythonQt.QtCore.QIODevice'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.data')
+        "X.data(url) -> PythonQt.QtCore.QIODevice"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.data")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractNetworkCache.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.destroyed')
+        "Native PythonQt.QtNetwork.QAbstractNetworkCache.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.dynamicPropertyNames")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.inherits")
 
     def insert(self, device: Any) -> Any:
-        'X.insert(device)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.insert')
+        "X.insert(device)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.insert")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.installEventFilter")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.killTimer")
 
     def metaData(self, url: Any) -> Any:
-        'X.metaData(url) -> PythonQt.QtNetwork.QNetworkCacheMetaData'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.metaData')
+        "X.metaData(url) -> PythonQt.QtNetwork.QNetworkCacheMetaData"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.metaData")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractNetworkCache.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.objectNameChanged')
+        "Native PythonQt.QtNetwork.QAbstractNetworkCache.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.parent")
 
     def prepare(self, metaData: Any) -> Any:
-        'X.prepare(metaData) -> PythonQt.QtCore.QIODevice'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.prepare')
+        "X.prepare(metaData) -> PythonQt.QtCore.QIODevice"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.prepare")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.property")
 
     def remove(self, url: Any) -> bool:
-        'X.remove(url) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.remove')
+        "X.remove(url) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.remove")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.senderSignalIndex")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.setProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.tr")
 
     def updateMetaData(self, metaData: Any) -> Any:
-        'X.updateMetaData(metaData)'
-        _unavailable('PythonQt.QtNetwork.QAbstractNetworkCache.updateMetaData')
+        "X.updateMetaData(metaData)"
+        _unavailable("PythonQt.QtNetwork.QAbstractNetworkCache.updateMetaData")
 
     objectName: Any
 
+
 class QAbstractSocket:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.aboutToClose')
+        "Native PythonQt.QtNetwork.QAbstractSocket.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.aboutToClose")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.atEnd")
 
     def bind(self, address: Any, port: Any, mode: Any) -> bool:
-        'X.bind(address, port, mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.bind')
+        "X.bind(address, port, mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.bind")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.bytesWritten')
+        "Native PythonQt.QtNetwork.QAbstractSocket.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.bytesWritten")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QAbstractSocket.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.channelReadyRead')
+        "Native PythonQt.QtNetwork.QAbstractSocket.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.connect")
 
     def connectToHost(self, hostName: Any, port: Any, mode: Any, protocol: Any) -> Any:
-        'X.connectToHost(hostName, port, mode, protocol)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.connectToHost')
+        "X.connectToHost(hostName, port, mode, protocol)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.connectToHost")
 
     def connected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.connected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.connected')
+        "Native PythonQt.QtNetwork.QAbstractSocket.connected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.connected")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.destroyed')
+        "Native PythonQt.QtNetwork.QAbstractSocket.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.disconnect")
 
     def disconnectFromHost(self) -> Any:
-        'X.disconnectFromHost()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.disconnectFromHost')
+        "X.disconnectFromHost()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.disconnectFromHost")
 
     def disconnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.disconnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.disconnected')
+        "Native PythonQt.QtNetwork.QAbstractSocket.disconnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.disconnected")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.dynamicPropertyNames")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.errorOccurred')
+        "Native PythonQt.QtNetwork.QAbstractSocket.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.findChildren")
 
     def flush(self) -> bool:
-        'X.flush() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.flush')
+        "X.flush() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.flush")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.getChar")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.help")
 
     def hostFound(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.hostFound; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.hostFound')
+        "Native PythonQt.QtNetwork.QAbstractSocket.hostFound; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.hostFound")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.installEventFilter")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isReadable")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isTextModeEnabled")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isValid")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.isWritable")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.killTimer")
 
     def localAddress(self) -> Any:
-        'X.localAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.localAddress')
+        "X.localAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.localAddress")
 
     def localPort(self) -> int:
-        'X.localPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.localPort')
+        "X.localPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.localPort")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.objectNameChanged')
+        "Native PythonQt.QtNetwork.QAbstractSocket.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.objectNameChanged")
 
     def open(self, mode: Any) -> bool:
-        'X.open(mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.open')
+        "X.open(mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.openMode")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.parent")
 
     def pauseMode(self) -> Any:
-        'X.pauseMode()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.pauseMode')
+        "X.pauseMode()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.pauseMode")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.peek")
 
     def peerAddress(self) -> Any:
-        'X.peerAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.peerAddress')
+        "X.peerAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.peerAddress")
 
     def peerName(self) -> str:
-        'X.peerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.peerName')
+        "X.peerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.peerName")
 
     def peerPort(self) -> int:
-        'X.peerPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.peerPort')
+        "X.peerPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.peerPort")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.pos")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.property")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.proxy")
 
     def proxyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.proxyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.proxyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QAbstractSocket.proxyAuthenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.proxyAuthenticationRequired")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.putChar")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readChannelFinished')
+        "Native PythonQt.QtNetwork.QAbstractSocket.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readChannelFinished")
 
     def readData(self, data: Any, maxlen: Any) -> int:
-        'X.readData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readData')
+        "X.readData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readData")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.readyRead')
+        "Native PythonQt.QtNetwork.QAbstractSocket.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.readyRead")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.removeEventFilter")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.reset")
 
     def resume(self) -> Any:
-        'X.resume()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.resume')
+        "X.resume()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.resume")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.senderSignalIndex")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setErrorString")
 
     def setLocalAddress(self, address: Any) -> Any:
-        'X.setLocalAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setLocalAddress')
+        "X.setLocalAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setLocalAddress")
 
     def setLocalPort(self, port: Any) -> Any:
-        'X.setLocalPort(port)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setLocalPort')
+        "X.setLocalPort(port)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setLocalPort")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setOpenMode")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setParent")
 
     def setPauseMode(self, pauseMode: Any) -> Any:
-        'X.setPauseMode(pauseMode)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setPauseMode')
+        "X.setPauseMode(pauseMode)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setPauseMode")
 
     def setPeerAddress(self, address: Any) -> Any:
-        'X.setPeerAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setPeerAddress')
+        "X.setPeerAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setPeerAddress")
 
     def setPeerName(self, name: Any) -> Any:
-        'X.setPeerName(name)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setPeerName')
+        "X.setPeerName(name)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setPeerName")
 
     def setPeerPort(self, port: Any) -> Any:
-        'X.setPeerPort(port)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setPeerPort')
+        "X.setPeerPort(port)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setPeerPort")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setProperty")
 
     def setProxy(self, networkProxy: Any) -> Any:
-        'X.setProxy(networkProxy)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setProxy')
+        "X.setProxy(networkProxy)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setProxy")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setReadBufferSize")
 
-    def setSocketDescriptor(self, socketDescriptor: Any, state: Any, openMode: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setSocketDescriptor')
+    def setSocketDescriptor(
+        self, socketDescriptor: Any, state: Any, openMode: Any
+    ) -> bool:
+        "X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setSocketDescriptor")
 
     def setSocketError(self, socketError: Any) -> Any:
-        'X.setSocketError(socketError)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setSocketError')
+        "X.setSocketError(socketError)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setSocketError")
 
     def setSocketOption(self, option: Any, value: Any) -> Any:
-        'X.setSocketOption(option, value)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setSocketOption')
+        "X.setSocketOption(option, value)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setSocketOption")
 
     def setSocketState(self, state: Any) -> Any:
-        'X.setSocketState(state)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setSocketState')
+        "X.setSocketState(state)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setSocketState")
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.setTextModeEnabled")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.size")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.socketDescriptor")
 
     def socketOption(self, option: Any) -> Any:
-        'X.socketOption(option) -> object'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.socketOption')
+        "X.socketOption(option) -> object"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.socketOption")
 
     def socketType(self) -> Any:
-        'X.socketType()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.socketType')
+        "X.socketType()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.socketType")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QAbstractSocket.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.stateChanged')
+        "Native PythonQt.QtNetwork.QAbstractSocket.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.stateChanged")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.ungetChar")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.waitForBytesWritten")
 
     def waitForConnected(self, msecs: Any) -> bool:
-        'X.waitForConnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.waitForConnected')
+        "X.waitForConnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.waitForConnected")
 
     def waitForDisconnected(self, msecs: Any) -> bool:
-        'X.waitForDisconnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.waitForDisconnected')
+        "X.waitForDisconnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.waitForDisconnected")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.write")
 
     def writeData(self, data: Any, len: Any) -> int:
-        'X.writeData(data, len) -> int'
-        _unavailable('PythonQt.QtNetwork.QAbstractSocket.writeData')
+        "X.writeData(data, len) -> int"
+        _unavailable("PythonQt.QtNetwork.QAbstractSocket.writeData")
 
     AddressInUseError: Any
     AnyIPProtocol: Any
@@ -772,388 +779,393 @@ class QAbstractSocket:
     WriteOnly: Any
     objectName: Any
 
+
 class QAuthenticator:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QAuthenticator")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.inherits")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.isNull")
 
     def option(self, opt: Any) -> Any:
-        'X.option(opt) -> object'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.option')
+        "X.option(opt) -> object"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.option")
 
     def options(self) -> dict:
-        'X.options() -> dict'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.options')
+        "X.options() -> dict"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.options")
 
     def password(self) -> str:
-        'X.password() -> str'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.password')
+        "X.password() -> str"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.password")
 
     def realm(self) -> str:
-        'X.realm() -> str'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.realm')
+        "X.realm() -> str"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.realm")
 
     def setOption(self, opt: Any, value: Any) -> Any:
-        'X.setOption(opt, value)'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.setOption')
+        "X.setOption(opt, value)"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.setOption")
 
     def setPassword(self, password: Any) -> Any:
-        'X.setPassword(password)'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.setPassword')
+        "X.setPassword(password)"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.setPassword")
 
     def setRealm(self, realm: Any) -> Any:
-        'X.setRealm(realm)'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.setRealm')
+        "X.setRealm(realm)"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.setRealm")
 
     def setUser(self, user: Any) -> Any:
-        'X.setUser(user)'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.setUser')
+        "X.setUser(user)"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.setUser")
 
     def user(self) -> str:
-        'X.user() -> str'
-        _unavailable('PythonQt.QtNetwork.QAuthenticator.user')
+        "X.user() -> str"
+        _unavailable("PythonQt.QtNetwork.QAuthenticator.user")
 
 
 class QDnsDomainNameRecord:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.inherits")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QDnsDomainNameRecord'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QDnsDomainNameRecord"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.swap")
 
     def timeToLive(self) -> int:
-        'X.timeToLive() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.timeToLive')
+        "X.timeToLive() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.timeToLive")
 
     def value(self) -> str:
-        'X.value() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsDomainNameRecord.value')
+        "X.value() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsDomainNameRecord.value")
 
 
 class QDnsHostAddressRecord:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.inherits")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QDnsHostAddressRecord'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QDnsHostAddressRecord"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.swap")
 
     def timeToLive(self) -> int:
-        'X.timeToLive() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.timeToLive')
+        "X.timeToLive() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.timeToLive")
 
     def value(self) -> Any:
-        'X.value() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QDnsHostAddressRecord.value')
+        "X.value() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QDnsHostAddressRecord.value")
 
 
 class QDnsLookup:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.abort")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.blockSignals")
 
     def canonicalNameRecords(self) -> tuple:
-        'X.canonicalNameRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.canonicalNameRecords')
+        "X.canonicalNameRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.canonicalNameRecords")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.className")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.destroyed')
+        "Native PythonQt.QtNetwork.QDnsLookup.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.dynamicPropertyNames")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.findChildren")
 
     def finished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.finished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.finished')
+        "Native PythonQt.QtNetwork.QDnsLookup.finished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.finished")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.help")
 
     def hostAddressRecords(self) -> tuple:
-        'X.hostAddressRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.hostAddressRecords')
+        "X.hostAddressRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.hostAddressRecords")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.installEventFilter")
 
     def isFinished(self) -> bool:
-        'X.isFinished() -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.isFinished')
+        "X.isFinished() -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.isFinished")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.killTimer")
 
     def lookup(self) -> Any:
-        'X.lookup()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.lookup')
+        "X.lookup()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.lookup")
 
     def mailExchangeRecords(self) -> tuple:
-        'X.mailExchangeRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.mailExchangeRecords')
+        "X.mailExchangeRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.mailExchangeRecords")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.moveToThread")
 
     def nameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.nameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.nameChanged')
+        "Native PythonQt.QtNetwork.QDnsLookup.nameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.nameChanged")
 
     def nameServerRecords(self) -> tuple:
-        'X.nameServerRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.nameServerRecords')
+        "X.nameServerRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.nameServerRecords")
 
     def nameserverChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.nameserverChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.nameserverChanged')
+        "Native PythonQt.QtNetwork.QDnsLookup.nameserverChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.nameserverChanged")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.objectNameChanged')
+        "Native PythonQt.QtNetwork.QDnsLookup.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.parent")
 
     def pointerRecords(self) -> tuple:
-        'X.pointerRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.pointerRecords')
+        "X.pointerRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.pointerRecords")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.property")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.senderSignalIndex")
 
     def serviceRecords(self) -> tuple:
-        'X.serviceRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.serviceRecords')
+        "X.serviceRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.serviceRecords")
 
     def setName(self, name: Any) -> Any:
-        'X.setName(name)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setName')
+        "X.setName(name)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setName")
 
     def setNameserver(self, nameserver: Any) -> Any:
-        'X.setNameserver(nameserver)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setNameserver')
+        "X.setNameserver(nameserver)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setNameserver")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setProperty")
 
     def setType(self, arg__1: Any) -> Any:
-        'X.setType(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.setType')
+        "X.setType(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.setType")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.startTimer")
 
     def textRecords(self) -> tuple:
-        'X.textRecords() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.textRecords')
+        "X.textRecords() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.textRecords")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.tr")
 
     def typeChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QDnsLookup.typeChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QDnsLookup.typeChanged')
+        "Native PythonQt.QtNetwork.QDnsLookup.typeChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QDnsLookup.typeChanged")
 
     A: Any
     AAAA: Any
@@ -1183,236 +1195,241 @@ class QDnsLookup:
     objectName: Any
     type: Any
 
+
 class QDnsMailExchangeRecord:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.delete")
 
     def exchange(self) -> str:
-        'X.exchange() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.exchange')
+        "X.exchange() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.exchange")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.inherits")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QDnsMailExchangeRecord'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QDnsMailExchangeRecord"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.operator_assign")
 
     def preference(self) -> int:
-        'X.preference() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.preference')
+        "X.preference() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.preference")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.swap")
 
     def timeToLive(self) -> int:
-        'X.timeToLive() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsMailExchangeRecord.timeToLive')
+        "X.timeToLive() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsMailExchangeRecord.timeToLive")
 
 
 class QDnsServiceRecord:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.inherits")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QDnsServiceRecord'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QDnsServiceRecord"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.operator_assign")
 
     def port(self) -> int:
-        'X.port() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.port')
+        "X.port() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.port")
 
     def priority(self) -> int:
-        'X.priority() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.priority')
+        "X.priority() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.priority")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.swap")
 
     def target(self) -> str:
-        'X.target() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.target')
+        "X.target() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.target")
 
     def timeToLive(self) -> int:
-        'X.timeToLive() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.timeToLive')
+        "X.timeToLive() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.timeToLive")
 
     def weight(self) -> int:
-        'X.weight() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsServiceRecord.weight')
+        "X.weight() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsServiceRecord.weight")
 
 
 class QDnsTextRecord:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.inherits")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QDnsTextRecord'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QDnsTextRecord"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.swap")
 
     def timeToLive(self) -> int:
-        'X.timeToLive() -> int'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.timeToLive')
+        "X.timeToLive() -> int"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.timeToLive")
 
     def values(self) -> Any:
-        'X.values()'
-        _unavailable('PythonQt.QtNetwork.QDnsTextRecord.values')
+        "X.values()"
+        _unavailable("PythonQt.QtNetwork.QDnsTextRecord.values")
 
 
 class QHostAddress:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QHostAddress')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QHostAddress")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.className")
 
     def clear(self) -> Any:
-        'X.clear()'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.clear')
+        "X.clear()"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.clear")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.inherits")
 
     def isInSubnet(self, subnet: Any, netmask: Any) -> bool:
-        'X.isInSubnet(subnet, netmask) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.isInSubnet')
+        "X.isInSubnet(subnet, netmask) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.isInSubnet")
 
     def isLoopback(self) -> bool:
-        'X.isLoopback() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.isLoopback')
+        "X.isLoopback() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.isLoopback")
 
     def isMulticast(self) -> bool:
-        'X.isMulticast() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.isMulticast')
+        "X.isMulticast() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.isMulticast")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.isNull")
 
     def parseSubnet(self, subnet: Any) -> Any:
-        'X.parseSubnet(subnet)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.parseSubnet')
+        "X.parseSubnet(subnet)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.parseSubnet")
 
     def protocol(self) -> Any:
-        'X.protocol()'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.protocol')
+        "X.protocol()"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.protocol")
 
     def readFrom(self, arg__1: Any) -> Any:
-        'X.readFrom(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.readFrom')
+        "X.readFrom(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.readFrom")
 
     def scopeId(self) -> str:
-        'X.scopeId() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.scopeId')
+        "X.scopeId() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.scopeId")
 
     def setAddress(self, ip6Addr: Any) -> Any:
-        'X.setAddress(ip6Addr)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.setAddress')
+        "X.setAddress(ip6Addr)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.setAddress")
 
     def setScopeId(self, id: Any) -> Any:
-        'X.setScopeId(id)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.setScopeId')
+        "X.setScopeId(id)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.setScopeId")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.swap")
 
     def toIPv4Address(self, ok: Any) -> int:
-        'X.toIPv4Address(ok) -> int'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.toIPv4Address')
+        "X.toIPv4Address(ok) -> int"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.toIPv4Address")
 
     def toIPv6Address(self) -> Any:
-        'X.toIPv6Address() -> PythonQt.QtNetwork.QIPv6Address'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.toIPv6Address')
+        "X.toIPv6Address() -> PythonQt.QtNetwork.QIPv6Address"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.toIPv6Address")
 
     def toString(self) -> str:
-        'X.toString() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.toString')
+        "X.toString() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.toString")
 
     def writeTo(self, arg__1: Any) -> Any:
-        'X.writeTo(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QHostAddress.writeTo')
+        "X.writeTo(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QHostAddress.writeTo")
 
     Any: Any
     AnyIPv4: Any
@@ -1424,87 +1441,89 @@ class QHostAddress:
     SpecialAddress: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
 
+
 class QHostInfo:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QHostInfo')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QHostInfo")
 
     def abortHostLookup(self, lookupId: Any) -> Any:
-        'X.abortHostLookup(lookupId)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.abortHostLookup')
+        "X.abortHostLookup(lookupId)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.abortHostLookup")
 
     def addresses(self) -> tuple:
-        'X.addresses() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.addresses')
+        "X.addresses() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.addresses")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.delete")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.error")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.errorString")
 
     def fromName(self, name: Any) -> Any:
-        'X.fromName(name) -> PythonQt.QtNetwork.QHostInfo'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.fromName')
+        "X.fromName(name) -> PythonQt.QtNetwork.QHostInfo"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.fromName")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.help")
 
     def hostName(self) -> str:
-        'X.hostName() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.hostName')
+        "X.hostName() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.hostName")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.inherits")
 
     def localDomainName(self) -> str:
-        'X.localDomainName() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.localDomainName')
+        "X.localDomainName() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.localDomainName")
 
     def localHostName(self) -> str:
-        'X.localHostName() -> str'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.localHostName')
+        "X.localHostName() -> str"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.localHostName")
 
     def lookupHost(self, name: Any, receiver: Any, member: Any) -> int:
-        'X.lookupHost(name, receiver, member) -> int'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.lookupHost')
+        "X.lookupHost(name, receiver, member) -> int"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.lookupHost")
 
     def lookupId(self) -> int:
-        'X.lookupId() -> int'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.lookupId')
+        "X.lookupId() -> int"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.lookupId")
 
     def setAddresses(self, addresses: Any) -> Any:
-        'X.setAddresses(addresses)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.setAddresses')
+        "X.setAddresses(addresses)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.setAddresses")
 
     def setError(self, error: Any) -> Any:
-        'X.setError(error)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.setError')
+        "X.setError(error)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.setError")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.setErrorString")
 
     def setHostName(self, name: Any) -> Any:
-        'X.setHostName(name)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.setHostName')
+        "X.setHostName(name)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.setHostName")
 
     def setLookupId(self, id: Any) -> Any:
-        'X.setLookupId(id)'
-        _unavailable('PythonQt.QtNetwork.QHostInfo.setLookupId')
+        "X.setLookupId(id)"
+        _unavailable("PythonQt.QtNetwork.QHostInfo.setLookupId")
 
     HostInfoError: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
@@ -1512,187 +1531,189 @@ class QHostInfo:
     NoError: Any
     UnknownError: Any
 
+
 class QHttpMultiPart:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart")
 
     def append(self, httpPart: Any) -> Any:
-        'X.append(httpPart)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.append')
+        "X.append(httpPart)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.append")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.blockSignals")
 
     def boundary(self) -> Any:
-        'X.boundary() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.boundary')
+        "X.boundary() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.boundary")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.className")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QHttpMultiPart.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.destroyed')
+        "Native PythonQt.QtNetwork.QHttpMultiPart.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.dynamicPropertyNames")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.installEventFilter")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QHttpMultiPart.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.objectNameChanged')
+        "Native PythonQt.QtNetwork.QHttpMultiPart.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.parent")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.property")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.senderSignalIndex")
 
     def setBoundary(self, boundary: Any) -> Any:
-        'X.setBoundary(boundary)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.setBoundary')
+        "X.setBoundary(boundary)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.setBoundary")
 
     def setContentType(self, contentType: Any) -> Any:
-        'X.setContentType(contentType)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.setContentType')
+        "X.setContentType(contentType)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.setContentType")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.setProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QHttpMultiPart.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QHttpMultiPart.tr")
 
     AlternativeType: Any
     ContentType: type
@@ -1702,305 +1723,309 @@ class QHttpMultiPart:
     RelatedType: Any
     objectName: Any
 
+
 class QHttpPart:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QHttpPart')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QHttpPart")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.inherits")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QHttpPart'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QHttpPart"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.operator_assign")
 
     def setBody(self, body: Any) -> Any:
-        'X.setBody(body)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.setBody')
+        "X.setBody(body)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.setBody")
 
     def setBodyDevice(self, device: Any) -> Any:
-        'X.setBodyDevice(device)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.setBodyDevice')
+        "X.setBodyDevice(device)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.setBodyDevice")
 
     def setHeader(self, header: Any, value: Any) -> Any:
-        'X.setHeader(header, value)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.setHeader')
+        "X.setHeader(header, value)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.setHeader")
 
     def setRawHeader(self, headerName: Any, headerValue: Any) -> Any:
-        'X.setRawHeader(headerName, headerValue)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.setRawHeader')
+        "X.setRawHeader(headerName, headerValue)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.setRawHeader")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QHttpPart.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QHttpPart.swap")
 
 
 class QIPv6Address:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QIPv6Address')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QIPv6Address")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QIPv6Address.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QIPv6Address.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QIPv6Address.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QIPv6Address.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QIPv6Address.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QIPv6Address.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QIPv6Address.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QIPv6Address.inherits")
 
 
 class QLocalServer:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QLocalServer')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QLocalServer")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.blockSignals")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalServer.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.destroyed')
+        "Native PythonQt.QtNetwork.QLocalServer.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalServer.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.dynamicPropertyNames")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.findChildren")
 
     def fullServerName(self) -> str:
-        'X.fullServerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.fullServerName')
+        "X.fullServerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.fullServerName")
 
     def hasPendingConnections(self) -> bool:
-        'X.hasPendingConnections() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.hasPendingConnections')
+        "X.hasPendingConnections() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.hasPendingConnections")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.help")
 
     def incomingConnection(self, socketDescriptor: Any) -> Any:
-        'X.incomingConnection(socketDescriptor)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.incomingConnection')
+        "X.incomingConnection(socketDescriptor)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.incomingConnection")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.installEventFilter")
 
     def isListening(self) -> bool:
-        'X.isListening() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.isListening')
+        "X.isListening() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.isListening")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.killTimer")
 
     def listen(self, name: Any) -> bool:
-        'X.listen(name) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.listen')
+        "X.listen(name) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.listen")
 
     def maxPendingConnections(self) -> int:
-        'X.maxPendingConnections() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.maxPendingConnections')
+        "X.maxPendingConnections() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.maxPendingConnections")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.moveToThread")
 
     def newConnection(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalServer.newConnection; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.newConnection')
+        "Native PythonQt.QtNetwork.QLocalServer.newConnection; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalServer.newConnection")
 
     def nextPendingConnection(self) -> Any:
-        'X.nextPendingConnection() -> PythonQt.QtNetwork.QLocalSocket'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.nextPendingConnection')
+        "X.nextPendingConnection() -> PythonQt.QtNetwork.QLocalSocket"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.nextPendingConnection")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalServer.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.objectNameChanged')
+        "Native PythonQt.QtNetwork.QLocalServer.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalServer.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.parent")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.property")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.removeEventFilter")
 
     def removeServer(self, name: Any) -> bool:
-        'X.removeServer(name) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.removeServer')
+        "X.removeServer(name) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.removeServer")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.senderSignalIndex")
 
     def serverError(self) -> Any:
-        'X.serverError()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.serverError')
+        "X.serverError()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.serverError")
 
     def serverName(self) -> str:
-        'X.serverName() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.serverName')
+        "X.serverName() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.serverName")
 
     def setMaxPendingConnections(self, numConnections: Any) -> Any:
-        'X.setMaxPendingConnections(numConnections)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.setMaxPendingConnections')
+        "X.setMaxPendingConnections(numConnections)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.setMaxPendingConnections")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.setProperty")
 
     def setSocketOptions(self, options: Any) -> Any:
-        'X.setSocketOptions(options)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.setSocketOptions')
+        "X.setSocketOptions(options)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.setSocketOptions")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.tr")
 
     def waitForNewConnection(self, msec: Any, timedOut: Any) -> bool:
-        'X.waitForNewConnection(msec, timedOut) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalServer.waitForNewConnection')
+        "X.waitForNewConnection(msec, timedOut) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalServer.waitForNewConnection")
 
     GroupAccessOption: Any
     NoOptions: Any
@@ -2014,407 +2039,411 @@ class QLocalServer:
     objectName: Any
     socketOptions: Any
 
+
 class QLocalSocket:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.aboutToClose')
+        "Native PythonQt.QtNetwork.QLocalSocket.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.aboutToClose")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.atEnd")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.bytesWritten')
+        "Native PythonQt.QtNetwork.QLocalSocket.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.bytesWritten")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QLocalSocket.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.channelReadyRead')
+        "Native PythonQt.QtNetwork.QLocalSocket.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.connect")
 
     def connectToServer(self, name: Any, openMode: Any) -> Any:
-        'X.connectToServer(name, openMode)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.connectToServer')
+        "X.connectToServer(name, openMode)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.connectToServer")
 
     def connected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.connected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.connected')
+        "Native PythonQt.QtNetwork.QLocalSocket.connected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.connected")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.destroyed')
+        "Native PythonQt.QtNetwork.QLocalSocket.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.disconnect")
 
     def disconnectFromServer(self) -> Any:
-        'X.disconnectFromServer()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.disconnectFromServer')
+        "X.disconnectFromServer()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.disconnectFromServer")
 
     def disconnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.disconnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.disconnected')
+        "Native PythonQt.QtNetwork.QLocalSocket.disconnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.disconnected")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.dynamicPropertyNames")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.errorOccurred')
+        "Native PythonQt.QtNetwork.QLocalSocket.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.findChildren")
 
     def flush(self) -> bool:
-        'X.flush() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.flush')
+        "X.flush() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.flush")
 
     def fullServerName(self) -> str:
-        'X.fullServerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.fullServerName')
+        "X.fullServerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.fullServerName")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.getChar")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.installEventFilter")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isReadable")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isTextModeEnabled")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isValid")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.isWritable")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.objectNameChanged')
+        "Native PythonQt.QtNetwork.QLocalSocket.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.objectNameChanged")
 
     def open(self, openMode: Any) -> bool:
-        'X.open(openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.open')
+        "X.open(openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.openMode")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.parent")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.peek")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.pos")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.property")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.putChar")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readChannelFinished')
+        "Native PythonQt.QtNetwork.QLocalSocket.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readChannelFinished")
 
     def readData(self, arg__1: Any, arg__2: Any) -> int:
-        'X.readData(arg__1, arg__2) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readData')
+        "X.readData(arg__1, arg__2) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readData")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.readyRead')
+        "Native PythonQt.QtNetwork.QLocalSocket.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.readyRead")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.removeEventFilter")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.reset")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.senderSignalIndex")
 
     def serverName(self) -> str:
-        'X.serverName() -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.serverName')
+        "X.serverName() -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.serverName")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setErrorString")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setOpenMode")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setProperty")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setReadBufferSize")
 
     def setServerName(self, name: Any) -> Any:
-        'X.setServerName(name)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setServerName')
+        "X.setServerName(name)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setServerName")
 
-    def setSocketDescriptor(self, socketDescriptor: Any, socketState: Any, openMode: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor, socketState, openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setSocketDescriptor')
+    def setSocketDescriptor(
+        self, socketDescriptor: Any, socketState: Any, openMode: Any
+    ) -> bool:
+        "X.setSocketDescriptor(socketDescriptor, socketState, openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setSocketDescriptor")
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.setTextModeEnabled")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.size")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.socketDescriptor")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QLocalSocket.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.stateChanged')
+        "Native PythonQt.QtNetwork.QLocalSocket.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.stateChanged")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.ungetChar")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.waitForBytesWritten")
 
     def waitForConnected(self, msecs: Any) -> bool:
-        'X.waitForConnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.waitForConnected')
+        "X.waitForConnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.waitForConnected")
 
     def waitForDisconnected(self, msecs: Any) -> bool:
-        'X.waitForDisconnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.waitForDisconnected')
+        "X.waitForDisconnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.waitForDisconnected")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.write")
 
     def writeData(self, arg__1: Any, arg__2: Any) -> int:
-        'X.writeData(arg__1, arg__2) -> int'
-        _unavailable('PythonQt.QtNetwork.QLocalSocket.writeData')
+        "X.writeData(arg__1, arg__2) -> int"
+        _unavailable("PythonQt.QtNetwork.QLocalSocket.writeData")
 
     Append: Any
     ClosingState: Any
@@ -2449,295 +2478,305 @@ class QLocalSocket:
     WriteOnly: Any
     objectName: Any
 
+
 class QNetworkAccessManager:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager")
 
     def activeConfiguration(self) -> Any:
-        'X.activeConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.activeConfiguration')
+        "X.activeConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.activeConfiguration")
 
     def authenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.authenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.authenticationRequired')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.authenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.authenticationRequired")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.blockSignals")
 
     def cache(self) -> Any:
-        'X.cache() -> PythonQt.QtNetwork.QAbstractNetworkCache'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.cache')
+        "X.cache() -> PythonQt.QtNetwork.QAbstractNetworkCache"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.cache")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.className")
 
     def clearAccessCache(self) -> Any:
-        'X.clearAccessCache()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.clearAccessCache')
+        "X.clearAccessCache()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.clearAccessCache")
 
     def configuration(self) -> Any:
-        'X.configuration() -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.configuration')
+        "X.configuration() -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.configuration")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.connect")
 
     def connectToHost(self, hostName: Any, port: Any) -> Any:
-        'X.connectToHost(hostName, port)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.connectToHost')
+        "X.connectToHost(hostName, port)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.connectToHost")
 
-    def connectToHostEncrypted(self, hostName: Any, port: Any, sslConfiguration: Any) -> Any:
-        'X.connectToHostEncrypted(hostName, port, sslConfiguration)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.connectToHostEncrypted')
+    def connectToHostEncrypted(
+        self, hostName: Any, port: Any, sslConfiguration: Any
+    ) -> Any:
+        "X.connectToHostEncrypted(hostName, port, sslConfiguration)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.connectToHostEncrypted")
 
     def cookieJar(self) -> Any:
-        'X.cookieJar() -> PythonQt.QtNetwork.QNetworkCookieJar'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.cookieJar')
+        "X.cookieJar() -> PythonQt.QtNetwork.QNetworkCookieJar"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.cookieJar")
 
     def createRequest(self, op: Any, request: Any, outgoingData: Any) -> Any:
-        'X.createRequest(op, request, outgoingData) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.createRequest')
+        "X.createRequest(op, request, outgoingData) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.createRequest")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.deleteLater")
 
     def deleteResource(self, request: Any) -> Any:
-        'X.deleteResource(request) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.deleteResource')
+        "X.deleteResource(request) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.deleteResource")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.dynamicPropertyNames")
 
     def encrypted(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.encrypted; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.encrypted')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.encrypted; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.encrypted")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.findChildren")
 
     def finished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.finished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.finished')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.finished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.finished")
 
     def get(self, request: Any) -> Any:
-        'X.get(request) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.get')
+        "X.get(request) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.get")
 
     def head(self, request: Any) -> Any:
-        'X.head(request) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.head')
+        "X.head(request) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.head")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.installEventFilter")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.moveToThread")
 
     def networkAccessibleChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.networkAccessibleChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.networkAccessibleChanged')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.networkAccessibleChanged; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkAccessManager.networkAccessibleChanged"
+        )
 
     def networkSessionConnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.networkSessionConnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.networkSessionConnected')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.networkSessionConnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.networkSessionConnected")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.parent")
 
     def post(self, request: Any, multiPart: Any) -> Any:
-        'X.post(request, multiPart) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.post')
+        "X.post(request, multiPart) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.post")
 
     def preSharedKeyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.preSharedKeyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.preSharedKeyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.preSharedKeyAuthenticationRequired; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkAccessManager.preSharedKeyAuthenticationRequired"
+        )
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.property")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.proxy")
 
     def proxyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.proxyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.proxyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.proxyAuthenticationRequired; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkAccessManager.proxyAuthenticationRequired"
+        )
 
     def proxyFactory(self) -> Any:
-        'X.proxyFactory() -> PythonQt.QtNetwork.QNetworkProxyFactory'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.proxyFactory')
+        "X.proxyFactory() -> PythonQt.QtNetwork.QNetworkProxyFactory"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.proxyFactory")
 
     def put(self, request: Any, multiPart: Any) -> Any:
-        'X.put(request, multiPart) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.put')
+        "X.put(request, multiPart) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.put")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.removeEventFilter")
 
     def sendCustomRequest(self, request: Any, verb: Any, data: Any) -> Any:
-        'X.sendCustomRequest(request, verb, data) -> PythonQt.QtNetwork.QNetworkReply'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.sendCustomRequest')
+        "X.sendCustomRequest(request, verb, data) -> PythonQt.QtNetwork.QNetworkReply"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.sendCustomRequest")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.senderSignalIndex")
 
     def setCache(self, cache: Any) -> Any:
-        'X.setCache(cache)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setCache')
+        "X.setCache(cache)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setCache")
 
     def setConfiguration(self, config: Any) -> Any:
-        'X.setConfiguration(config)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setConfiguration')
+        "X.setConfiguration(config)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setConfiguration")
 
     def setCookieJar(self, cookieJar: Any) -> Any:
-        'X.setCookieJar(cookieJar)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setCookieJar')
+        "X.setCookieJar(cookieJar)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setCookieJar")
 
     def setNetworkAccessible(self, accessible: Any) -> Any:
-        'X.setNetworkAccessible(accessible)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setNetworkAccessible')
+        "X.setNetworkAccessible(accessible)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setNetworkAccessible")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setProperty")
 
     def setProxy(self, proxy: Any) -> Any:
-        'X.setProxy(proxy)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setProxy')
+        "X.setProxy(proxy)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setProxy")
 
     def setProxyFactory(self, factory: Any) -> Any:
-        'X.setProxyFactory(factory)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.setProxyFactory')
+        "X.setProxyFactory(factory)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.setProxyFactory")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.signalsBlocked")
 
     def sslErrors(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkAccessManager.sslErrors; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.sslErrors')
+        "Native PythonQt.QtNetwork.QNetworkAccessManager.sslErrors; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.sslErrors")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.startTimer")
 
     def supportedSchemes(self) -> tuple:
-        'X.supportedSchemes() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.supportedSchemes')
+        "X.supportedSchemes() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.supportedSchemes")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkAccessManager.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkAccessManager.tr")
 
     Accessible: Any
     CustomOperation: Any
@@ -2756,225 +2795,229 @@ class QNetworkAccessManager:
     networkAccessible: Any
     objectName: Any
 
+
 class QNetworkAddressEntry:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry")
 
     def broadcast(self) -> Any:
-        'X.broadcast() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.broadcast')
+        "X.broadcast() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.broadcast")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.inherits")
 
     def ip(self) -> Any:
-        'X.ip() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.ip')
+        "X.ip() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.ip")
 
     def netmask(self) -> Any:
-        'X.netmask() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.netmask')
+        "X.netmask() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.netmask")
 
     def prefixLength(self) -> int:
-        'X.prefixLength() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.prefixLength')
+        "X.prefixLength() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.prefixLength")
 
     def setBroadcast(self, newBroadcast: Any) -> Any:
-        'X.setBroadcast(newBroadcast)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.setBroadcast')
+        "X.setBroadcast(newBroadcast)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.setBroadcast")
 
     def setIp(self, newIp: Any) -> Any:
-        'X.setIp(newIp)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.setIp')
+        "X.setIp(newIp)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.setIp")
 
     def setNetmask(self, newNetmask: Any) -> Any:
-        'X.setNetmask(newNetmask)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.setNetmask')
+        "X.setNetmask(newNetmask)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.setNetmask")
 
     def setPrefixLength(self, length: Any) -> Any:
-        'X.setPrefixLength(length)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.setPrefixLength')
+        "X.setPrefixLength(length)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.setPrefixLength")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkAddressEntry.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkAddressEntry.swap")
 
 
 class QNetworkCacheMetaData:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData")
 
     def attributes(self) -> dict:
-        'X.attributes() -> dict'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.attributes')
+        "X.attributes() -> dict"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.attributes")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.delete")
 
     def expirationDate(self) -> Any:
-        'X.expirationDate() -> PythonQt.QtCore.QDateTime'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.expirationDate')
+        "X.expirationDate() -> PythonQt.QtCore.QDateTime"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.expirationDate")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.inherits")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.isValid")
 
     def lastModified(self) -> Any:
-        'X.lastModified() -> PythonQt.QtCore.QDateTime'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.lastModified')
+        "X.lastModified() -> PythonQt.QtCore.QDateTime"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.lastModified")
 
     def rawHeaders(self) -> tuple:
-        'X.rawHeaders() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.rawHeaders')
+        "X.rawHeaders() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.rawHeaders")
 
     def readFrom(self, arg__1: Any) -> Any:
-        'X.readFrom(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.readFrom')
+        "X.readFrom(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.readFrom")
 
     def saveToDisk(self) -> bool:
-        'X.saveToDisk() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.saveToDisk')
+        "X.saveToDisk() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.saveToDisk")
 
     def setAttributes(self, attributes: Any) -> Any:
-        'X.setAttributes(attributes)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setAttributes')
+        "X.setAttributes(attributes)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setAttributes")
 
     def setExpirationDate(self, dateTime: Any) -> Any:
-        'X.setExpirationDate(dateTime)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setExpirationDate')
+        "X.setExpirationDate(dateTime)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setExpirationDate")
 
     def setLastModified(self, dateTime: Any) -> Any:
-        'X.setLastModified(dateTime)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setLastModified')
+        "X.setLastModified(dateTime)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setLastModified")
 
     def setRawHeaders(self, headers: Any) -> Any:
-        'X.setRawHeaders(headers)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setRawHeaders')
+        "X.setRawHeaders(headers)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setRawHeaders")
 
     def setSaveToDisk(self, allow: Any) -> Any:
-        'X.setSaveToDisk(allow)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setSaveToDisk')
+        "X.setSaveToDisk(allow)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setSaveToDisk")
 
     def setUrl(self, url: Any) -> Any:
-        'X.setUrl(url)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.setUrl')
+        "X.setUrl(url)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.setUrl")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.swap")
 
     def url(self) -> Any:
-        'X.url() -> PythonQt.QtCore.QUrl'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.url')
+        "X.url() -> PythonQt.QtCore.QUrl"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.url")
 
     def writeTo(self, arg__1: Any) -> Any:
-        'X.writeTo(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCacheMetaData.writeTo')
+        "X.writeTo(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCacheMetaData.writeTo")
 
 
 class QNetworkConfiguration:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration")
 
     def bearerType(self) -> Any:
-        'X.bearerType()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.bearerType')
+        "X.bearerType()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.bearerType")
 
     def bearerTypeFamily(self) -> Any:
-        'X.bearerTypeFamily()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.bearerTypeFamily')
+        "X.bearerTypeFamily()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.bearerTypeFamily")
 
     def bearerTypeName(self) -> str:
-        'X.bearerTypeName() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.bearerTypeName')
+        "X.bearerTypeName() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.bearerTypeName")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.help")
 
     def identifier(self) -> str:
-        'X.identifier() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.identifier')
+        "X.identifier() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.identifier")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.inherits")
 
     def isRoamingAvailable(self) -> bool:
-        'X.isRoamingAvailable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.isRoamingAvailable')
+        "X.isRoamingAvailable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.isRoamingAvailable")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.isValid")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.operator_assign")
 
     def purpose(self) -> Any:
-        'X.purpose()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.purpose')
+        "X.purpose()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.purpose")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.state")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.swap")
 
     def type(self) -> Any:
-        'X.type()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfiguration.type')
+        "X.type()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfiguration.type")
 
     Active: Any
     Bearer2G: Any
@@ -3012,215 +3055,245 @@ class QNetworkConfiguration:
     UnknownPurpose: Any
     UserChoice: Any
 
+
 class QNetworkConfigurationManager:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager")
 
     def allConfigurations(self, arg0: flags) -> tuple:
-        'X.allConfigurations(flags) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.allConfigurations')
+        "X.allConfigurations(flags) -> tuple"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.allConfigurations"
+        )
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.blockSignals")
 
     def capabilities(self) -> Any:
-        'X.capabilities()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.capabilities')
+        "X.capabilities()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.capabilities")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.className")
 
     def configurationAdded(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationAdded; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.configurationAdded')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationAdded; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.configurationAdded"
+        )
 
     def configurationChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.configurationChanged')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationChanged; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.configurationChanged"
+        )
 
     def configurationFromIdentifier(self, identifier: Any) -> Any:
-        'X.configurationFromIdentifier(identifier) -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.configurationFromIdentifier')
+        "X.configurationFromIdentifier(identifier) -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.configurationFromIdentifier"
+        )
 
     def configurationRemoved(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationRemoved; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.configurationRemoved')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.configurationRemoved; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.configurationRemoved"
+        )
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.customEvent")
 
     def defaultConfiguration(self) -> Any:
-        'X.defaultConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.defaultConfiguration')
+        "X.defaultConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.defaultConfiguration"
+        )
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.dynamicPropertyNames"
+        )
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.installEventFilter"
+        )
 
     def isOnline(self) -> bool:
-        'X.isOnline() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.isOnline')
+        "X.isOnline() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.isOnline")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.isSignalConnected"
+        )
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.objectNameChanged; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.objectNameChanged"
+        )
 
     def onlineStateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.onlineStateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.onlineStateChanged')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.onlineStateChanged; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.onlineStateChanged"
+        )
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.parent")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.property")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.removeEventFilter"
+        )
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.senderSignalIndex"
+        )
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.setProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.tr")
 
     def updateCompleted(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkConfigurationManager.updateCompleted; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.updateCompleted')
+        "Native PythonQt.QtNetwork.QNetworkConfigurationManager.updateCompleted; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkConfigurationManager.updateCompleted")
 
     def updateConfigurations(self) -> Any:
-        'X.updateConfigurations()'
-        _unavailable('PythonQt.QtNetwork.QNetworkConfigurationManager.updateConfigurations')
+        "X.updateConfigurations()"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkConfigurationManager.updateConfigurations"
+        )
 
     ApplicationLevelRoaming: Any
     CanStartAndStopInterfaces: Any
@@ -3235,606 +3308,614 @@ class QNetworkConfigurationManager:
     SystemSessionSupport: Any
     objectName: Any
 
+
 class QNetworkCookie:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.delete")
 
     def domain(self) -> str:
-        'X.domain() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.domain')
+        "X.domain() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.domain")
 
     def expirationDate(self) -> Any:
-        'X.expirationDate() -> PythonQt.QtCore.QDateTime'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.expirationDate')
+        "X.expirationDate() -> PythonQt.QtCore.QDateTime"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.expirationDate")
 
     def hasSameIdentifier(self, other: Any) -> bool:
-        'X.hasSameIdentifier(other) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.hasSameIdentifier')
+        "X.hasSameIdentifier(other) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.hasSameIdentifier")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.inherits")
 
     def isHttpOnly(self) -> bool:
-        'X.isHttpOnly() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.isHttpOnly')
+        "X.isHttpOnly() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.isHttpOnly")
 
     def isSecure(self) -> bool:
-        'X.isSecure() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.isSecure')
+        "X.isSecure() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.isSecure")
 
     def isSessionCookie(self) -> bool:
-        'X.isSessionCookie() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.isSessionCookie')
+        "X.isSessionCookie() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.isSessionCookie")
 
     def name(self) -> Any:
-        'X.name() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.name')
+        "X.name() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.name")
 
     def normalize(self, url: Any) -> Any:
-        'X.normalize(url)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.normalize')
+        "X.normalize(url)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.normalize")
 
     def parseCookies(self, cookieString: Any) -> tuple:
-        'X.parseCookies(cookieString) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.parseCookies')
+        "X.parseCookies(cookieString) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.parseCookies")
 
     def path(self) -> str:
-        'X.path() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.path')
+        "X.path() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.path")
 
     def setDomain(self, domain: Any) -> Any:
-        'X.setDomain(domain)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setDomain')
+        "X.setDomain(domain)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setDomain")
 
     def setExpirationDate(self, date: Any) -> Any:
-        'X.setExpirationDate(date)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setExpirationDate')
+        "X.setExpirationDate(date)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setExpirationDate")
 
     def setHttpOnly(self, enable: Any) -> Any:
-        'X.setHttpOnly(enable)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setHttpOnly')
+        "X.setHttpOnly(enable)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setHttpOnly")
 
     def setName(self, cookieName: Any) -> Any:
-        'X.setName(cookieName)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setName')
+        "X.setName(cookieName)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setName")
 
     def setPath(self, path: Any) -> Any:
-        'X.setPath(path)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setPath')
+        "X.setPath(path)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setPath")
 
     def setSecure(self, enable: Any) -> Any:
-        'X.setSecure(enable)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setSecure')
+        "X.setSecure(enable)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setSecure")
 
     def setValue(self, value: Any) -> Any:
-        'X.setValue(value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.setValue')
+        "X.setValue(value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.setValue")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.swap")
 
     def toRawForm(self, form: Any) -> Any:
-        'X.toRawForm(form) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.toRawForm')
+        "X.toRawForm(form) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.toRawForm")
 
     def value(self) -> Any:
-        'X.value() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookie.value')
+        "X.value() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookie.value")
 
     Full: Any
     NameAndValueOnly: Any
     RawForm: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
 
+
 class QNetworkCookieJar:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar")
 
     def allCookies(self) -> tuple:
-        'X.allCookies() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.allCookies')
+        "X.allCookies() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.allCookies")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.blockSignals")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.className")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.connect")
 
     def cookiesForUrl(self, url: Any) -> tuple:
-        'X.cookiesForUrl(url) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.cookiesForUrl')
+        "X.cookiesForUrl(url) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.cookiesForUrl")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.delete")
 
     def deleteCookie(self, cookie: Any) -> bool:
-        'X.deleteCookie(cookie) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.deleteCookie')
+        "X.deleteCookie(cookie) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.deleteCookie")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkCookieJar.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkCookieJar.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.dynamicPropertyNames")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.inherits")
 
     def insertCookie(self, cookie: Any) -> bool:
-        'X.insertCookie(cookie) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.insertCookie')
+        "X.insertCookie(cookie) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.insertCookie")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.installEventFilter")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkCookieJar.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkCookieJar.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.parent")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.property")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.senderSignalIndex")
 
     def setAllCookies(self, cookieList: Any) -> Any:
-        'X.setAllCookies(cookieList)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.setAllCookies')
+        "X.setAllCookies(cookieList)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.setAllCookies")
 
     def setCookiesFromUrl(self, cookieList: Any, url: Any) -> bool:
-        'X.setCookiesFromUrl(cookieList, url) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.setCookiesFromUrl')
+        "X.setCookiesFromUrl(cookieList, url) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.setCookiesFromUrl")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.setProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.tr")
 
     def updateCookie(self, cookie: Any) -> bool:
-        'X.updateCookie(cookie) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.updateCookie')
+        "X.updateCookie(cookie) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.updateCookie")
 
     def validateCookie(self, cookie: Any, url: Any) -> bool:
-        'X.validateCookie(cookie, url) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkCookieJar.validateCookie')
+        "X.validateCookie(cookie, url) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkCookieJar.validateCookie")
 
     objectName: Any
+
 
 class QNetworkDiskCache:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.blockSignals")
 
     def cacheDirectory(self) -> str:
-        'X.cacheDirectory() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.cacheDirectory')
+        "X.cacheDirectory() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.cacheDirectory")
 
     def cacheSize(self) -> int:
-        'X.cacheSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.cacheSize')
+        "X.cacheSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.cacheSize")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.className")
 
     def clear(self) -> Any:
-        'X.clear()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.clear')
+        "X.clear()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.clear")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.customEvent")
 
     def data(self, url: Any) -> Any:
-        'X.data(url) -> PythonQt.QtCore.QIODevice'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.data')
+        "X.data(url) -> PythonQt.QtCore.QIODevice"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.data")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkDiskCache.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkDiskCache.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.dynamicPropertyNames")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.eventFilter")
 
     def expire(self) -> int:
-        'X.expire() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.expire')
+        "X.expire() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.expire")
 
     def fileMetaData(self, fileName: Any) -> Any:
-        'X.fileMetaData(fileName) -> PythonQt.QtNetwork.QNetworkCacheMetaData'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.fileMetaData')
+        "X.fileMetaData(fileName) -> PythonQt.QtNetwork.QNetworkCacheMetaData"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.fileMetaData")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.inherits")
 
     def insert(self, device: Any) -> Any:
-        'X.insert(device)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.insert')
+        "X.insert(device)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.insert")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.installEventFilter")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.killTimer")
 
     def maximumCacheSize(self) -> int:
-        'X.maximumCacheSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.maximumCacheSize')
+        "X.maximumCacheSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.maximumCacheSize")
 
     def metaData(self, url: Any) -> Any:
-        'X.metaData(url) -> PythonQt.QtNetwork.QNetworkCacheMetaData'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.metaData')
+        "X.metaData(url) -> PythonQt.QtNetwork.QNetworkCacheMetaData"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.metaData")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkDiskCache.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkDiskCache.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.parent")
 
     def prepare(self, metaData: Any) -> Any:
-        'X.prepare(metaData) -> PythonQt.QtCore.QIODevice'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.prepare')
+        "X.prepare(metaData) -> PythonQt.QtCore.QIODevice"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.prepare")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.property")
 
     def remove(self, url: Any) -> bool:
-        'X.remove(url) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.remove')
+        "X.remove(url) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.remove")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.senderSignalIndex")
 
     def setCacheDirectory(self, cacheDir: Any) -> Any:
-        'X.setCacheDirectory(cacheDir)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.setCacheDirectory')
+        "X.setCacheDirectory(cacheDir)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.setCacheDirectory")
 
     def setMaximumCacheSize(self, size: Any) -> Any:
-        'X.setMaximumCacheSize(size)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.setMaximumCacheSize')
+        "X.setMaximumCacheSize(size)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.setMaximumCacheSize")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.setProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.tr")
 
     def updateMetaData(self, metaData: Any) -> Any:
-        'X.updateMetaData(metaData)'
-        _unavailable('PythonQt.QtNetwork.QNetworkDiskCache.updateMetaData')
+        "X.updateMetaData(metaData)"
+        _unavailable("PythonQt.QtNetwork.QNetworkDiskCache.updateMetaData")
 
     objectName: Any
 
+
 class QNetworkInterface:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface")
 
     def addressEntries(self) -> tuple:
-        'X.addressEntries() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.addressEntries')
+        "X.addressEntries() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.addressEntries")
 
     def allAddresses(self) -> tuple:
-        'X.allAddresses() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.allAddresses')
+        "X.allAddresses() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.allAddresses")
 
     def allInterfaces(self) -> tuple:
-        'X.allInterfaces() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.allInterfaces')
+        "X.allInterfaces() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.allInterfaces")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.delete")
 
     def flags(self) -> Any:
-        'X.flags()'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.flags')
+        "X.flags()"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.flags")
 
     def hardwareAddress(self) -> str:
-        'X.hardwareAddress() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.hardwareAddress')
+        "X.hardwareAddress() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.hardwareAddress")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.help")
 
     def humanReadableName(self) -> str:
-        'X.humanReadableName() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.humanReadableName')
+        "X.humanReadableName() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.humanReadableName")
 
     def index(self) -> int:
-        'X.index() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.index')
+        "X.index() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.index")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.inherits")
 
     def interfaceFromIndex(self, index: Any) -> Any:
-        'X.interfaceFromIndex(index) -> PythonQt.QtNetwork.QNetworkInterface'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.interfaceFromIndex')
+        "X.interfaceFromIndex(index) -> PythonQt.QtNetwork.QNetworkInterface"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.interfaceFromIndex")
 
     def interfaceFromName(self, name: Any) -> Any:
-        'X.interfaceFromName(name) -> PythonQt.QtNetwork.QNetworkInterface'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.interfaceFromName')
+        "X.interfaceFromName(name) -> PythonQt.QtNetwork.QNetworkInterface"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.interfaceFromName")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.isValid")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.name")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkInterface.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkInterface.swap")
 
     CanBroadcast: Any
     CanMulticast: Any
@@ -3847,119 +3928,121 @@ class QNetworkInterface:
     IsRunning: Any
     IsUp: Any
 
+
 class QNetworkProxy:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy")
 
     def applicationProxy(self) -> Any:
-        'X.applicationProxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.applicationProxy')
+        "X.applicationProxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.applicationProxy")
 
     def capabilities(self) -> Any:
-        'X.capabilities()'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.capabilities')
+        "X.capabilities()"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.capabilities")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.delete")
 
     def hasRawHeader(self, headerName: Any) -> bool:
-        'X.hasRawHeader(headerName) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.hasRawHeader')
+        "X.hasRawHeader(headerName) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.hasRawHeader")
 
     def header(self, header: Any) -> Any:
-        'X.header(header) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.header')
+        "X.header(header) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.header")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.help")
 
     def hostName(self) -> str:
-        'X.hostName() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.hostName')
+        "X.hostName() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.hostName")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.inherits")
 
     def isCachingProxy(self) -> bool:
-        'X.isCachingProxy() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.isCachingProxy')
+        "X.isCachingProxy() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.isCachingProxy")
 
     def isTransparentProxy(self) -> bool:
-        'X.isTransparentProxy() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.isTransparentProxy')
+        "X.isTransparentProxy() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.isTransparentProxy")
 
     def password(self) -> str:
-        'X.password() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.password')
+        "X.password() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.password")
 
     def port(self) -> int:
-        'X.port() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.port')
+        "X.port() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.port")
 
     def rawHeader(self, headerName: Any) -> Any:
-        'X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.rawHeader')
+        "X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.rawHeader")
 
     def rawHeaderList(self) -> Any:
-        'X.rawHeaderList()'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.rawHeaderList')
+        "X.rawHeaderList()"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.rawHeaderList")
 
     def setApplicationProxy(self, proxy: Any) -> Any:
-        'X.setApplicationProxy(proxy)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setApplicationProxy')
+        "X.setApplicationProxy(proxy)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setApplicationProxy")
 
     def setCapabilities(self, capab: Any) -> Any:
-        'X.setCapabilities(capab)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setCapabilities')
+        "X.setCapabilities(capab)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setCapabilities")
 
     def setHeader(self, header: Any, value: Any) -> Any:
-        'X.setHeader(header, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setHeader')
+        "X.setHeader(header, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setHeader")
 
     def setHostName(self, hostName: Any) -> Any:
-        'X.setHostName(hostName)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setHostName')
+        "X.setHostName(hostName)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setHostName")
 
     def setPassword(self, password: Any) -> Any:
-        'X.setPassword(password)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setPassword')
+        "X.setPassword(password)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setPassword")
 
     def setPort(self, port: Any) -> Any:
-        'X.setPort(port)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setPort')
+        "X.setPort(port)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setPort")
 
     def setRawHeader(self, headerName: Any, value: Any) -> Any:
-        'X.setRawHeader(headerName, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setRawHeader')
+        "X.setRawHeader(headerName, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setRawHeader")
 
     def setType(self, type: Any) -> Any:
-        'X.setType(type)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setType')
+        "X.setType(type)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setType")
 
     def setUser(self, userName: Any) -> Any:
-        'X.setUser(userName)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.setUser')
+        "X.setUser(userName)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.setUser")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.swap")
 
     def type(self) -> Any:
-        'X.type()'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.type')
+        "X.type()"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.type")
 
     def user(self) -> str:
-        'X.user() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxy.user')
+        "X.user() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxy.user")
 
     CachingCapability: Any
     Capabilities: type
@@ -3979,130 +4062,137 @@ class QNetworkProxy:
     TunnelingCapability: Any
     UdpTunnelingCapability: Any
 
+
 class QNetworkProxyFactory:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.inherits")
 
     def proxyForQuery(self, query: Any) -> tuple:
-        'X.proxyForQuery(query) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.proxyForQuery')
+        "X.proxyForQuery(query) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.proxyForQuery")
 
     def queryProxy(self, query: Any) -> tuple:
-        'X.queryProxy(query) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.queryProxy')
+        "X.queryProxy(query) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.queryProxy")
 
     def setApplicationProxyFactory(self, factory: Any) -> Any:
-        'X.setApplicationProxyFactory(factory)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.setApplicationProxyFactory')
+        "X.setApplicationProxyFactory(factory)"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkProxyFactory.setApplicationProxyFactory"
+        )
 
     def setUseSystemConfiguration(self, enable: Any) -> Any:
-        'X.setUseSystemConfiguration(enable)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.setUseSystemConfiguration')
+        "X.setUseSystemConfiguration(enable)"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkProxyFactory.setUseSystemConfiguration"
+        )
 
     def systemProxyForQuery(self, query: Any) -> tuple:
-        'X.systemProxyForQuery(query) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyFactory.systemProxyForQuery')
+        "X.systemProxyForQuery(query) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyFactory.systemProxyForQuery")
 
 
 class QNetworkProxyQuery:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.inherits")
 
     def localPort(self) -> int:
-        'X.localPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.localPort')
+        "X.localPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.localPort")
 
     def networkConfiguration(self) -> Any:
-        'X.networkConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.networkConfiguration')
+        "X.networkConfiguration() -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.networkConfiguration")
 
     def peerHostName(self) -> str:
-        'X.peerHostName() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.peerHostName')
+        "X.peerHostName() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.peerHostName")
 
     def peerPort(self) -> int:
-        'X.peerPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.peerPort')
+        "X.peerPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.peerPort")
 
     def protocolTag(self) -> str:
-        'X.protocolTag() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.protocolTag')
+        "X.protocolTag() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.protocolTag")
 
     def queryType(self) -> Any:
-        'X.queryType()'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.queryType')
+        "X.queryType()"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.queryType")
 
     def setLocalPort(self, port: Any) -> Any:
-        'X.setLocalPort(port)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setLocalPort')
+        "X.setLocalPort(port)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setLocalPort")
 
     def setNetworkConfiguration(self, networkConfiguration: Any) -> Any:
-        'X.setNetworkConfiguration(networkConfiguration)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setNetworkConfiguration')
+        "X.setNetworkConfiguration(networkConfiguration)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setNetworkConfiguration")
 
     def setPeerHostName(self, hostname: Any) -> Any:
-        'X.setPeerHostName(hostname)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setPeerHostName')
+        "X.setPeerHostName(hostname)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setPeerHostName")
 
     def setPeerPort(self, port: Any) -> Any:
-        'X.setPeerPort(port)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setPeerPort')
+        "X.setPeerPort(port)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setPeerPort")
 
     def setProtocolTag(self, protocolTag: Any) -> Any:
-        'X.setProtocolTag(protocolTag)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setProtocolTag')
+        "X.setProtocolTag(protocolTag)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setProtocolTag")
 
     def setQueryType(self, type: Any) -> Any:
-        'X.setQueryType(type)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setQueryType')
+        "X.setQueryType(type)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setQueryType")
 
     def setUrl(self, url: Any) -> Any:
-        'X.setUrl(url)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.setUrl')
+        "X.setUrl(url)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.setUrl")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.swap")
 
     def url(self) -> Any:
-        'X.url() -> PythonQt.QtCore.QUrl'
-        _unavailable('PythonQt.QtNetwork.QNetworkProxyQuery.url')
+        "X.url() -> PythonQt.QtCore.QUrl"
+        _unavailable("PythonQt.QtNetwork.QNetworkProxyQuery.url")
 
     QueryType: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
@@ -4111,479 +4201,485 @@ class QNetworkProxyQuery:
     UdpSocket: QueryType
     UrlRequest: QueryType
 
+
 class QNetworkReply:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.aboutToClose')
+        "Native PythonQt.QtNetwork.QNetworkReply.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.aboutToClose")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.atEnd")
 
     def attribute(self, code: Any) -> Any:
-        'X.attribute(code) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.attribute')
+        "X.attribute(code) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.attribute")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.bytesWritten')
+        "Native PythonQt.QtNetwork.QNetworkReply.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.bytesWritten")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QNetworkReply.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.channelReadyRead')
+        "Native PythonQt.QtNetwork.QNetworkReply.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkReply.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.disconnect")
 
     def downloadProgress(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.downloadProgress; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.downloadProgress')
+        "Native PythonQt.QtNetwork.QNetworkReply.downloadProgress; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.downloadProgress")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.dynamicPropertyNames")
 
     def encrypted(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.encrypted; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.encrypted')
+        "Native PythonQt.QtNetwork.QNetworkReply.encrypted; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.encrypted")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.errorOccurred')
+        "Native PythonQt.QtNetwork.QNetworkReply.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.findChildren")
 
     def finished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.finished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.finished')
+        "Native PythonQt.QtNetwork.QNetworkReply.finished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.finished")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.getChar")
 
     def hasRawHeader(self, headerName: Any) -> bool:
-        'X.hasRawHeader(headerName) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.hasRawHeader')
+        "X.hasRawHeader(headerName) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.hasRawHeader")
 
     def header(self, header: Any) -> Any:
-        'X.header(header) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.header')
+        "X.header(header) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.header")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.help")
 
     def ignoreSslErrors(self) -> Any:
-        'X.ignoreSslErrors()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.ignoreSslErrors')
+        "X.ignoreSslErrors()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.ignoreSslErrors")
 
     def ignoreSslErrorsImplementation(self, arg__1: Any) -> Any:
-        'X.ignoreSslErrorsImplementation(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.ignoreSslErrorsImplementation')
+        "X.ignoreSslErrorsImplementation(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.ignoreSslErrorsImplementation")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.installEventFilter")
 
     def isFinished(self) -> bool:
-        'X.isFinished() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isFinished')
+        "X.isFinished() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isFinished")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isReadable")
 
     def isRunning(self) -> bool:
-        'X.isRunning() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isRunning')
+        "X.isRunning() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isRunning")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isTextModeEnabled")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.isWritable")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.killTimer")
 
     def manager(self) -> Any:
-        'X.manager() -> PythonQt.QtNetwork.QNetworkAccessManager'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.manager')
+        "X.manager() -> PythonQt.QtNetwork.QNetworkAccessManager"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.manager")
 
     def metaDataChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.metaDataChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.metaDataChanged')
+        "Native PythonQt.QtNetwork.QNetworkReply.metaDataChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.metaDataChanged")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkReply.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.objectNameChanged")
 
     def open(self, mode: Any) -> bool:
-        'X.open(mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.open')
+        "X.open(mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.openMode")
 
     def operation(self) -> Any:
-        'X.operation()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.operation')
+        "X.operation()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.operation")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.parent")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.peek")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.pos")
 
     def preSharedKeyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.preSharedKeyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.preSharedKeyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QNetworkReply.preSharedKeyAuthenticationRequired; argument details are not documented."
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkReply.preSharedKeyAuthenticationRequired"
+        )
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.property")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.putChar")
 
     def rawHeader(self, headerName: Any) -> Any:
-        'X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.rawHeader')
+        "X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.rawHeader")
 
     def rawHeaderList(self) -> Any:
-        'X.rawHeaderList()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.rawHeaderList')
+        "X.rawHeaderList()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.rawHeaderList")
 
     def rawHeaderPairs(self) -> tuple:
-        'X.rawHeaderPairs() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.rawHeaderPairs')
+        "X.rawHeaderPairs() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.rawHeaderPairs")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readChannelFinished')
+        "Native PythonQt.QtNetwork.QNetworkReply.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readChannelFinished")
 
     def readData(self, data: Any, maxlen: Any) -> int:
-        'X.readData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readData')
+        "X.readData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readData")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.readyRead')
+        "Native PythonQt.QtNetwork.QNetworkReply.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.readyRead")
 
     def redirectAllowed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.redirectAllowed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.redirectAllowed')
+        "Native PythonQt.QtNetwork.QNetworkReply.redirectAllowed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.redirectAllowed")
 
     def redirected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.redirected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.redirected')
+        "Native PythonQt.QtNetwork.QNetworkReply.redirected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.redirected")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.removeEventFilter")
 
     def request(self) -> Any:
-        'X.request() -> PythonQt.QtNetwork.QNetworkRequest'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.request')
+        "X.request() -> PythonQt.QtNetwork.QNetworkRequest"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.request")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.reset")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.senderSignalIndex")
 
     def setAttribute(self, code: Any, value: Any) -> Any:
-        'X.setAttribute(code, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setAttribute')
+        "X.setAttribute(code, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setAttribute")
 
     def setError(self, errorCode: Any, errorString: Any) -> Any:
-        'X.setError(errorCode, errorString)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setError')
+        "X.setError(errorCode, errorString)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setError")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setErrorString")
 
     def setFinished(self, arg__1: Any) -> Any:
-        'X.setFinished(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setFinished')
+        "X.setFinished(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setFinished")
 
     def setHeader(self, header: Any, value: Any) -> Any:
-        'X.setHeader(header, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setHeader')
+        "X.setHeader(header, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setHeader")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setOpenMode")
 
     def setOperation(self, operation: Any) -> Any:
-        'X.setOperation(operation)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setOperation')
+        "X.setOperation(operation)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setOperation")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setProperty")
 
     def setRawHeader(self, headerName: Any, value: Any) -> Any:
-        'X.setRawHeader(headerName, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setRawHeader')
+        "X.setRawHeader(headerName, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setRawHeader")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setReadBufferSize")
 
     def setRequest(self, request: Any) -> Any:
-        'X.setRequest(request)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setRequest')
+        "X.setRequest(request)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setRequest")
 
     def setSslConfigurationImplementation(self, arg__1: Any) -> Any:
-        'X.setSslConfigurationImplementation(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setSslConfigurationImplementation')
+        "X.setSslConfigurationImplementation(arg__1)"
+        _unavailable(
+            "PythonQt.QtNetwork.QNetworkReply.setSslConfigurationImplementation"
+        )
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setTextModeEnabled")
 
     def setUrl(self, url: Any) -> Any:
-        'X.setUrl(url)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.setUrl')
+        "X.setUrl(url)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.setUrl")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.size")
 
     def sslConfigurationImplementation(self, arg__1: Any) -> Any:
-        'X.sslConfigurationImplementation(arg__1)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.sslConfigurationImplementation')
+        "X.sslConfigurationImplementation(arg__1)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.sslConfigurationImplementation")
 
     def sslErrors(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.sslErrors; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.sslErrors')
+        "Native PythonQt.QtNetwork.QNetworkReply.sslErrors; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.sslErrors")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.ungetChar")
 
     def uploadProgress(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkReply.uploadProgress; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.uploadProgress')
+        "Native PythonQt.QtNetwork.QNetworkReply.uploadProgress; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.uploadProgress")
 
     def url(self) -> Any:
-        'X.url() -> PythonQt.QtCore.QUrl'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.url')
+        "X.url() -> PythonQt.QtCore.QUrl"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.url")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.waitForBytesWritten")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.write")
 
     def writeData(self, data: Any, len: Any) -> int:
-        'X.writeData(data, len) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkReply.writeData')
+        "X.writeData(data, len) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkReply.writeData")
 
     Append: Any
     AuthenticationRequiredError: Any
@@ -4635,95 +4731,97 @@ class QNetworkReply:
     WriteOnly: Any
     objectName: Any
 
+
 class QNetworkRequest:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest")
 
     def attribute(self, code: Any, defaultValue: Any) -> Any:
-        'X.attribute(code, defaultValue) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.attribute')
+        "X.attribute(code, defaultValue) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.attribute")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.delete")
 
     def hasRawHeader(self, headerName: Any) -> bool:
-        'X.hasRawHeader(headerName) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.hasRawHeader')
+        "X.hasRawHeader(headerName) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.hasRawHeader")
 
     def header(self, header: Any) -> Any:
-        'X.header(header) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.header')
+        "X.header(header) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.header")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.inherits")
 
     def maximumRedirectsAllowed(self) -> int:
-        'X.maximumRedirectsAllowed() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.maximumRedirectsAllowed')
+        "X.maximumRedirectsAllowed() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.maximumRedirectsAllowed")
 
     def originatingObject(self) -> Any:
-        'X.originatingObject() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.originatingObject')
+        "X.originatingObject() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.originatingObject")
 
     def priority(self) -> Any:
-        'X.priority()'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.priority')
+        "X.priority()"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.priority")
 
     def rawHeader(self, headerName: Any) -> Any:
-        'X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.rawHeader')
+        "X.rawHeader(headerName) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.rawHeader")
 
     def rawHeaderList(self) -> Any:
-        'X.rawHeaderList()'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.rawHeaderList')
+        "X.rawHeaderList()"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.rawHeaderList")
 
     def setAttribute(self, code: Any, value: Any) -> Any:
-        'X.setAttribute(code, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setAttribute')
+        "X.setAttribute(code, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setAttribute")
 
     def setHeader(self, header: Any, value: Any) -> Any:
-        'X.setHeader(header, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setHeader')
+        "X.setHeader(header, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setHeader")
 
     def setMaximumRedirectsAllowed(self, maximumRedirectsAllowed: Any) -> Any:
-        'X.setMaximumRedirectsAllowed(maximumRedirectsAllowed)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setMaximumRedirectsAllowed')
+        "X.setMaximumRedirectsAllowed(maximumRedirectsAllowed)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setMaximumRedirectsAllowed")
 
     def setOriginatingObject(self, object: Any) -> Any:
-        'X.setOriginatingObject(object)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setOriginatingObject')
+        "X.setOriginatingObject(object)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setOriginatingObject")
 
     def setPriority(self, priority: Any) -> Any:
-        'X.setPriority(priority)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setPriority')
+        "X.setPriority(priority)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setPriority")
 
     def setRawHeader(self, headerName: Any, value: Any) -> Any:
-        'X.setRawHeader(headerName, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setRawHeader')
+        "X.setRawHeader(headerName, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setRawHeader")
 
     def setUrl(self, url: Any) -> Any:
-        'X.setUrl(url)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.setUrl')
+        "X.setUrl(url)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.setUrl")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.swap")
 
     def url(self) -> Any:
-        'X.url() -> PythonQt.QtCore.QUrl'
-        _unavailable('PythonQt.QtNetwork.QNetworkRequest.url')
+        "X.url() -> PythonQt.QtCore.QUrl"
+        _unavailable("PythonQt.QtNetwork.QNetworkRequest.url")
 
     AlwaysCache: Any
     AlwaysNetwork: Any
@@ -4778,283 +4876,285 @@ class QNetworkRequest:
     UserAgentHeader: Any
     UserMax: Any
 
+
 class QNetworkSession:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession")
 
     def accept(self) -> Any:
-        'X.accept()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.accept')
+        "X.accept()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.accept")
 
     def activeTime(self) -> int:
-        'X.activeTime() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.activeTime')
+        "X.activeTime() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.activeTime")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.blockSignals")
 
     def bytesReceived(self) -> int:
-        'X.bytesReceived() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.bytesReceived')
+        "X.bytesReceived() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.bytesReceived")
 
     def bytesWritten(self) -> int:
-        'X.bytesWritten() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.bytesWritten')
+        "X.bytesWritten() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.bytesWritten")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.close")
 
     def closed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.closed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.closed')
+        "Native PythonQt.QtNetwork.QNetworkSession.closed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.closed")
 
     def configuration(self) -> Any:
-        'X.configuration() -> PythonQt.QtNetwork.QNetworkConfiguration'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.configuration')
+        "X.configuration() -> PythonQt.QtNetwork.QNetworkConfiguration"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.configuration")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.connect")
 
     def connectNotify(self, signal: Any) -> Any:
-        'X.connectNotify(signal)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.connectNotify')
+        "X.connectNotify(signal)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.connectNotify")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.destroyed')
+        "Native PythonQt.QtNetwork.QNetworkSession.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.disconnect")
 
     def disconnectNotify(self, signal: Any) -> Any:
-        'X.disconnectNotify(signal)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.disconnectNotify')
+        "X.disconnectNotify(signal)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.disconnectNotify")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.dynamicPropertyNames")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.error")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.findChildren")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.help")
 
     def ignore(self) -> Any:
-        'X.ignore()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.ignore')
+        "X.ignore()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.ignore")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.installEventFilter")
 
     def interface(self) -> Any:
-        'X.interface() -> PythonQt.QtNetwork.QNetworkInterface'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.interface')
+        "X.interface() -> PythonQt.QtNetwork.QNetworkInterface"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.interface")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.isOpen")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.killTimer")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.metaObject")
 
     def migrate(self) -> Any:
-        'X.migrate()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.migrate')
+        "X.migrate()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.migrate")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.moveToThread")
 
     def newConfigurationActivated(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.newConfigurationActivated; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.newConfigurationActivated')
+        "Native PythonQt.QtNetwork.QNetworkSession.newConfigurationActivated; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.newConfigurationActivated")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.objectNameChanged')
+        "Native PythonQt.QtNetwork.QNetworkSession.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.objectNameChanged")
 
     def open(self) -> Any:
-        'X.open()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.open')
+        "X.open()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.open")
 
     def opened(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.opened; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.opened')
+        "Native PythonQt.QtNetwork.QNetworkSession.opened; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.opened")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.parent")
 
     def preferredConfigurationChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.preferredConfigurationChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.preferredConfigurationChanged')
+        "Native PythonQt.QtNetwork.QNetworkSession.preferredConfigurationChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.preferredConfigurationChanged")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.property")
 
     def reject(self) -> Any:
-        'X.reject()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.reject')
+        "X.reject()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.reject")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.removeEventFilter")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.senderSignalIndex")
 
     def sessionProperty(self, key: Any) -> Any:
-        'X.sessionProperty(key) -> object'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.sessionProperty')
+        "X.sessionProperty(key) -> object"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.sessionProperty")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.setProperty")
 
     def setSessionProperty(self, key: Any, value: Any) -> Any:
-        'X.setSessionProperty(key, value)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.setSessionProperty')
+        "X.setSessionProperty(key, value)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.setSessionProperty")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.signalsBlocked")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.stateChanged')
+        "Native PythonQt.QtNetwork.QNetworkSession.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.stateChanged")
 
     def stop(self) -> Any:
-        'X.stop()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.stop')
+        "X.stop()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.stop")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.tr")
 
     def usagePolicies(self) -> Any:
-        'X.usagePolicies()'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.usagePolicies')
+        "X.usagePolicies()"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.usagePolicies")
 
     def usagePoliciesChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QNetworkSession.usagePoliciesChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.usagePoliciesChanged')
+        "Native PythonQt.QtNetwork.QNetworkSession.usagePoliciesChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.usagePoliciesChanged")
 
     def waitForOpened(self, msecs: Any) -> bool:
-        'X.waitForOpened(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QNetworkSession.waitForOpened')
+        "X.waitForOpened(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QNetworkSession.waitForOpened")
 
     Closing: Any
     Connected: Any
@@ -5080,27 +5180,29 @@ class QNetworkSession:
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
     objectName: Any
 
+
 class QSsl:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSsl')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSsl")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSsl.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSsl.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSsl.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSsl.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSsl.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSsl.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSsl.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSsl.inherits")
 
     AlternativeNameEntryType: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
@@ -5147,135 +5249,139 @@ class QSsl:
     TlsV1_2OrLater: Any
     UnknownProtocol: Any
 
+
 class QSslCertificate:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslCertificate")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.className")
 
     def clear(self) -> Any:
-        'X.clear()'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.clear')
+        "X.clear()"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.clear")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.delete")
 
     def digest(self, algorithm: Any) -> Any:
-        'X.digest(algorithm) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.digest')
+        "X.digest(algorithm) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.digest")
 
     def effectiveDate(self) -> Any:
-        'X.effectiveDate() -> PythonQt.QtCore.QDateTime'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.effectiveDate')
+        "X.effectiveDate() -> PythonQt.QtCore.QDateTime"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.effectiveDate")
 
     def expiryDate(self) -> Any:
-        'X.expiryDate() -> PythonQt.QtCore.QDateTime'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.expiryDate')
+        "X.expiryDate() -> PythonQt.QtCore.QDateTime"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.expiryDate")
 
     def extensions(self) -> tuple:
-        'X.extensions() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.extensions')
+        "X.extensions() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.extensions")
 
     def fromData(self, data: Any, format: Any) -> tuple:
-        'X.fromData(data, format) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.fromData')
+        "X.fromData(data, format) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.fromData")
 
     def fromDevice(self, device: Any, format: Any) -> tuple:
-        'X.fromDevice(device, format) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.fromDevice')
+        "X.fromDevice(device, format) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.fromDevice")
 
     def fromPath(self, path: Any, format: Any, syntax: Any) -> tuple:
-        'X.fromPath(path, format, syntax) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.fromPath')
+        "X.fromPath(path, format, syntax) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.fromPath")
 
     def handle(self) -> Any:
-        'X.handle()'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.handle')
+        "X.handle()"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.handle")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.help")
 
-    def importPkcs12(self, device: Any, key: Any, cert: Any, caCertificates: Any, passPhrase: Any) -> bool:
-        'X.importPkcs12(device, key, cert, caCertificates, passPhrase) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.importPkcs12')
+    def importPkcs12(
+        self, device: Any, key: Any, cert: Any, caCertificates: Any, passPhrase: Any
+    ) -> bool:
+        "X.importPkcs12(device, key, cert, caCertificates, passPhrase) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.importPkcs12")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.inherits")
 
     def isBlacklisted(self) -> bool:
-        'X.isBlacklisted() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.isBlacklisted')
+        "X.isBlacklisted() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.isBlacklisted")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.isNull")
 
     def isSelfSigned(self) -> bool:
-        'X.isSelfSigned() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.isSelfSigned')
+        "X.isSelfSigned() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.isSelfSigned")
 
     def issuerInfo(self, info: Any) -> tuple:
-        'X.issuerInfo(info) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.issuerInfo')
+        "X.issuerInfo(info) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.issuerInfo")
 
     def issuerInfoAttributes(self) -> Any:
-        'X.issuerInfoAttributes()'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.issuerInfoAttributes')
+        "X.issuerInfoAttributes()"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.issuerInfoAttributes")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.operator_assign")
 
     def publicKey(self) -> Any:
-        'X.publicKey() -> PythonQt.QtNetwork.QSslKey'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.publicKey')
+        "X.publicKey() -> PythonQt.QtNetwork.QSslKey"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.publicKey")
 
     def serialNumber(self) -> Any:
-        'X.serialNumber() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.serialNumber')
+        "X.serialNumber() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.serialNumber")
 
     def subjectAlternativeNames(self) -> Any:
-        'X.subjectAlternativeNames()'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.subjectAlternativeNames')
+        "X.subjectAlternativeNames()"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.subjectAlternativeNames")
 
     def subjectInfo(self, info: Any) -> tuple:
-        'X.subjectInfo(info) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.subjectInfo')
+        "X.subjectInfo(info) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.subjectInfo")
 
     def subjectInfoAttributes(self) -> Any:
-        'X.subjectInfoAttributes()'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.subjectInfoAttributes')
+        "X.subjectInfoAttributes()"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.subjectInfoAttributes")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.swap")
 
     def toDer(self) -> Any:
-        'X.toDer() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.toDer')
+        "X.toDer() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.toDer")
 
     def toPem(self) -> Any:
-        'X.toPem() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.toPem')
+        "X.toPem() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.toPem")
 
     def toText(self) -> str:
-        'X.toText() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.toText')
+        "X.toText() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.toText")
 
     def verify(self, certificateChain: Any, hostName: Any) -> tuple:
-        'X.verify(certificateChain, hostName) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.verify')
+        "X.verify(certificateChain, hostName) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.verify")
 
     def version(self) -> Any:
-        'X.version() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslCertificate.version')
+        "X.version() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslCertificate.version")
 
     CommonName: Any
     CountryName: Any
@@ -5289,301 +5395,307 @@ class QSslCertificate:
     SubjectInfo: type
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
 
+
 class QSslCertificateExtension:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.inherits")
 
     def isCritical(self) -> bool:
-        'X.isCritical() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.isCritical')
+        "X.isCritical() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.isCritical")
 
     def isSupported(self) -> bool:
-        'X.isSupported() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.isSupported')
+        "X.isSupported() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.isSupported")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.name")
 
     def oid(self) -> str:
-        'X.oid() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.oid')
+        "X.oid() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.oid")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslCertificateExtension'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslCertificateExtension"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.swap")
 
     def value(self) -> Any:
-        'X.value() -> object'
-        _unavailable('PythonQt.QtNetwork.QSslCertificateExtension.value')
+        "X.value() -> object"
+        _unavailable("PythonQt.QtNetwork.QSslCertificateExtension.value")
 
 
 class QSslCipher:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslCipher')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslCipher")
 
     def authenticationMethod(self) -> str:
-        'X.authenticationMethod() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.authenticationMethod')
+        "X.authenticationMethod() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.authenticationMethod")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.delete")
 
     def encryptionMethod(self) -> str:
-        'X.encryptionMethod() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.encryptionMethod')
+        "X.encryptionMethod() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.encryptionMethod")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.inherits")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.isNull")
 
     def keyExchangeMethod(self) -> str:
-        'X.keyExchangeMethod() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.keyExchangeMethod')
+        "X.keyExchangeMethod() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.keyExchangeMethod")
 
     def name(self) -> str:
-        'X.name() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.name')
+        "X.name() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.name")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslCipher'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslCipher"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.operator_assign")
 
     def protocol(self) -> Any:
-        'X.protocol()'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.protocol')
+        "X.protocol()"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.protocol")
 
     def protocolString(self) -> str:
-        'X.protocolString() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.protocolString')
+        "X.protocolString() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.protocolString")
 
     def supportedBits(self) -> int:
-        'X.supportedBits() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.supportedBits')
+        "X.supportedBits() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.supportedBits")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.swap")
 
     def usedBits(self) -> int:
-        'X.usedBits() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslCipher.usedBits')
+        "X.usedBits() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslCipher.usedBits")
 
 
 class QSslConfiguration:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration")
 
     def allowedNextProtocols(self) -> Any:
-        'X.allowedNextProtocols()'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.allowedNextProtocols')
+        "X.allowedNextProtocols()"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.allowedNextProtocols")
 
     def caCertificates(self) -> tuple:
-        'X.caCertificates() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.caCertificates')
+        "X.caCertificates() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.caCertificates")
 
     def ciphers(self) -> tuple:
-        'X.ciphers() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.ciphers')
+        "X.ciphers() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.ciphers")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.className")
 
     def defaultConfiguration(self) -> Any:
-        'X.defaultConfiguration() -> PythonQt.QtNetwork.QSslConfiguration'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.defaultConfiguration')
+        "X.defaultConfiguration() -> PythonQt.QtNetwork.QSslConfiguration"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.defaultConfiguration")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.delete")
 
     def ellipticCurves(self) -> tuple:
-        'X.ellipticCurves() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.ellipticCurves')
+        "X.ellipticCurves() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.ellipticCurves")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.inherits")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.isNull")
 
     def localCertificate(self) -> Any:
-        'X.localCertificate() -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.localCertificate')
+        "X.localCertificate() -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.localCertificate")
 
     def localCertificateChain(self) -> tuple:
-        'X.localCertificateChain() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.localCertificateChain')
+        "X.localCertificateChain() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.localCertificateChain")
 
     def nextNegotiatedProtocol(self) -> Any:
-        'X.nextNegotiatedProtocol() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.nextNegotiatedProtocol')
+        "X.nextNegotiatedProtocol() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.nextNegotiatedProtocol")
 
     def nextProtocolNegotiationStatus(self) -> Any:
-        'X.nextProtocolNegotiationStatus()'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.nextProtocolNegotiationStatus')
+        "X.nextProtocolNegotiationStatus()"
+        _unavailable(
+            "PythonQt.QtNetwork.QSslConfiguration.nextProtocolNegotiationStatus"
+        )
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslConfiguration'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslConfiguration"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.operator_assign")
 
     def peerCertificate(self) -> Any:
-        'X.peerCertificate() -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.peerCertificate')
+        "X.peerCertificate() -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.peerCertificate")
 
     def peerCertificateChain(self) -> tuple:
-        'X.peerCertificateChain() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.peerCertificateChain')
+        "X.peerCertificateChain() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.peerCertificateChain")
 
     def peerVerifyDepth(self) -> int:
-        'X.peerVerifyDepth() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.peerVerifyDepth')
+        "X.peerVerifyDepth() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.peerVerifyDepth")
 
     def peerVerifyMode(self) -> Any:
-        'X.peerVerifyMode()'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.peerVerifyMode')
+        "X.peerVerifyMode()"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.peerVerifyMode")
 
     def privateKey(self) -> Any:
-        'X.privateKey() -> PythonQt.QtNetwork.QSslKey'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.privateKey')
+        "X.privateKey() -> PythonQt.QtNetwork.QSslKey"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.privateKey")
 
     def protocol(self) -> Any:
-        'X.protocol()'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.protocol')
+        "X.protocol()"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.protocol")
 
     def sessionCipher(self) -> Any:
-        'X.sessionCipher() -> PythonQt.QtNetwork.QSslCipher'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.sessionCipher')
+        "X.sessionCipher() -> PythonQt.QtNetwork.QSslCipher"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.sessionCipher")
 
     def sessionProtocol(self) -> Any:
-        'X.sessionProtocol()'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.sessionProtocol')
+        "X.sessionProtocol()"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.sessionProtocol")
 
     def sessionTicket(self) -> Any:
-        'X.sessionTicket() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.sessionTicket')
+        "X.sessionTicket() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.sessionTicket")
 
     def sessionTicketLifeTimeHint(self) -> int:
-        'X.sessionTicketLifeTimeHint() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.sessionTicketLifeTimeHint')
+        "X.sessionTicketLifeTimeHint() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.sessionTicketLifeTimeHint")
 
     def setAllowedNextProtocols(self, protocols: Any) -> Any:
-        'X.setAllowedNextProtocols(protocols)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setAllowedNextProtocols')
+        "X.setAllowedNextProtocols(protocols)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setAllowedNextProtocols")
 
     def setCaCertificates(self, certificates: Any) -> Any:
-        'X.setCaCertificates(certificates)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setCaCertificates')
+        "X.setCaCertificates(certificates)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setCaCertificates")
 
     def setCiphers(self, ciphers: Any) -> Any:
-        'X.setCiphers(ciphers)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setCiphers')
+        "X.setCiphers(ciphers)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setCiphers")
 
     def setDefaultConfiguration(self, configuration: Any) -> Any:
-        'X.setDefaultConfiguration(configuration)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setDefaultConfiguration')
+        "X.setDefaultConfiguration(configuration)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setDefaultConfiguration")
 
     def setEllipticCurves(self, curves: Any) -> Any:
-        'X.setEllipticCurves(curves)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setEllipticCurves')
+        "X.setEllipticCurves(curves)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setEllipticCurves")
 
     def setLocalCertificate(self, certificate: Any) -> Any:
-        'X.setLocalCertificate(certificate)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setLocalCertificate')
+        "X.setLocalCertificate(certificate)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setLocalCertificate")
 
     def setLocalCertificateChain(self, localChain: Any) -> Any:
-        'X.setLocalCertificateChain(localChain)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setLocalCertificateChain')
+        "X.setLocalCertificateChain(localChain)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setLocalCertificateChain")
 
     def setPeerVerifyDepth(self, depth: Any) -> Any:
-        'X.setPeerVerifyDepth(depth)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setPeerVerifyDepth')
+        "X.setPeerVerifyDepth(depth)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setPeerVerifyDepth")
 
     def setPeerVerifyMode(self, mode: Any) -> Any:
-        'X.setPeerVerifyMode(mode)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setPeerVerifyMode')
+        "X.setPeerVerifyMode(mode)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setPeerVerifyMode")
 
     def setPrivateKey(self, key: Any) -> Any:
-        'X.setPrivateKey(key)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setPrivateKey')
+        "X.setPrivateKey(key)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setPrivateKey")
 
     def setProtocol(self, protocol: Any) -> Any:
-        'X.setProtocol(protocol)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setProtocol')
+        "X.setProtocol(protocol)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setProtocol")
 
     def setSessionTicket(self, sessionTicket: Any) -> Any:
-        'X.setSessionTicket(sessionTicket)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setSessionTicket')
+        "X.setSessionTicket(sessionTicket)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setSessionTicket")
 
     def setSslOption(self, option: Any, on: Any) -> Any:
-        'X.setSslOption(option, on)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.setSslOption')
+        "X.setSslOption(option, on)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.setSslOption")
 
     def supportedCiphers(self) -> tuple:
-        'X.supportedCiphers() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.supportedCiphers')
+        "X.supportedCiphers() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.supportedCiphers")
 
     def supportedEllipticCurves(self) -> tuple:
-        'X.supportedEllipticCurves() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.supportedEllipticCurves')
+        "X.supportedEllipticCurves() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.supportedEllipticCurves")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.swap")
 
     def systemCaCertificates(self) -> tuple:
-        'X.systemCaCertificates() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.systemCaCertificates')
+        "X.systemCaCertificates() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.systemCaCertificates")
 
     def testSslOption(self, option: Any) -> bool:
-        'X.testSslOption(option) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslConfiguration.testSslOption')
+        "X.testSslOption(option) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslConfiguration.testSslOption")
 
     NextProtocolNegotiationNegotiated: Any
     NextProtocolNegotiationNone: Any
@@ -5591,94 +5703,97 @@ class QSslConfiguration:
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
     NextProtocolNegotiationUnsupported: Any
 
+
 class QSslEllipticCurve:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.delete")
 
     def fromLongName(self, name: Any) -> Any:
-        'X.fromLongName(name) -> PythonQt.QtNetwork.QSslEllipticCurve'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.fromLongName')
+        "X.fromLongName(name) -> PythonQt.QtNetwork.QSslEllipticCurve"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.fromLongName")
 
     def fromShortName(self, name: Any) -> Any:
-        'X.fromShortName(name) -> PythonQt.QtNetwork.QSslEllipticCurve'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.fromShortName')
+        "X.fromShortName(name) -> PythonQt.QtNetwork.QSslEllipticCurve"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.fromShortName")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.inherits")
 
     def isTlsNamedCurve(self) -> bool:
-        'X.isTlsNamedCurve() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.isTlsNamedCurve')
+        "X.isTlsNamedCurve() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.isTlsNamedCurve")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.isValid")
 
     def longName(self) -> str:
-        'X.longName() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.longName')
+        "X.longName() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.longName")
 
     def shortName(self) -> str:
-        'X.shortName() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslEllipticCurve.shortName')
+        "X.shortName() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslEllipticCurve.shortName")
 
 
 class QSslError:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslError')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslError")
 
     def certificate(self) -> Any:
-        'X.certificate() -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslError.certificate')
+        "X.certificate() -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslError.certificate")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslError.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslError.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslError.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslError.delete")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QSslError.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QSslError.error")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslError.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslError.errorString")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslError.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslError.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslError.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslError.inherits")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslError'
-        _unavailable('PythonQt.QtNetwork.QSslError.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslError"
+        _unavailable("PythonQt.QtNetwork.QSslError.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslError.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslError.swap")
 
     AuthorityIssuerSerialNumberMismatch: Any
     CertificateBlacklisted: Any
@@ -5709,829 +5824,845 @@ class QSslError:
     UnableToVerifyFirstCertificate: Any
     UnspecifiedError: Any
 
+
 class QSslKey:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslKey')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslKey")
 
     def algorithm(self) -> Any:
-        'X.algorithm()'
-        _unavailable('PythonQt.QtNetwork.QSslKey.algorithm')
+        "X.algorithm()"
+        _unavailable("PythonQt.QtNetwork.QSslKey.algorithm")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslKey.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslKey.className")
 
     def clear(self) -> Any:
-        'X.clear()'
-        _unavailable('PythonQt.QtNetwork.QSslKey.clear')
+        "X.clear()"
+        _unavailable("PythonQt.QtNetwork.QSslKey.clear")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslKey.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslKey.delete")
 
     def handle(self) -> Any:
-        'X.handle()'
-        _unavailable('PythonQt.QtNetwork.QSslKey.handle')
+        "X.handle()"
+        _unavailable("PythonQt.QtNetwork.QSslKey.handle")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslKey.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslKey.help")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslKey.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslKey.inherits")
 
     def isNull(self) -> bool:
-        'X.isNull() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslKey.isNull')
+        "X.isNull() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslKey.isNull")
 
     def length(self) -> int:
-        'X.length() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslKey.length')
+        "X.length() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslKey.length")
 
     def operator_assign(self, other: Any) -> Any:
-        'X.operator_assign(other) -> PythonQt.QtNetwork.QSslKey'
-        _unavailable('PythonQt.QtNetwork.QSslKey.operator_assign')
+        "X.operator_assign(other) -> PythonQt.QtNetwork.QSslKey"
+        _unavailable("PythonQt.QtNetwork.QSslKey.operator_assign")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslKey.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslKey.swap")
 
     def toDer(self, passPhrase: Any) -> Any:
-        'X.toDer(passPhrase) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslKey.toDer')
+        "X.toDer(passPhrase) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslKey.toDer")
 
     def toPem(self, passPhrase: Any) -> Any:
-        'X.toPem(passPhrase) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslKey.toPem')
+        "X.toPem(passPhrase) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslKey.toPem")
 
     def type(self) -> Any:
-        'X.type()'
-        _unavailable('PythonQt.QtNetwork.QSslKey.type')
+        "X.type()"
+        _unavailable("PythonQt.QtNetwork.QSslKey.type")
 
 
 class QSslPreSharedKeyAuthenticator:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.className")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.delete")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.help")
 
     def identity(self) -> Any:
-        'X.identity() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.identity')
+        "X.identity() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.identity")
 
     def identityHint(self) -> Any:
-        'X.identityHint() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.identityHint')
+        "X.identityHint() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.identityHint")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.inherits")
 
     def maximumIdentityLength(self) -> int:
-        'X.maximumIdentityLength() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.maximumIdentityLength')
+        "X.maximumIdentityLength() -> int"
+        _unavailable(
+            "PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.maximumIdentityLength"
+        )
 
     def maximumPreSharedKeyLength(self) -> int:
-        'X.maximumPreSharedKeyLength() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.maximumPreSharedKeyLength')
+        "X.maximumPreSharedKeyLength() -> int"
+        _unavailable(
+            "PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.maximumPreSharedKeyLength"
+        )
 
     def operator_assign(self, authenticator: Any) -> Any:
-        'X.operator_assign(authenticator) -> PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.operator_assign')
+        "X.operator_assign(authenticator) -> PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.operator_assign")
 
     def preSharedKey(self) -> Any:
-        'X.preSharedKey() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.preSharedKey')
+        "X.preSharedKey() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.preSharedKey")
 
     def setIdentity(self, identity: Any) -> Any:
-        'X.setIdentity(identity)'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.setIdentity')
+        "X.setIdentity(identity)"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.setIdentity")
 
     def setPreSharedKey(self, preSharedKey: Any) -> Any:
-        'X.setPreSharedKey(preSharedKey)'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.setPreSharedKey')
+        "X.setPreSharedKey(preSharedKey)"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.setPreSharedKey")
 
     def swap(self, other: Any) -> Any:
-        'X.swap(other)'
-        _unavailable('PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.swap')
+        "X.swap(other)"
+        _unavailable("PythonQt.QtNetwork.QSslPreSharedKeyAuthenticator.swap")
 
 
 class QSslSocket:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QSslSocket")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.aboutToClose')
+        "Native PythonQt.QtNetwork.QSslSocket.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.aboutToClose")
 
     def addCaCertificate(self, certificate: Any) -> Any:
-        'X.addCaCertificate(certificate)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.addCaCertificate')
+        "X.addCaCertificate(certificate)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.addCaCertificate")
 
     def addCaCertificates(self, path: Any, format: Any, syntax: Any) -> Any:
-        'X.addCaCertificates(path, format, syntax)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.addCaCertificates')
+        "X.addCaCertificates(path, format, syntax)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.addCaCertificates")
 
     def addDefaultCaCertificate(self, certificate: Any) -> Any:
-        'X.addDefaultCaCertificate(certificate)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.addDefaultCaCertificate')
+        "X.addDefaultCaCertificate(certificate)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.addDefaultCaCertificate")
 
     def addDefaultCaCertificates(self, path: Any, format: Any, syntax: Any) -> Any:
-        'X.addDefaultCaCertificates(path, format, syntax)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.addDefaultCaCertificates')
+        "X.addDefaultCaCertificates(path, format, syntax)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.addDefaultCaCertificates")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.atEnd")
 
     def bind(self, address: Any, port: Any, mode: Any) -> bool:
-        'X.bind(address, port, mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.bind')
+        "X.bind(address, port, mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.bind")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.bytesWritten')
+        "Native PythonQt.QtNetwork.QSslSocket.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.bytesWritten")
 
     def caCertificates(self) -> tuple:
-        'X.caCertificates() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.caCertificates')
+        "X.caCertificates() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.caCertificates")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QSslSocket.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.channelReadyRead')
+        "Native PythonQt.QtNetwork.QSslSocket.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.children")
 
     def ciphers(self) -> tuple:
-        'X.ciphers() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.ciphers')
+        "X.ciphers() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.ciphers")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.connect")
 
-    def connectToHost(self, hostName: Any, port: Any, openMode: Any, protocol: Any) -> Any:
-        'X.connectToHost(hostName, port, openMode, protocol)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.connectToHost')
+    def connectToHost(
+        self, hostName: Any, port: Any, openMode: Any, protocol: Any
+    ) -> Any:
+        "X.connectToHost(hostName, port, openMode, protocol)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.connectToHost")
 
-    def connectToHostEncrypted(self, hostName: Any, port: Any, sslPeerName: Any, mode: Any, protocol: Any) -> Any:
-        'X.connectToHostEncrypted(hostName, port, sslPeerName, mode, protocol)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.connectToHostEncrypted')
+    def connectToHostEncrypted(
+        self, hostName: Any, port: Any, sslPeerName: Any, mode: Any, protocol: Any
+    ) -> Any:
+        "X.connectToHostEncrypted(hostName, port, sslPeerName, mode, protocol)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.connectToHostEncrypted")
 
     def connected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.connected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.connected')
+        "Native PythonQt.QtNetwork.QSslSocket.connected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.connected")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.customEvent")
 
     def defaultCaCertificates(self) -> tuple:
-        'X.defaultCaCertificates() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.defaultCaCertificates')
+        "X.defaultCaCertificates() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.defaultCaCertificates")
 
     def defaultCiphers(self) -> tuple:
-        'X.defaultCiphers() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.defaultCiphers')
+        "X.defaultCiphers() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.defaultCiphers")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.destroyed')
+        "Native PythonQt.QtNetwork.QSslSocket.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.disconnect")
 
     def disconnectFromHost(self) -> Any:
-        'X.disconnectFromHost()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.disconnectFromHost')
+        "X.disconnectFromHost()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.disconnectFromHost")
 
     def disconnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.disconnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.disconnected')
+        "Native PythonQt.QtNetwork.QSslSocket.disconnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.disconnected")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.dynamicPropertyNames")
 
     def encrypted(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.encrypted; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.encrypted')
+        "Native PythonQt.QtNetwork.QSslSocket.encrypted; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.encrypted")
 
     def encryptedBytesAvailable(self) -> int:
-        'X.encryptedBytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.encryptedBytesAvailable')
+        "X.encryptedBytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.encryptedBytesAvailable")
 
     def encryptedBytesToWrite(self) -> int:
-        'X.encryptedBytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.encryptedBytesToWrite')
+        "X.encryptedBytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.encryptedBytesToWrite")
 
     def encryptedBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.encryptedBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.encryptedBytesWritten')
+        "Native PythonQt.QtNetwork.QSslSocket.encryptedBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.encryptedBytesWritten")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.errorOccurred')
+        "Native PythonQt.QtNetwork.QSslSocket.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.findChildren")
 
     def flush(self) -> bool:
-        'X.flush() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.flush')
+        "X.flush() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.flush")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.getChar")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.help")
 
     def hostFound(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.hostFound; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.hostFound')
+        "Native PythonQt.QtNetwork.QSslSocket.hostFound; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.hostFound")
 
     def ignoreSslErrors(self, errors: Any) -> Any:
-        'X.ignoreSslErrors(errors)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.ignoreSslErrors')
+        "X.ignoreSslErrors(errors)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.ignoreSslErrors")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.installEventFilter")
 
     def isEncrypted(self) -> bool:
-        'X.isEncrypted() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isEncrypted')
+        "X.isEncrypted() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isEncrypted")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isReadable")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isTextModeEnabled")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isValid")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.isWritable")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.killTimer")
 
     def localAddress(self) -> Any:
-        'X.localAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.localAddress')
+        "X.localAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.localAddress")
 
     def localCertificate(self) -> Any:
-        'X.localCertificate() -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.localCertificate')
+        "X.localCertificate() -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.localCertificate")
 
     def localCertificateChain(self) -> tuple:
-        'X.localCertificateChain() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.localCertificateChain')
+        "X.localCertificateChain() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.localCertificateChain")
 
     def localPort(self) -> int:
-        'X.localPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.localPort')
+        "X.localPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.localPort")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.metaObject")
 
     def mode(self) -> Any:
-        'X.mode()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.mode')
+        "X.mode()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.mode")
 
     def modeChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.modeChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.modeChanged')
+        "Native PythonQt.QtNetwork.QSslSocket.modeChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.modeChanged")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.moveToThread")
 
     def newSessionTicketReceived(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.newSessionTicketReceived; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.newSessionTicketReceived')
+        "Native PythonQt.QtNetwork.QSslSocket.newSessionTicketReceived; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.newSessionTicketReceived")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.objectNameChanged')
+        "Native PythonQt.QtNetwork.QSslSocket.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.objectNameChanged")
 
     def open(self, mode: Any) -> bool:
-        'X.open(mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.open')
+        "X.open(mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.openMode")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.parent")
 
     def pauseMode(self) -> Any:
-        'X.pauseMode()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.pauseMode')
+        "X.pauseMode()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.pauseMode")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peek")
 
     def peerAddress(self) -> Any:
-        'X.peerAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerAddress')
+        "X.peerAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerAddress")
 
     def peerCertificate(self) -> Any:
-        'X.peerCertificate() -> PythonQt.QtNetwork.QSslCertificate'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerCertificate')
+        "X.peerCertificate() -> PythonQt.QtNetwork.QSslCertificate"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerCertificate")
 
     def peerCertificateChain(self) -> tuple:
-        'X.peerCertificateChain() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerCertificateChain')
+        "X.peerCertificateChain() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerCertificateChain")
 
     def peerName(self) -> str:
-        'X.peerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerName')
+        "X.peerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerName")
 
     def peerPort(self) -> int:
-        'X.peerPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerPort')
+        "X.peerPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerPort")
 
     def peerVerifyDepth(self) -> int:
-        'X.peerVerifyDepth() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerVerifyDepth')
+        "X.peerVerifyDepth() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerVerifyDepth")
 
     def peerVerifyError(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.peerVerifyError; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerVerifyError')
+        "Native PythonQt.QtNetwork.QSslSocket.peerVerifyError; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerVerifyError")
 
     def peerVerifyMode(self) -> Any:
-        'X.peerVerifyMode()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerVerifyMode')
+        "X.peerVerifyMode()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerVerifyMode")
 
     def peerVerifyName(self) -> str:
-        'X.peerVerifyName() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.peerVerifyName')
+        "X.peerVerifyName() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.peerVerifyName")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.pos")
 
     def preSharedKeyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.preSharedKeyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.preSharedKeyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QSslSocket.preSharedKeyAuthenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.preSharedKeyAuthenticationRequired")
 
     def privateKey(self) -> Any:
-        'X.privateKey() -> PythonQt.QtNetwork.QSslKey'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.privateKey')
+        "X.privateKey() -> PythonQt.QtNetwork.QSslKey"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.privateKey")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.property")
 
     def protocol(self) -> Any:
-        'X.protocol()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.protocol')
+        "X.protocol()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.protocol")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.proxy")
 
     def proxyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.proxyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.proxyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QSslSocket.proxyAuthenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.proxyAuthenticationRequired")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.putChar")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readChannelFinished')
+        "Native PythonQt.QtNetwork.QSslSocket.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readChannelFinished")
 
     def readData(self, data: Any, maxlen: Any) -> int:
-        'X.readData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readData')
+        "X.readData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readData")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.readyRead')
+        "Native PythonQt.QtNetwork.QSslSocket.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.readyRead")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.removeEventFilter")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.reset")
 
     def resume(self) -> Any:
-        'X.resume()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.resume')
+        "X.resume()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.resume")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.senderSignalIndex")
 
     def sessionCipher(self) -> Any:
-        'X.sessionCipher() -> PythonQt.QtNetwork.QSslCipher'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sessionCipher')
+        "X.sessionCipher() -> PythonQt.QtNetwork.QSslCipher"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sessionCipher")
 
     def sessionProtocol(self) -> Any:
-        'X.sessionProtocol()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sessionProtocol')
+        "X.sessionProtocol()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sessionProtocol")
 
     def setCaCertificates(self, certificates: Any) -> Any:
-        'X.setCaCertificates(certificates)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setCaCertificates')
+        "X.setCaCertificates(certificates)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setCaCertificates")
 
     def setCiphers(self, ciphers: Any) -> Any:
-        'X.setCiphers(ciphers)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setCiphers')
+        "X.setCiphers(ciphers)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setCiphers")
 
     def setDefaultCaCertificates(self, certificates: Any) -> Any:
-        'X.setDefaultCaCertificates(certificates)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setDefaultCaCertificates')
+        "X.setDefaultCaCertificates(certificates)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setDefaultCaCertificates")
 
     def setDefaultCiphers(self, ciphers: Any) -> Any:
-        'X.setDefaultCiphers(ciphers)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setDefaultCiphers')
+        "X.setDefaultCiphers(ciphers)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setDefaultCiphers")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setErrorString")
 
     def setLocalAddress(self, address: Any) -> Any:
-        'X.setLocalAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setLocalAddress')
+        "X.setLocalAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setLocalAddress")
 
     def setLocalCertificate(self, fileName: Any, format: Any) -> Any:
-        'X.setLocalCertificate(fileName, format)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setLocalCertificate')
+        "X.setLocalCertificate(fileName, format)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setLocalCertificate")
 
     def setLocalCertificateChain(self, localChain: Any) -> Any:
-        'X.setLocalCertificateChain(localChain)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setLocalCertificateChain')
+        "X.setLocalCertificateChain(localChain)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setLocalCertificateChain")
 
     def setLocalPort(self, port: Any) -> Any:
-        'X.setLocalPort(port)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setLocalPort')
+        "X.setLocalPort(port)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setLocalPort")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setOpenMode")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setParent")
 
     def setPauseMode(self, pauseMode: Any) -> Any:
-        'X.setPauseMode(pauseMode)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPauseMode')
+        "X.setPauseMode(pauseMode)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPauseMode")
 
     def setPeerAddress(self, address: Any) -> Any:
-        'X.setPeerAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerAddress')
+        "X.setPeerAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerAddress")
 
     def setPeerName(self, name: Any) -> Any:
-        'X.setPeerName(name)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerName')
+        "X.setPeerName(name)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerName")
 
     def setPeerPort(self, port: Any) -> Any:
-        'X.setPeerPort(port)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerPort')
+        "X.setPeerPort(port)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerPort")
 
     def setPeerVerifyDepth(self, depth: Any) -> Any:
-        'X.setPeerVerifyDepth(depth)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerVerifyDepth')
+        "X.setPeerVerifyDepth(depth)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerVerifyDepth")
 
     def setPeerVerifyMode(self, mode: Any) -> Any:
-        'X.setPeerVerifyMode(mode)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerVerifyMode')
+        "X.setPeerVerifyMode(mode)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerVerifyMode")
 
     def setPeerVerifyName(self, hostName: Any) -> Any:
-        'X.setPeerVerifyName(hostName)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPeerVerifyName')
+        "X.setPeerVerifyName(hostName)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPeerVerifyName")
 
-    def setPrivateKey(self, fileName: Any, algorithm: Any, format: Any, passPhrase: Any) -> Any:
-        'X.setPrivateKey(fileName, algorithm, format, passPhrase)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setPrivateKey')
+    def setPrivateKey(
+        self, fileName: Any, algorithm: Any, format: Any, passPhrase: Any
+    ) -> Any:
+        "X.setPrivateKey(fileName, algorithm, format, passPhrase)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setPrivateKey")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setProperty")
 
     def setProtocol(self, protocol: Any) -> Any:
-        'X.setProtocol(protocol)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setProtocol')
+        "X.setProtocol(protocol)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setProtocol")
 
     def setProxy(self, networkProxy: Any) -> Any:
-        'X.setProxy(networkProxy)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setProxy')
+        "X.setProxy(networkProxy)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setProxy")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setReadBufferSize")
 
-    def setSocketDescriptor(self, socketDescriptor: Any, state: Any, openMode: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setSocketDescriptor')
+    def setSocketDescriptor(
+        self, socketDescriptor: Any, state: Any, openMode: Any
+    ) -> bool:
+        "X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setSocketDescriptor")
 
     def setSocketError(self, socketError: Any) -> Any:
-        'X.setSocketError(socketError)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setSocketError')
+        "X.setSocketError(socketError)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setSocketError")
 
     def setSocketOption(self, option: Any, value: Any) -> Any:
-        'X.setSocketOption(option, value)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setSocketOption')
+        "X.setSocketOption(option, value)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setSocketOption")
 
     def setSocketState(self, state: Any) -> Any:
-        'X.setSocketState(state)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setSocketState')
+        "X.setSocketState(state)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setSocketState")
 
     def setSslConfiguration(self, config: Any) -> Any:
-        'X.setSslConfiguration(config)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setSslConfiguration')
+        "X.setSslConfiguration(config)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setSslConfiguration")
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.setTextModeEnabled")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.size")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.socketDescriptor")
 
     def socketOption(self, option: Any) -> Any:
-        'X.socketOption(option) -> object'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.socketOption')
+        "X.socketOption(option) -> object"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.socketOption")
 
     def socketType(self) -> Any:
-        'X.socketType()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.socketType')
+        "X.socketType()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.socketType")
 
     def sslConfiguration(self) -> Any:
-        'X.sslConfiguration() -> PythonQt.QtNetwork.QSslConfiguration'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslConfiguration')
+        "X.sslConfiguration() -> PythonQt.QtNetwork.QSslConfiguration"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslConfiguration")
 
     def sslErrors(self) -> tuple:
-        'X.sslErrors() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslErrors')
+        "X.sslErrors() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslErrors")
 
     def sslLibraryBuildVersionNumber(self) -> int:
-        'X.sslLibraryBuildVersionNumber() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslLibraryBuildVersionNumber')
+        "X.sslLibraryBuildVersionNumber() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslLibraryBuildVersionNumber")
 
     def sslLibraryBuildVersionString(self) -> str:
-        'X.sslLibraryBuildVersionString() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslLibraryBuildVersionString')
+        "X.sslLibraryBuildVersionString() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslLibraryBuildVersionString")
 
     def sslLibraryVersionNumber(self) -> int:
-        'X.sslLibraryVersionNumber() -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslLibraryVersionNumber')
+        "X.sslLibraryVersionNumber() -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslLibraryVersionNumber")
 
     def sslLibraryVersionString(self) -> str:
-        'X.sslLibraryVersionString() -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.sslLibraryVersionString')
+        "X.sslLibraryVersionString() -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.sslLibraryVersionString")
 
     def startClientEncryption(self) -> Any:
-        'X.startClientEncryption()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.startClientEncryption')
+        "X.startClientEncryption()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.startClientEncryption")
 
     def startServerEncryption(self) -> Any:
-        'X.startServerEncryption()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.startServerEncryption')
+        "X.startServerEncryption()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.startServerEncryption")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QSslSocket.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.stateChanged')
+        "Native PythonQt.QtNetwork.QSslSocket.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QSslSocket.stateChanged")
 
     def supportedCiphers(self) -> tuple:
-        'X.supportedCiphers() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.supportedCiphers')
+        "X.supportedCiphers() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.supportedCiphers")
 
     def supportsSsl(self) -> bool:
-        'X.supportsSsl() -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.supportsSsl')
+        "X.supportsSsl() -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.supportsSsl")
 
     def systemCaCertificates(self) -> tuple:
-        'X.systemCaCertificates() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.systemCaCertificates')
+        "X.systemCaCertificates() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.systemCaCertificates")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.ungetChar")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.waitForBytesWritten")
 
     def waitForConnected(self, msecs: Any) -> bool:
-        'X.waitForConnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.waitForConnected')
+        "X.waitForConnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.waitForConnected")
 
     def waitForDisconnected(self, msecs: Any) -> bool:
-        'X.waitForDisconnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.waitForDisconnected')
+        "X.waitForDisconnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.waitForDisconnected")
 
     def waitForEncrypted(self, msecs: Any) -> bool:
-        'X.waitForEncrypted(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.waitForEncrypted')
+        "X.waitForEncrypted(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.waitForEncrypted")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.write")
 
     def writeData(self, data: Any, len: Any) -> int:
-        'X.writeData(data, len) -> int'
-        _unavailable('PythonQt.QtNetwork.QSslSocket.writeData')
+        "X.writeData(data, len) -> int"
+        _unavailable("PythonQt.QtNetwork.QSslSocket.writeData")
 
     AddressInUseError: Any
     AnyIPProtocol: Any
@@ -6629,743 +6760,749 @@ class QSslSocket:
     WriteOnly: Any
     objectName: Any
 
+
 class QTcpServer:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QTcpServer')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QTcpServer")
 
     def acceptError(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpServer.acceptError; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.acceptError')
+        "Native PythonQt.QtNetwork.QTcpServer.acceptError; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpServer.acceptError")
 
     def addPendingConnection(self, socket: Any) -> Any:
-        'X.addPendingConnection(socket)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.addPendingConnection')
+        "X.addPendingConnection(socket)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.addPendingConnection")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.blockSignals")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.connect")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpServer.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.destroyed')
+        "Native PythonQt.QtNetwork.QTcpServer.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpServer.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.disconnect")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.dynamicPropertyNames")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.findChildren")
 
     def hasPendingConnections(self) -> bool:
-        'X.hasPendingConnections() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.hasPendingConnections')
+        "X.hasPendingConnections() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.hasPendingConnections")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.help")
 
     def incomingConnection(self, handle: Any) -> Any:
-        'X.incomingConnection(handle)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.incomingConnection')
+        "X.incomingConnection(handle)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.incomingConnection")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.installEventFilter")
 
     def isListening(self) -> bool:
-        'X.isListening() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.isListening')
+        "X.isListening() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.isListening")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.isSignalConnected")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.isWindowType")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.killTimer")
 
     def listen(self, address: Any, port: Any) -> bool:
-        'X.listen(address, port) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.listen')
+        "X.listen(address, port) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.listen")
 
     def maxPendingConnections(self) -> int:
-        'X.maxPendingConnections() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.maxPendingConnections')
+        "X.maxPendingConnections() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.maxPendingConnections")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.moveToThread")
 
     def newConnection(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpServer.newConnection; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.newConnection')
+        "Native PythonQt.QtNetwork.QTcpServer.newConnection; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpServer.newConnection")
 
     def nextPendingConnection(self) -> Any:
-        'X.nextPendingConnection() -> PythonQt.QtNetwork.QTcpSocket'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.nextPendingConnection')
+        "X.nextPendingConnection() -> PythonQt.QtNetwork.QTcpSocket"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.nextPendingConnection")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpServer.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.objectNameChanged')
+        "Native PythonQt.QtNetwork.QTcpServer.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpServer.objectNameChanged")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.parent")
 
     def pauseAccepting(self) -> Any:
-        'X.pauseAccepting()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.pauseAccepting')
+        "X.pauseAccepting()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.pauseAccepting")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.property")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.proxy")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.removeEventFilter")
 
     def resumeAccepting(self) -> Any:
-        'X.resumeAccepting()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.resumeAccepting')
+        "X.resumeAccepting()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.resumeAccepting")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.senderSignalIndex")
 
     def serverAddress(self) -> Any:
-        'X.serverAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.serverAddress')
+        "X.serverAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.serverAddress")
 
     def serverError(self) -> Any:
-        'X.serverError()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.serverError')
+        "X.serverError()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.serverError")
 
     def serverPort(self) -> int:
-        'X.serverPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.serverPort')
+        "X.serverPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.serverPort")
 
     def setMaxPendingConnections(self, numConnections: Any) -> Any:
-        'X.setMaxPendingConnections(numConnections)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setMaxPendingConnections')
+        "X.setMaxPendingConnections(numConnections)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setMaxPendingConnections")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setObjectName")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setParent")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setProperty")
 
     def setProxy(self, networkProxy: Any) -> Any:
-        'X.setProxy(networkProxy)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setProxy')
+        "X.setProxy(networkProxy)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setProxy")
 
     def setSocketDescriptor(self, socketDescriptor: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.setSocketDescriptor')
+        "X.setSocketDescriptor(socketDescriptor) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.setSocketDescriptor")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.signalsBlocked")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.socketDescriptor")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.startTimer")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.tr")
 
     def waitForNewConnection(self, msec: Any, timedOut: Any) -> bool:
-        'X.waitForNewConnection(msec, timedOut) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpServer.waitForNewConnection')
+        "X.waitForNewConnection(msec, timedOut) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpServer.waitForNewConnection")
 
     objectName: Any
+
 
 class QTcpSocket:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.aboutToClose')
+        "Native PythonQt.QtNetwork.QTcpSocket.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.aboutToClose")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.atEnd")
 
     def bind(self, address: Any, port: Any, mode: Any) -> bool:
-        'X.bind(address, port, mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.bind')
+        "X.bind(address, port, mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.bind")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.bytesWritten')
+        "Native PythonQt.QtNetwork.QTcpSocket.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.bytesWritten")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QTcpSocket.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.channelReadyRead')
+        "Native PythonQt.QtNetwork.QTcpSocket.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.connect")
 
     def connectToHost(self, hostName: Any, port: Any, mode: Any, protocol: Any) -> Any:
-        'X.connectToHost(hostName, port, mode, protocol)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.connectToHost')
+        "X.connectToHost(hostName, port, mode, protocol)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.connectToHost")
 
     def connected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.connected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.connected')
+        "Native PythonQt.QtNetwork.QTcpSocket.connected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.connected")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.destroyed')
+        "Native PythonQt.QtNetwork.QTcpSocket.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.disconnect")
 
     def disconnectFromHost(self) -> Any:
-        'X.disconnectFromHost()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.disconnectFromHost')
+        "X.disconnectFromHost()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.disconnectFromHost")
 
     def disconnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.disconnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.disconnected')
+        "Native PythonQt.QtNetwork.QTcpSocket.disconnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.disconnected")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.dynamicPropertyNames")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.errorOccurred')
+        "Native PythonQt.QtNetwork.QTcpSocket.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.findChildren")
 
     def flush(self) -> bool:
-        'X.flush() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.flush')
+        "X.flush() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.flush")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.getChar")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.help")
 
     def hostFound(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.hostFound; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.hostFound')
+        "Native PythonQt.QtNetwork.QTcpSocket.hostFound; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.hostFound")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.installEventFilter")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isReadable")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isTextModeEnabled")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isValid")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.isWritable")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.killTimer")
 
     def localAddress(self) -> Any:
-        'X.localAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.localAddress')
+        "X.localAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.localAddress")
 
     def localPort(self) -> int:
-        'X.localPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.localPort')
+        "X.localPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.localPort")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.moveToThread")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.objectNameChanged')
+        "Native PythonQt.QtNetwork.QTcpSocket.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.objectNameChanged")
 
     def open(self, mode: Any) -> bool:
-        'X.open(mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.open')
+        "X.open(mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.openMode")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.parent")
 
     def pauseMode(self) -> Any:
-        'X.pauseMode()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.pauseMode')
+        "X.pauseMode()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.pauseMode")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.peek")
 
     def peerAddress(self) -> Any:
-        'X.peerAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.peerAddress')
+        "X.peerAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.peerAddress")
 
     def peerName(self) -> str:
-        'X.peerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.peerName')
+        "X.peerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.peerName")
 
     def peerPort(self) -> int:
-        'X.peerPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.peerPort')
+        "X.peerPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.peerPort")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.pos")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.property")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.proxy")
 
     def proxyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.proxyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.proxyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QTcpSocket.proxyAuthenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.proxyAuthenticationRequired")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.putChar")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readChannelFinished')
+        "Native PythonQt.QtNetwork.QTcpSocket.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readChannelFinished")
 
     def readData(self, data: Any, maxlen: Any) -> int:
-        'X.readData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readData')
+        "X.readData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readData")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.readyRead')
+        "Native PythonQt.QtNetwork.QTcpSocket.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.readyRead")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.removeEventFilter")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.reset")
 
     def resume(self) -> Any:
-        'X.resume()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.resume')
+        "X.resume()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.resume")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.senderSignalIndex")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setErrorString")
 
     def setLocalAddress(self, address: Any) -> Any:
-        'X.setLocalAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setLocalAddress')
+        "X.setLocalAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setLocalAddress")
 
     def setLocalPort(self, port: Any) -> Any:
-        'X.setLocalPort(port)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setLocalPort')
+        "X.setLocalPort(port)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setLocalPort")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setOpenMode")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setParent")
 
     def setPauseMode(self, pauseMode: Any) -> Any:
-        'X.setPauseMode(pauseMode)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setPauseMode')
+        "X.setPauseMode(pauseMode)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setPauseMode")
 
     def setPeerAddress(self, address: Any) -> Any:
-        'X.setPeerAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setPeerAddress')
+        "X.setPeerAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setPeerAddress")
 
     def setPeerName(self, name: Any) -> Any:
-        'X.setPeerName(name)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setPeerName')
+        "X.setPeerName(name)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setPeerName")
 
     def setPeerPort(self, port: Any) -> Any:
-        'X.setPeerPort(port)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setPeerPort')
+        "X.setPeerPort(port)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setPeerPort")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setProperty")
 
     def setProxy(self, networkProxy: Any) -> Any:
-        'X.setProxy(networkProxy)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setProxy')
+        "X.setProxy(networkProxy)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setProxy")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setReadBufferSize")
 
-    def setSocketDescriptor(self, socketDescriptor: Any, state: Any, openMode: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setSocketDescriptor')
+    def setSocketDescriptor(
+        self, socketDescriptor: Any, state: Any, openMode: Any
+    ) -> bool:
+        "X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setSocketDescriptor")
 
     def setSocketError(self, socketError: Any) -> Any:
-        'X.setSocketError(socketError)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setSocketError')
+        "X.setSocketError(socketError)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setSocketError")
 
     def setSocketOption(self, option: Any, value: Any) -> Any:
-        'X.setSocketOption(option, value)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setSocketOption')
+        "X.setSocketOption(option, value)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setSocketOption")
 
     def setSocketState(self, state: Any) -> Any:
-        'X.setSocketState(state)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setSocketState')
+        "X.setSocketState(state)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setSocketState")
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.setTextModeEnabled")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.size")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.socketDescriptor")
 
     def socketOption(self, option: Any) -> Any:
-        'X.socketOption(option) -> object'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.socketOption')
+        "X.socketOption(option) -> object"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.socketOption")
 
     def socketType(self) -> Any:
-        'X.socketType()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.socketType')
+        "X.socketType()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.socketType")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QTcpSocket.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.stateChanged')
+        "Native PythonQt.QtNetwork.QTcpSocket.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.stateChanged")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.ungetChar")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.waitForBytesWritten")
 
     def waitForConnected(self, msecs: Any) -> bool:
-        'X.waitForConnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.waitForConnected')
+        "X.waitForConnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.waitForConnected")
 
     def waitForDisconnected(self, msecs: Any) -> bool:
-        'X.waitForDisconnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.waitForDisconnected')
+        "X.waitForDisconnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.waitForDisconnected")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.write")
 
     def writeData(self, data: Any, len: Any) -> int:
-        'X.writeData(data, len) -> int'
-        _unavailable('PythonQt.QtNetwork.QTcpSocket.writeData')
+        "X.writeData(data, len) -> int"
+        _unavailable("PythonQt.QtNetwork.QTcpSocket.writeData")
 
     AddressInUseError: Any
     AnyIPProtocol: Any
@@ -7451,520 +7588,524 @@ class QTcpSocket:
     UnsupportedSocketOperationError: Any
     WriteOnly: Any
     objectName: Any
+
 
 class QUdpSocket:
-    'PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper'
+    "PythonQtInstanceWrapper object\n\nNative bases: PythonQtInstanceWrapper"
+
     def __init__(self, *args: Any, **kwargs: Any) -> None:
-        'Native constructor; consult class documentation for supported overloads.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket')
+        "Native constructor; consult class documentation for supported overloads."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket")
 
     def abort(self) -> Any:
-        'X.abort()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.abort')
+        "X.abort()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.abort")
 
     def aboutToClose(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.aboutToClose; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.aboutToClose')
+        "Native PythonQt.QtNetwork.QUdpSocket.aboutToClose; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.aboutToClose")
 
     def atEnd(self) -> bool:
-        'X.atEnd() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.atEnd')
+        "X.atEnd() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.atEnd")
 
     def bind(self, address: Any, port: Any, mode: Any) -> bool:
-        'X.bind(address, port, mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.bind')
+        "X.bind(address, port, mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.bind")
 
     def blockSignals(self, b: Any) -> bool:
-        'X.blockSignals(b) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.blockSignals')
+        "X.blockSignals(b) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.blockSignals")
 
     def bytesAvailable(self) -> int:
-        'X.bytesAvailable() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.bytesAvailable')
+        "X.bytesAvailable() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.bytesAvailable")
 
     def bytesToWrite(self) -> int:
-        'X.bytesToWrite() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.bytesToWrite')
+        "X.bytesToWrite() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.bytesToWrite")
 
     def bytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.bytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.bytesWritten')
+        "Native PythonQt.QtNetwork.QUdpSocket.bytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.bytesWritten")
 
     def canReadLine(self) -> bool:
-        'X.canReadLine() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.canReadLine')
+        "X.canReadLine() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.canReadLine")
 
     def channelBytesWritten(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.channelBytesWritten; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.channelBytesWritten')
+        "Native PythonQt.QtNetwork.QUdpSocket.channelBytesWritten; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.channelBytesWritten")
 
     def channelReadyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.channelReadyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.channelReadyRead')
+        "Native PythonQt.QtNetwork.QUdpSocket.channelReadyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.channelReadyRead")
 
     def childEvent(self, event: Any) -> Any:
-        'X.childEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.childEvent')
+        "X.childEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.childEvent")
 
     def children(self) -> tuple:
-        'X.children() -> tuple'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.children')
+        "X.children() -> tuple"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.children")
 
     def className(self, *args: Any, **kwargs: Any) -> Any:
-        'Return the classname of the object'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.className')
+        "Return the classname of the object"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.className")
 
     def close(self) -> Any:
-        'X.close()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.close')
+        "X.close()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.close")
 
     def connect(self, signal: Any, receiver: Any, slot: Any, type: Any) -> bool:
-        'X.connect(signal, receiver, slot, type) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.connect')
+        "X.connect(signal, receiver, slot, type) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.connect")
 
     def connectToHost(self, hostName: Any, port: Any, mode: Any, protocol: Any) -> Any:
-        'X.connectToHost(hostName, port, mode, protocol)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.connectToHost')
+        "X.connectToHost(hostName, port, mode, protocol)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.connectToHost")
 
     def connected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.connected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.connected')
+        "Native PythonQt.QtNetwork.QUdpSocket.connected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.connected")
 
     def customEvent(self, event: Any) -> Any:
-        'X.customEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.customEvent')
+        "X.customEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.customEvent")
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
-        'Deletes the C++ object (at your own risk, my friend!)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.delete')
+        "Deletes the C++ object (at your own risk, my friend!)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.delete")
 
     def deleteLater(self) -> Any:
-        'X.deleteLater()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.deleteLater')
+        "X.deleteLater()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.deleteLater")
 
     def destroyed(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.destroyed; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.destroyed')
+        "Native PythonQt.QtNetwork.QUdpSocket.destroyed; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.destroyed")
 
     def disconnect(self, signal: Any, receiver: Any, slot: Any) -> bool:
-        'X.disconnect(signal, receiver, slot) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.disconnect')
+        "X.disconnect(signal, receiver, slot) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.disconnect")
 
     def disconnectFromHost(self) -> Any:
-        'X.disconnectFromHost()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.disconnectFromHost')
+        "X.disconnectFromHost()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.disconnectFromHost")
 
     def disconnected(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.disconnected; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.disconnected')
+        "Native PythonQt.QtNetwork.QUdpSocket.disconnected; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.disconnected")
 
     def dumpObjectInfo(self) -> Any:
-        'X.dumpObjectInfo()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.dumpObjectInfo')
+        "X.dumpObjectInfo()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.dumpObjectInfo")
 
     def dumpObjectTree(self) -> Any:
-        'X.dumpObjectTree()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.dumpObjectTree')
+        "X.dumpObjectTree()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.dumpObjectTree")
 
     def dynamicPropertyNames(self) -> Any:
-        'X.dynamicPropertyNames()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.dynamicPropertyNames')
+        "X.dynamicPropertyNames()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.dynamicPropertyNames")
 
     def error(self) -> Any:
-        'X.error()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.error')
+        "X.error()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.error")
 
     def errorOccurred(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.errorOccurred; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.errorOccurred')
+        "Native PythonQt.QtNetwork.QUdpSocket.errorOccurred; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.errorOccurred")
 
     def errorString(self) -> str:
-        'X.errorString() -> str'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.errorString')
+        "X.errorString() -> str"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.errorString")
 
     def event(self, event: Any) -> bool:
-        'X.event(event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.event')
+        "X.event(event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.event")
 
     def eventFilter(self, watched: Any, event: Any) -> bool:
-        'X.eventFilter(watched, event) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.eventFilter')
+        "X.eventFilter(watched, event) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.eventFilter")
 
     def findChild(self, type: Any, name: Any) -> Any:
-        'X.findChild(type, name) -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.findChild')
+        "X.findChild(type, name) -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.findChild")
 
     def findChildren(self, type: Any, name: Any) -> tuple:
-        'X.findChildren(type, name) -> tuple'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.findChildren')
+        "X.findChildren(type, name) -> tuple"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.findChildren")
 
     def flush(self) -> bool:
-        'X.flush() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.flush')
+        "X.flush() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.flush")
 
     def getChar(self, c: Any) -> bool:
-        'X.getChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.getChar')
+        "X.getChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.getChar")
 
     def hasPendingDatagrams(self) -> bool:
-        'X.hasPendingDatagrams() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.hasPendingDatagrams')
+        "X.hasPendingDatagrams() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.hasPendingDatagrams")
 
     def help(self, *args: Any, **kwargs: Any) -> Any:
-        'Shows the help of available methods for this class'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.help')
+        "Shows the help of available methods for this class"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.help")
 
     def hostFound(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.hostFound; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.hostFound')
+        "Native PythonQt.QtNetwork.QUdpSocket.hostFound; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.hostFound")
 
     def inherits(self, *args: Any, **kwargs: Any) -> Any:
-        'Returns if the class inherits or is of given type name'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.inherits')
+        "Returns if the class inherits or is of given type name"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.inherits")
 
     def installEventFilter(self, filterObj: Any) -> Any:
-        'X.installEventFilter(filterObj)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.installEventFilter')
+        "X.installEventFilter(filterObj)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.installEventFilter")
 
     def isOpen(self) -> bool:
-        'X.isOpen() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isOpen')
+        "X.isOpen() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isOpen")
 
     def isReadable(self) -> bool:
-        'X.isReadable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isReadable')
+        "X.isReadable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isReadable")
 
     def isSequential(self) -> bool:
-        'X.isSequential() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isSequential')
+        "X.isSequential() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isSequential")
 
     def isSignalConnected(self, signal: Any) -> bool:
-        'X.isSignalConnected(signal) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isSignalConnected')
+        "X.isSignalConnected(signal) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isSignalConnected")
 
     def isTextModeEnabled(self) -> bool:
-        'X.isTextModeEnabled() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isTextModeEnabled')
+        "X.isTextModeEnabled() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isTextModeEnabled")
 
     def isValid(self) -> bool:
-        'X.isValid() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isValid')
+        "X.isValid() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isValid")
 
     def isWidgetType(self) -> bool:
-        'X.isWidgetType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isWidgetType')
+        "X.isWidgetType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isWidgetType")
 
     def isWindowType(self) -> bool:
-        'X.isWindowType() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isWindowType')
+        "X.isWindowType() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isWindowType")
 
     def isWritable(self) -> bool:
-        'X.isWritable() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.isWritable')
+        "X.isWritable() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.isWritable")
 
     def joinMulticastGroup(self, groupAddress: Any, iface: Any) -> bool:
-        'X.joinMulticastGroup(groupAddress, iface) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.joinMulticastGroup')
+        "X.joinMulticastGroup(groupAddress, iface) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.joinMulticastGroup")
 
     def killTimer(self, id: Any) -> Any:
-        'X.killTimer(id)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.killTimer')
+        "X.killTimer(id)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.killTimer")
 
     def leaveMulticastGroup(self, groupAddress: Any, iface: Any) -> bool:
-        'X.leaveMulticastGroup(groupAddress, iface) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.leaveMulticastGroup')
+        "X.leaveMulticastGroup(groupAddress, iface) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.leaveMulticastGroup")
 
     def localAddress(self) -> Any:
-        'X.localAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.localAddress')
+        "X.localAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.localAddress")
 
     def localPort(self) -> int:
-        'X.localPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.localPort')
+        "X.localPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.localPort")
 
     def metaObject(self) -> Any:
-        'X.metaObject() -> PythonQt.QtCore.QMetaObject'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.metaObject')
+        "X.metaObject() -> PythonQt.QtCore.QMetaObject"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.metaObject")
 
     def moveToThread(self, thread: Any) -> Any:
-        'X.moveToThread(thread)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.moveToThread')
+        "X.moveToThread(thread)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.moveToThread")
 
     def multicastInterface(self) -> Any:
-        'X.multicastInterface() -> PythonQt.QtNetwork.QNetworkInterface'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.multicastInterface')
+        "X.multicastInterface() -> PythonQt.QtNetwork.QNetworkInterface"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.multicastInterface")
 
     def objectNameChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.objectNameChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.objectNameChanged')
+        "Native PythonQt.QtNetwork.QUdpSocket.objectNameChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.objectNameChanged")
 
     def open(self, mode: Any) -> bool:
-        'X.open(mode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.open')
+        "X.open(mode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.open")
 
     def openMode(self) -> Any:
-        'X.openMode()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.openMode')
+        "X.openMode()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.openMode")
 
     def parent(self) -> Any:
-        'X.parent() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.parent')
+        "X.parent() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.parent")
 
     def pauseMode(self) -> Any:
-        'X.pauseMode()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.pauseMode')
+        "X.pauseMode()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.pauseMode")
 
     def peek(self, maxlen: Any) -> Any:
-        'X.peek(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.peek')
+        "X.peek(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.peek")
 
     def peerAddress(self) -> Any:
-        'X.peerAddress() -> PythonQt.QtNetwork.QHostAddress'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.peerAddress')
+        "X.peerAddress() -> PythonQt.QtNetwork.QHostAddress"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.peerAddress")
 
     def peerName(self) -> str:
-        'X.peerName() -> str'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.peerName')
+        "X.peerName() -> str"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.peerName")
 
     def peerPort(self) -> int:
-        'X.peerPort() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.peerPort')
+        "X.peerPort() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.peerPort")
 
     def pendingDatagramSize(self) -> int:
-        'X.pendingDatagramSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.pendingDatagramSize')
+        "X.pendingDatagramSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.pendingDatagramSize")
 
     def pos(self) -> int:
-        'X.pos() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.pos')
+        "X.pos() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.pos")
 
     def property(self, name: Any) -> Any:
-        'X.property(name) -> object'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.property')
+        "X.property(name) -> object"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.property")
 
     def proxy(self) -> Any:
-        'X.proxy() -> PythonQt.QtNetwork.QNetworkProxy'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.proxy')
+        "X.proxy() -> PythonQt.QtNetwork.QNetworkProxy"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.proxy")
 
     def proxyAuthenticationRequired(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.proxyAuthenticationRequired; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.proxyAuthenticationRequired')
+        "Native PythonQt.QtNetwork.QUdpSocket.proxyAuthenticationRequired; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.proxyAuthenticationRequired")
 
     def putChar(self, c: Any) -> bool:
-        'X.putChar(c) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.putChar')
+        "X.putChar(c) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.putChar")
 
     def read(self, maxlen: Any) -> Any:
-        'X.read(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.read')
+        "X.read(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.read")
 
     def readAll(self) -> Any:
-        'X.readAll() -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readAll')
+        "X.readAll() -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readAll")
 
     def readBufferSize(self) -> int:
-        'X.readBufferSize() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readBufferSize')
+        "X.readBufferSize() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readBufferSize")
 
     def readChannelFinished(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.readChannelFinished; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readChannelFinished')
+        "Native PythonQt.QtNetwork.QUdpSocket.readChannelFinished; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readChannelFinished")
 
     def readData(self, data: Any, maxlen: Any) -> int:
-        'X.readData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readData')
+        "X.readData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readData")
 
     def readDatagram(self, data: Any, maxlen: Any, host: Any, port: Any) -> int:
-        'X.readDatagram(data, maxlen, host, port) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readDatagram')
+        "X.readDatagram(data, maxlen, host, port) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readDatagram")
 
     def readLine(self, maxlen: Any) -> Any:
-        'X.readLine(maxlen) -> PythonQt.QtCore.QByteArray'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readLine')
+        "X.readLine(maxlen) -> PythonQt.QtCore.QByteArray"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readLine")
 
     def readLineData(self, data: Any, maxlen: Any) -> int:
-        'X.readLineData(data, maxlen) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readLineData')
+        "X.readLineData(data, maxlen) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readLineData")
 
     def readyRead(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.readyRead; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.readyRead')
+        "Native PythonQt.QtNetwork.QUdpSocket.readyRead; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.readyRead")
 
     def removeEventFilter(self, obj: Any) -> Any:
-        'X.removeEventFilter(obj)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.removeEventFilter')
+        "X.removeEventFilter(obj)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.removeEventFilter")
 
     def reset(self) -> bool:
-        'X.reset() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.reset')
+        "X.reset() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.reset")
 
     def resume(self) -> Any:
-        'X.resume()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.resume')
+        "X.resume()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.resume")
 
     def seek(self, pos: Any) -> bool:
-        'X.seek(pos) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.seek')
+        "X.seek(pos) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.seek")
 
     def sender(self) -> Any:
-        'X.sender() -> PythonQt.private.QObject'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.sender')
+        "X.sender() -> PythonQt.private.QObject"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.sender")
 
     def senderSignalIndex(self) -> int:
-        'X.senderSignalIndex() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.senderSignalIndex')
+        "X.senderSignalIndex() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.senderSignalIndex")
 
     def setErrorString(self, errorString: Any) -> Any:
-        'X.setErrorString(errorString)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setErrorString')
+        "X.setErrorString(errorString)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setErrorString")
 
     def setLocalAddress(self, address: Any) -> Any:
-        'X.setLocalAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setLocalAddress')
+        "X.setLocalAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setLocalAddress")
 
     def setLocalPort(self, port: Any) -> Any:
-        'X.setLocalPort(port)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setLocalPort')
+        "X.setLocalPort(port)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setLocalPort")
 
     def setMulticastInterface(self, iface: Any) -> Any:
-        'X.setMulticastInterface(iface)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setMulticastInterface')
+        "X.setMulticastInterface(iface)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setMulticastInterface")
 
     def setObjectName(self, name: Any) -> Any:
-        'X.setObjectName(name)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setObjectName')
+        "X.setObjectName(name)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setObjectName")
 
     def setOpenMode(self, openMode: Any) -> Any:
-        'X.setOpenMode(openMode)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setOpenMode')
+        "X.setOpenMode(openMode)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setOpenMode")
 
     def setParent(self, parent: Any) -> Any:
-        'X.setParent(parent)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setParent')
+        "X.setParent(parent)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setParent")
 
     def setPauseMode(self, pauseMode: Any) -> Any:
-        'X.setPauseMode(pauseMode)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setPauseMode')
+        "X.setPauseMode(pauseMode)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setPauseMode")
 
     def setPeerAddress(self, address: Any) -> Any:
-        'X.setPeerAddress(address)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setPeerAddress')
+        "X.setPeerAddress(address)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setPeerAddress")
 
     def setPeerName(self, name: Any) -> Any:
-        'X.setPeerName(name)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setPeerName')
+        "X.setPeerName(name)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setPeerName")
 
     def setPeerPort(self, port: Any) -> Any:
-        'X.setPeerPort(port)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setPeerPort')
+        "X.setPeerPort(port)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setPeerPort")
 
     def setProperty(self, name: Any, value: Any) -> bool:
-        'X.setProperty(name, value) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setProperty')
+        "X.setProperty(name, value) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setProperty")
 
     def setProxy(self, networkProxy: Any) -> Any:
-        'X.setProxy(networkProxy)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setProxy')
+        "X.setProxy(networkProxy)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setProxy")
 
     def setReadBufferSize(self, size: Any) -> Any:
-        'X.setReadBufferSize(size)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setReadBufferSize')
+        "X.setReadBufferSize(size)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setReadBufferSize")
 
-    def setSocketDescriptor(self, socketDescriptor: Any, state: Any, openMode: Any) -> bool:
-        'X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setSocketDescriptor')
+    def setSocketDescriptor(
+        self, socketDescriptor: Any, state: Any, openMode: Any
+    ) -> bool:
+        "X.setSocketDescriptor(socketDescriptor, state, openMode) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setSocketDescriptor")
 
     def setSocketError(self, socketError: Any) -> Any:
-        'X.setSocketError(socketError)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setSocketError')
+        "X.setSocketError(socketError)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setSocketError")
 
     def setSocketOption(self, option: Any, value: Any) -> Any:
-        'X.setSocketOption(option, value)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setSocketOption')
+        "X.setSocketOption(option, value)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setSocketOption")
 
     def setSocketState(self, state: Any) -> Any:
-        'X.setSocketState(state)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setSocketState')
+        "X.setSocketState(state)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setSocketState")
 
     def setTextModeEnabled(self, enabled: Any) -> Any:
-        'X.setTextModeEnabled(enabled)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.setTextModeEnabled')
+        "X.setTextModeEnabled(enabled)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.setTextModeEnabled")
 
     def signalsBlocked(self) -> bool:
-        'X.signalsBlocked() -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.signalsBlocked')
+        "X.signalsBlocked() -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.signalsBlocked")
 
     def size(self) -> int:
-        'X.size() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.size')
+        "X.size() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.size")
 
     def socketDescriptor(self) -> int:
-        'X.socketDescriptor() -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.socketDescriptor')
+        "X.socketDescriptor() -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.socketDescriptor")
 
     def socketOption(self, option: Any) -> Any:
-        'X.socketOption(option) -> object'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.socketOption')
+        "X.socketOption(option) -> object"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.socketOption")
 
     def socketType(self) -> Any:
-        'X.socketType()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.socketType')
+        "X.socketType()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.socketType")
 
     def startTimer(self, interval: Any, timerType: Any) -> int:
-        'X.startTimer(interval, timerType) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.startTimer')
+        "X.startTimer(interval, timerType) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.startTimer")
 
     def state(self) -> Any:
-        'X.state()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.state')
+        "X.state()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.state")
 
     def stateChanged(self, *args: Any, **kwargs: Any) -> Any:
-        'Native PythonQt.QtNetwork.QUdpSocket.stateChanged; argument details are not documented.'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.stateChanged')
+        "Native PythonQt.QtNetwork.QUdpSocket.stateChanged; argument details are not documented."
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.stateChanged")
 
     def thread(self) -> Any:
-        'X.thread()'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.thread')
+        "X.thread()"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.thread")
 
     def timerEvent(self, event: Any) -> Any:
-        'X.timerEvent(event)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.timerEvent')
+        "X.timerEvent(event)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.timerEvent")
 
     def tr(self, text: Any, ambig: Any, n: Any) -> str:
-        'X.tr(text, ambig, n) -> str'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.tr')
+        "X.tr(text, ambig, n) -> str"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.tr")
 
     def ungetChar(self, c: Any) -> Any:
-        'X.ungetChar(c)'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.ungetChar')
+        "X.ungetChar(c)"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.ungetChar")
 
     def waitForBytesWritten(self, msecs: Any) -> bool:
-        'X.waitForBytesWritten(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.waitForBytesWritten')
+        "X.waitForBytesWritten(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.waitForBytesWritten")
 
     def waitForConnected(self, msecs: Any) -> bool:
-        'X.waitForConnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.waitForConnected')
+        "X.waitForConnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.waitForConnected")
 
     def waitForDisconnected(self, msecs: Any) -> bool:
-        'X.waitForDisconnected(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.waitForDisconnected')
+        "X.waitForDisconnected(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.waitForDisconnected")
 
     def waitForReadyRead(self, msecs: Any) -> bool:
-        'X.waitForReadyRead(msecs) -> bool'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.waitForReadyRead')
+        "X.waitForReadyRead(msecs) -> bool"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.waitForReadyRead")
 
     def write(self, data: Any) -> int:
-        'X.write(data) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.write')
+        "X.write(data) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.write")
 
     def writeData(self, data: Any, len: Any) -> int:
-        'X.writeData(data, len) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.writeData')
+        "X.writeData(data, len) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.writeData")
 
     def writeDatagram(self, datagram: Any, host: Any, port: Any) -> int:
-        'X.writeDatagram(datagram, host, port) -> int'
-        _unavailable('PythonQt.QtNetwork.QUdpSocket.writeDatagram')
+        "X.writeDatagram(datagram, host, port) -> int"
+        _unavailable("PythonQt.QtNetwork.QUdpSocket.writeDatagram")
 
     AddressInUseError: Any
     AnyIPProtocol: Any
@@ -8052,5 +8193,50 @@ class QUdpSocket:
     objectName: Any
 
 
-__all__ = ['QAbstractNetworkCache', 'QAbstractSocket', 'QAuthenticator', 'QDnsDomainNameRecord', 'QDnsHostAddressRecord', 'QDnsLookup', 'QDnsMailExchangeRecord', 'QDnsServiceRecord', 'QDnsTextRecord', 'QHostAddress', 'QHostInfo', 'QHttpMultiPart', 'QHttpPart', 'QIPv6Address', 'QLocalServer', 'QLocalSocket', 'QNetworkAccessManager', 'QNetworkAddressEntry', 'QNetworkCacheMetaData', 'QNetworkConfiguration', 'QNetworkConfigurationManager', 'QNetworkCookie', 'QNetworkCookieJar', 'QNetworkDiskCache', 'QNetworkInterface', 'QNetworkProxy', 'QNetworkProxyFactory', 'QNetworkProxyQuery', 'QNetworkReply', 'QNetworkRequest', 'QNetworkSession', 'QSsl', 'QSslCertificate', 'QSslCertificateExtension', 'QSslCipher', 'QSslConfiguration', 'QSslEllipticCurve', 'QSslError', 'QSslKey', 'QSslPreSharedKeyAuthenticator', 'QSslSocket', 'QTcpServer', 'QTcpSocket', 'QUdpSocket']
-_bind(globals(), 'PythonQt.QtNetwork')
+__all__ = [
+    "QAbstractNetworkCache",
+    "QAbstractSocket",
+    "QAuthenticator",
+    "QDnsDomainNameRecord",
+    "QDnsHostAddressRecord",
+    "QDnsLookup",
+    "QDnsMailExchangeRecord",
+    "QDnsServiceRecord",
+    "QDnsTextRecord",
+    "QHostAddress",
+    "QHostInfo",
+    "QHttpMultiPart",
+    "QHttpPart",
+    "QIPv6Address",
+    "QLocalServer",
+    "QLocalSocket",
+    "QNetworkAccessManager",
+    "QNetworkAddressEntry",
+    "QNetworkCacheMetaData",
+    "QNetworkConfiguration",
+    "QNetworkConfigurationManager",
+    "QNetworkCookie",
+    "QNetworkCookieJar",
+    "QNetworkDiskCache",
+    "QNetworkInterface",
+    "QNetworkProxy",
+    "QNetworkProxyFactory",
+    "QNetworkProxyQuery",
+    "QNetworkReply",
+    "QNetworkRequest",
+    "QNetworkSession",
+    "QSsl",
+    "QSslCertificate",
+    "QSslCertificateExtension",
+    "QSslCipher",
+    "QSslConfiguration",
+    "QSslEllipticCurve",
+    "QSslError",
+    "QSslKey",
+    "QSslPreSharedKeyAuthenticator",
+    "QSslSocket",
+    "QTcpServer",
+    "QTcpSocket",
+    "QUdpSocket",
+]
+_bind(globals(), "PythonQt.QtNetwork")

@@ -14,7 +14,13 @@ CAPTURE = {
             "available": True,
             "namespace": {
                 "names": ["get_value"],
-                "functions": [{"name": "get_value", "signature": "() -> int", "doc": "Read a value."}],
+                "functions": [
+                    {
+                        "name": "get_value",
+                        "signature": "() -> int",
+                        "doc": "Read a value.",
+                    }
+                ],
             },
         }
     },
@@ -28,14 +34,20 @@ def capture(tmp_path):
     return path
 
 
-def test_generate_merge_identities_docnames_when_run_in_order_then_each_reports(tmp_path, capture, capsys):
+def test_generate_merge_identities_docnames_when_run_in_order_then_each_reports(
+    tmp_path, capture, capsys
+):
     raw, merged = tmp_path / "raw", tmp_path / "merged"
     main(["generate", str(capture), str(raw)])
-    assert json.loads(capsys.readouterr().out)["modules"]["fontlab"]["native_names"] == 1
+    assert (
+        json.loads(capsys.readouterr().out)["modules"]["fontlab"]["native_names"] == 1
+    )
     main(["merge", str(raw), str(merged)])
     capsys.readouterr()
     main(["identities", str(capture), str(merged)])
-    assert json.loads(capsys.readouterr().out)["capture_sha256"], "identities must report the capture hash"
+    assert json.loads(capsys.readouterr().out)["capture_sha256"], (
+        "identities must report the capture hash"
+    )
     main(["verify-identities", str(capture), str(merged)])
     assert json.loads(capsys.readouterr().out)["scopes"] >= 1
     main(["docnames", str(tmp_path / "docs")])

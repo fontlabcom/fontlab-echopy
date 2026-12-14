@@ -126,6 +126,7 @@ fgVector: Vector representation
 
 Supplemental documentation:
 Low-level FontLab font data API. fgFont provides glyphs, naming data, features and kerning; fgGlyph provides glyph data. Feature data is exposed by fgFont.features; there is no captured module-level fgFeatures class."""
+
 from __future__ import annotations
 from typing import Any
 import builtins as _echopy_builtins
@@ -133,24 +134,24 @@ import builtins as _echopy_builtins
 class fgAnchor:
     """Anchor representation
 
-Constructors:
-  fgAnchor() - default
-  fgAnchor(fgAnchor) - copy
-  fgAnchor((x, y), 'name') - create with position=(x, y) and name='name'
-  fgAnchor(x, y, 'name') - create with position=(x, y) and name='name'
+    Constructors:
+      fgAnchor() - default
+      fgAnchor(fgAnchor) - copy
+      fgAnchor((x, y), 'name') - create with position=(x, y) and name='name'
+      fgAnchor(x, y, 'name') - create with position=(x, y) and name='name'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgAnchor, object
+    Captured native MRO: fgAnchor, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A font-data anchor with `name`, `x` and `y` attributes. `position` exposes its coordinates as an fgPoint. `draw()` sends the anchor to a segment pen; `drawPoints()` uses a point pen. Consult the retained constructors for copying and named coordinate forms.
+    Supplemental documentation:
+    A font-data anchor with `name`, `x` and `y` attributes. `position` exposes its coordinates as an fgPoint. `draw()` sends the anchor to a segment pen; `drawPoints()` uses a point pen. Consult the retained constructors for copying and named coordinate forms.
 
-Source: generated/fontgate.py: fgAnchor captured declaration"""
+    Source: generated/fontgate.py: fgAnchor captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -184,35 +185,35 @@ Source: generated/fontgate.py: fgAnchor captured declaration"""
         """transform(fgMatrix) - transform anchor coordinates by matrix"""
         ...
     data: Any
-    '(uint) - data'
+    "(uint) - data"
     index: Any
     "(int) - index of object for owner's base layer"
     mark: Any
-    '(uint) - mark'
+    "(uint) - mark"
     name: Any
-    '(string) - name'
+    "(string) - name"
     position: Any
-    '(fgPoint) - coordinates as fgPoint'
+    "(fgPoint) - coordinates as fgPoint"
     x: Any
-    '(int/double) - horizontal coordinate'
+    "(int/double) - horizontal coordinate"
     y: Any
-    '(int/double) - vertical coordinate'
+    "(int/double) - vertical coordinate"
 
 class fgAnchors:
     """list of fgAnchor objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgAnchors, object
+    Captured native MRO: fgAnchors, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of anchor objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of anchor objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgAnchors captured declaration"""
+    Source: generated/fontgate.py: fgAnchors captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -233,7 +234,7 @@ Source: generated/fontgate.py: fgAnchors captured declaration"""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -243,78 +244,78 @@ Native spelling: del; access it through getattr on the native object."""
 class fgAxes:
     """Axes list representation
 
-Constructors:
-  fgAxes() - default
-  fgAxes(fgAxes) - copy
+    Constructors:
+      fgAxes() - default
+      fgAxes(fgAxes) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgAxes, object
+    Captured native MRO: fgAxes, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-An axes list representation with a `masters` attribute holding the masters (fgMasters). It is created as `fgAxes()` or as a copy `fgAxes(fgAxes)`.
+    Supplemental documentation:
+    An axes list representation with a `masters` attribute holding the masters (fgMasters). It is created as `fgAxes()` or as a copy `fgAxes(fgAxes)`.
 
-Source: generated/fontgate.py: fgAxes captured declaration"""
+    Source: generated/fontgate.py: fgAxes captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     masters: Any
-    '(fgMasters) - masters'
+    "(fgMasters) - masters"
 
 class fgAxis:
     """Axis representation
 
-Constructors:
-  fgAxis('name') - create with name='name'
+    Constructors:
+      fgAxis('name') - create with name='name'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgAxis, object
+    Captured native MRO: fgAxis, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-An axis. The captured declaration exposes the attributes `blendMap`, `map`, `name`, `shortName` and `type`. It is created as `fgAxis('name')`, which sets the name.
+    Supplemental documentation:
+    An axis. The captured declaration exposes the attributes `blendMap`, `map`, `name`, `shortName` and `type`. It is created as `fgAxis('name')`, which sets the name.
 
-Source: generated/fontgate.py: fgAxis captured declaration"""
+    Source: generated/fontgate.py: fgAxis captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     blendMap: Any
-    '(list(Point))'
+    "(list(Point))"
     map: Any
-    '(list(Point))'
+    "(list(Point))"
     name: Any
-    '(string) - name'
+    "(string) - name"
     shortName: Any
-    '(string) - shortName'
+    "(string) - shortName"
     type: Any
-    '(string) - type'
+    "(string) - type"
 
 class fgBitmap:
     """Bitmap representation
 
-Constructors:
-  fgBitmap() - default
-  fgBitmap(fgBitmap) - make orphan copy of another object
-  fgBitmap(width, height, bitsPerPixel)
-  fgBitmap(width, height, rowBytes, bitsPerPixel, bytesarray)
+    Constructors:
+      fgBitmap() - default
+      fgBitmap(fgBitmap) - make orphan copy of another object
+      fgBitmap(width, height, bitsPerPixel)
+      fgBitmap(width, height, rowBytes, bitsPerPixel, bytesarray)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgBitmap, object
+    Captured native MRO: fgBitmap, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -380,33 +381,33 @@ Create and return a new object.  See help(type) for accurate signature."""
         """setPixel(x, y, fgColor color) - set color for pixel (x, y)"""
         ...
     bpp: Any
-    'bits per pixel'
+    "bits per pixel"
     bytes: Any
-    'bytes per row'
+    "bytes per row"
     data: Any
-    'bitmap data'
+    "bitmap data"
     height: Any
-    'bitmap height in pixels'
+    "bitmap height in pixels"
     size: Any
-    'overall bytes count for bitmap storage'
+    "overall bytes count for bitmap storage"
     width: Any
-    'bitmap width in pixels'
+    "bitmap width in pixels"
 
 class fgBitmaps:
     """list of  fgBitmap objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgBitmaps, object
+    Captured native MRO: fgBitmaps, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of bitmap objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of bitmap objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgBitmaps captured declaration"""
+    Source: generated/fontgate.py: fgBitmaps captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -427,7 +428,7 @@ Source: generated/fontgate.py: fgBitmaps captured declaration"""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgBitmaps.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -437,17 +438,17 @@ Native spelling: del; access it through getattr on the native object."""
 class fgBitmapsData:
     """BitmapsData representation
 
-Constructors:
-  fgBitmapsData() - default
-  fgBitmapsData(fgBitmapsData) - copy
+    Constructors:
+      fgBitmapsData() - default
+      fgBitmapsData(fgBitmapsData) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgBitmapsData, object
+    Captured native MRO: fgBitmapsData, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -461,7 +462,9 @@ Create and return a new object.  See help(type) for accurate signature."""
         """bool bad() - return true if status isn't gdsOK"""
         ...
 
-    def boundingBox(self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool) -> fgRect:
+    def boundingBox(
+        self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool
+    ) -> fgRect:
         """fgRect boundingBox(fgGlyphsR, fgMatrix, bool prepareExport) - calculate bounding box"""
         ...
 
@@ -517,29 +520,29 @@ Create and return a new object.  See help(type) for accurate signature."""
         """updated() - mark data as changed, reset internal caches"""
         ...
     bitmaps: Any
-    '(fgBitmaps) - list of fgRendered objects'
+    "(fgBitmaps) - list of fgRendered objects"
 
 class fgBrush:
     """Brush representation
 
-Constructors:
-  fgBrush() - default
-  fgBrush(fgBrush) - copy
-  fgBrush(fgColor) - solid brush with selected color and default size (1, 0)
-  fgBrush(fgColor, fgPoint) - solid brush with selected color and size
+    Constructors:
+      fgBrush() - default
+      fgBrush(fgBrush) - copy
+      fgBrush(fgColor) - solid brush with selected color and default size (1, 0)
+      fgBrush(fgColor, fgPoint) - solid brush with selected color and size
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgBrush, object
+    Captured native MRO: fgBrush, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A stroke brush. The captured declaration exposes the attributes `kind`, `solid`, `thickness`, `contrast`, `rotation`, `proportion`, `join_type`, `miter_limit`, `tolerance`, `remove_overlap`, `cap0` and `cap1`, and the methods `asDict`, `asTuple`, `black`, `isBlack`, `isTransparent` and `transparent`. FontLab 9.1 removed the old size attribute; use `thickness` and the other stroke members.
+    Supplemental documentation:
+    A stroke brush. The captured declaration exposes the attributes `kind`, `solid`, `thickness`, `contrast`, `rotation`, `proportion`, `join_type`, `miter_limit`, `tolerance`, `remove_overlap`, `cap0` and `cap1`, and the methods `asDict`, `asTuple`, `black`, `isBlack`, `isTransparent` and `transparent`. FontLab 9.1 removed the old size attribute; use `thickness` and the other stroke members.
 
-Source: generated/fontgate.py: fgBrush captured declaration"""
+    Source: generated/fontgate.py: fgBrush captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -571,45 +574,45 @@ Source: generated/fontgate.py: fgBrush captured declaration"""
         """fgBrush transparent() - get transparent solid brush"""
         ...
     cap0: Any
-    'fgCapParams start cap (copy; assign back after editing)'
+    "fgCapParams start cap (copy; assign back after editing)"
     cap1: Any
-    'fgCapParams end cap (copy; assign back after editing)'
+    "fgCapParams end cap (copy; assign back after editing)"
     contrast: Any
-    '(float) stroke contrast, 1.0 = none'
+    "(float) stroke contrast, 1.0 = none"
     join_type: Any
-    '(int) 0 = bevel, 1 = round, 2 = miter'
+    "(int) 0 = bevel, 1 = round, 2 = miter"
     kind: Any
     "('Empty'/'Solid'/'Gradient') brush type "
     miter_limit: Any
-    '(float) miter limit'
+    "(float) miter limit"
     proportion: Any
-    '(float) nib proportion, 0..1 (0.5 = round/square nib)'
+    "(float) nib proportion, 0..1 (0.5 = round/square nib)"
     remove_overlap: Any
-    '(bool) remove overlap of the expanded stroke'
+    "(bool) remove overlap of the expanded stroke"
     rotation: Any
-    '(float) nib rotation in degrees'
+    "(float) nib rotation in degrees"
     solid: Any
-    '(fgColor) brush color '
+    "(fgColor) brush color "
     thickness: Any
-    '(float) stroke thickness'
+    "(float) stroke thickness"
     tolerance: Any
-    '(float) stroke approximation tolerance'
+    "(float) stroke approximation tolerance"
 
 class fgCMaps:
     """list of fgCmapRecord objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCMaps, object
+    Captured native MRO: fgCMaps, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of character map objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of character map objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgCMaps captured declaration"""
+    Source: generated/fontgate.py: fgCMaps captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -630,7 +633,7 @@ Source: generated/fontgate.py: fgCMaps captured declaration"""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgCMaps.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -640,13 +643,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgCapParams:
     """fgCapParams representation
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCapParams, object
+    Captured native MRO: fgCapParams, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -668,47 +671,47 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgCaret:
     """Caret representation
 
-Constructors:
-fgCaret() - default
-fgCaret(fgCaret) - copy
-fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name
+    Constructors:
+    fgCaret() - default
+    fgCaret(fgCaret) - copy
+    fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCaret, object
+    Captured native MRO: fgCaret, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A caret with a string `name` and a coordinate `v` (fgOtValue). It is created as `fgCaret()`, as a copy `fgCaret(fgCaret)` or from a coordinate and name as `fgCaret((fgOtValue/float/int, 'name'))`.
+    Supplemental documentation:
+    A caret with a string `name` and a coordinate `v` (fgOtValue). It is created as `fgCaret()`, as a copy `fgCaret(fgCaret)` or from a coordinate and name as `fgCaret((fgOtValue/float/int, 'name'))`.
 
-Source: generated/fontgate.py: fgCaret captured declaration"""
+    Source: generated/fontgate.py: fgCaret captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     name: Any
-    '(string) name'
+    "(string) name"
     v: Any
-    '(fgOtValue) coordinate'
+    "(fgOtValue) coordinate"
 
 class fgCarets:
     """list of fgCaret objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCarets, object
+    Captured native MRO: fgCarets, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of caret objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of caret objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgCarets captured declaration"""
+    Source: generated/fontgate.py: fgCarets captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -729,7 +732,7 @@ Source: generated/fontgate.py: fgCarets captured declaration"""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -739,18 +742,18 @@ Native spelling: del; access it through getattr on the native object."""
 class fgCmapRecord:
     """fgCmapRecord representation
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCmapRecord, object
+    Captured native MRO: fgCmapRecord, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A cmap record. The captured declaration exposes the attributes `eid`, `format`, `lid`, `nid`, `pagename`, `pid` and `type`, and the methods `asDict` and `asTuple`.
+    Supplemental documentation:
+    A cmap record. The captured declaration exposes the attributes `eid`, `format`, `lid`, `nid`, `pagename`, `pid` and `type`, and the methods `asDict` and `asTuple`.
 
-Source: generated/fontgate.py: fgCmapRecord captured declaration"""
+    Source: generated/fontgate.py: fgCmapRecord captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -774,57 +777,57 @@ Source: generated/fontgate.py: fgCmapRecord captured declaration"""
 class fgCoding:
     """Coding data representation
 
-Constructors:
-  fgCoding() - default
-  fgCoding(fgCoding) - copy
-  fgCoding( bool [unicodeRange], bool [codepageRange], fgCMaps cmaps,
-         fgEncoding encoding, fgEncoding importedEncoding,
-         'encDefault'/'encStandard'/'encCustom')
+    Constructors:
+      fgCoding() - default
+      fgCoding(fgCoding) - copy
+      fgCoding( bool [unicodeRange], bool [codepageRange], fgCMaps cmaps,
+             fgEncoding encoding, fgEncoding importedEncoding,
+             'encDefault'/'encStandard'/'encCustom')
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCoding, object
+    Captured native MRO: fgCoding, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-Coding data. The captured declaration exposes the attributes `cmaps`, `codepageRange`, `encoding`, `encodingType`, `importedEncoding` and `unicodeRange`. It is created as `fgCoding()`, as a copy `fgCoding(fgCoding)` or as `fgCoding(bool [unicodeRange], bool [codepageRange], fgCMaps cmaps, fgEncoding encoding, fgEncoding importedEncoding, 'encDefault'/'encStandard'/'encCustom')`.
+    Supplemental documentation:
+    Coding data. The captured declaration exposes the attributes `cmaps`, `codepageRange`, `encoding`, `encodingType`, `importedEncoding` and `unicodeRange`. It is created as `fgCoding()`, as a copy `fgCoding(fgCoding)` or as `fgCoding(bool [unicodeRange], bool [codepageRange], fgCMaps cmaps, fgEncoding encoding, fgEncoding importedEncoding, 'encDefault'/'encStandard'/'encCustom')`.
 
-Source: generated/fontgate.py: fgCoding captured declaration"""
+    Source: generated/fontgate.py: fgCoding captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     cmaps: Any
-    '(fgCMaps)'
+    "(fgCMaps)"
     codepageRange: Any
-    '(bool list)'
+    "(bool list)"
     encoding: Any
-    '(fgEncoding)'
+    "(fgEncoding)"
     encodingType: Any
     "('encDefault'/'encStandard'/'encCustom')"
     importedEncoding: Any
-    '(fgEncoding)'
+    "(fgEncoding)"
     unicodeRange: Any
-    '(bool list)'
+    "(bool list)"
 
 class fgColor:
     """Color representation
 
-Constructors:  fgColor() - default
-  fgColor(fgColor) - copy
-  fgColor(float hueValue) - by hue value  fgColor(r, g, b) - by r, g, b, float values from 0 to 1.0
-  fgColor(r, g, b, a) - by r, g, b, a float values from 0 to 1.0
+    Constructors:  fgColor() - default
+      fgColor(fgColor) - copy
+      fgColor(float hueValue) - by hue value  fgColor(r, g, b) - by r, g, b, float values from 0 to 1.0
+      fgColor(r, g, b, a) - by r, g, b, a float values from 0 to 1.0
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgColor, object
+    Captured native MRO: fgColor, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -860,7 +863,7 @@ Create and return a new object.  See help(type) for accurate signature."""
         ...
 
     @_echopy_builtins.staticmethod
-    def fromInt(r: Any, g: Any, a: Any=...) -> fgColor:
+    def fromInt(r: Any, g: Any, a: Any = ...) -> fgColor:
         """fgColor fromInt(r, g, b[, a=255]) - get color by int rgb(a) values (0..255)"""
         ...
 
@@ -905,7 +908,7 @@ Create and return a new object.  See help(type) for accurate signature."""
         """segGray(float v) - set rgb components to v"""
         ...
 
-    def setHue(self, s: Any=...) -> Any:
+    def setHue(self, s: Any = ...) -> Any:
         """setHue(h[, s=1.0[, l = 0.5]]) - set by hsl float values"""
         ...
 
@@ -918,34 +921,34 @@ Create and return a new object.  See help(type) for accurate signature."""
         """(x, y, z) xyz() - get color as xyz float values"""
         ...
     a: Any
-    '(float 0..1.0) - alpha channel'
+    "(float 0..1.0) - alpha channel"
     b: Any
-    '(float 0..1.0) - blue channel'
+    "(float 0..1.0) - blue channel"
     g: Any
-    '(float 0..1.0) - green channel'
+    "(float 0..1.0) - green channel"
     r: Any
-    '(float 0..1.0) - red channel'
+    "(float 0..1.0) - red channel"
 
 class fgComponent:
     """Component representation
 
-Constructors:
-  fgComponent() - default
-  fgComponent(fgComponent) - copy
-  fgComponent('name', fgMatrix) - by 'name' and transformation matrix fgMatrix
+    Constructors:
+      fgComponent() - default
+      fgComponent(fgComponent) - copy
+      fgComponent('name', fgMatrix) - by 'name' and transformation matrix fgMatrix
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgComponent, object
+    Captured native MRO: fgComponent, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A component. The captured declaration exposes the attributes `baseGlyph`, `box`, `hasFullMatrix`, `index`, `matrix`, `offset` and `scale`, and the methods `draw`, `drawPoints` and `move`. `draw` takes a segment pen, `drawPoints` takes a point pen, and `move` takes float dx and dy. It is created as `fgComponent()`, as a copy `fgComponent(fgComponent)` or as `fgComponent('name', fgMatrix)`.
+    Supplemental documentation:
+    A component. The captured declaration exposes the attributes `baseGlyph`, `box`, `hasFullMatrix`, `index`, `matrix`, `offset` and `scale`, and the methods `draw`, `drawPoints` and `move`. `draw` takes a segment pen, `drawPoints` takes a point pen, and `move` takes float dx and dy. It is created as `fgComponent()`, as a copy `fgComponent(fgComponent)` or as `fgComponent('name', fgMatrix)`.
 
-Source: generated/fontgate.py: fgComponent captured declaration"""
+    Source: generated/fontgate.py: fgComponent captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -963,27 +966,27 @@ Source: generated/fontgate.py: fgComponent captured declaration"""
         """move(dx, dy) - move by float dx, dy value"""
         ...
     baseGlyph: Any
-    '(string) name of base glyph'
+    "(string) name of base glyph"
     box: Any
-    '(fgRect) - bounding box'
+    "(fgRect) - bounding box"
     hasFullMatrix: Any
     index: Any
     "(int) component index in glyph's components list"
     matrix: Any
-    '(fgMatrix) - component transform matrix'
+    "(fgMatrix) - component transform matrix"
     offset: Any
     scale: Any
 
 class fgComponents:
     """list of fgComponent objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgComponents, object
+    Captured native MRO: fgComponents, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1008,7 +1011,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgComponents.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def getAsList(self, *args: Any, **kwargs: Any) -> Any:
@@ -1022,22 +1025,22 @@ Native spelling: del; access it through getattr on the native object."""
 class fgContour:
     """Contour representation
 
-Constructors:
-  fgContour() - default
-  fgContour(fgContour) - copy
+    Constructors:
+      fgContour() - default
+      fgContour(fgContour) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgContour, object
+    Captured native MRO: fgContour, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A contour in the fontgate data model. The captured declaration exposes `nodes`, `getNodes`, `getNode`, `countNodes` and `open`. Consult the native declarations for supported calling conventions.
+    Supplemental documentation:
+    A contour in the fontgate data model. The captured declaration exposes `nodes`, `getNodes`, `getNode`, `countNodes` and `open`. Consult the native declarations for supported calling conventions.
 
-Source: generated/fontgate.py: fgContour captured declaration"""
+    Source: generated/fontgate.py: fgContour captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1063,7 +1066,7 @@ Source: generated/fontgate.py: fgContour captured declaration"""
         """bool autoSmooth() - smooth contour nodes, return true if changes was made"""
         ...
 
-    def boundingBox(self, prepareExport: Any=...) -> fgRect:
+    def boundingBox(self, prepareExport: Any = ...) -> fgRect:
         """fgRect boundingBox(fgMatrix[, bool prepareExport = false])"""
         ...
 
@@ -1071,7 +1074,7 @@ Source: generated/fontgate.py: fgContour captured declaration"""
         """clear() - clear all nodes"""
         ...
 
-    def contains(self, winding: Any=...) -> Any:
+    def contains(self, winding: Any = ...) -> Any:
         """bool/Nothing contains(fgPoint[, bool winding = false])"""
         ...
 
@@ -1151,27 +1154,27 @@ Source: generated/fontgate.py: fgContour captured declaration"""
         """fgContour transform(fgMatrix)"""
         ...
     name: Any
-    '(string) name of contour'
+    "(string) name of contour"
     nodes: Any
-    '([fgNode]) contour nodes'
+    "([fgNode]) contour nodes"
     open: Any
-    '(bool) open flag'
+    "(bool) open flag"
 
 class fgContours:
     """list of fgContour objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgContours, object
+    Captured native MRO: fgContours, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of contour objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of contour objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgContours captured declaration"""
+    Source: generated/fontgate.py: fgContours captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1192,7 +1195,7 @@ Source: generated/fontgate.py: fgContours captured declaration"""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgContours.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -1202,23 +1205,23 @@ Native spelling: del; access it through getattr on the native object."""
 class fgCurve:
     """Curve representation
 
-Constructors:
-  fgCurve() - default
-  fgCurve(fgCurve) - copy
-  fgCurve( [4 x fgPoint] )
-  fgCurve( (q0, q1, q2, q3) )
-  fgCurve( fgPoint, fgPoint )
-  fgCurve( fgPoint, fgPoint, fgPoint )
-  fgCurve( fgPoint, fgPoint, fgPoint, fgPoint )
-  fgCurve( fgCurve, float t0, float t1 )
+    Constructors:
+      fgCurve() - default
+      fgCurve(fgCurve) - copy
+      fgCurve( [4 x fgPoint] )
+      fgCurve( (q0, q1, q2, q3) )
+      fgCurve( fgPoint, fgPoint )
+      fgCurve( fgPoint, fgPoint, fgPoint )
+      fgCurve( fgPoint, fgPoint, fgPoint, fgPoint )
+      fgCurve( fgCurve, float t0, float t1 )
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCurve, object
+    Captured native MRO: fgCurve, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1264,7 +1267,7 @@ Create and return a new object.  See help(type) for accurate signature."""
         """fgCurve eseg(float u)"""
         ...
 
-    def flat(self, parameter: float=...) -> bool:
+    def flat(self, parameter: float = ...) -> bool:
         """bool flat(double parameter = almost_zero)"""
         ...
 
@@ -1320,33 +1323,33 @@ Create and return a new object.  See help(type) for accurate signature."""
         """float time(fgPoint[, int quality[, [float min_dist] ]])"""
         ...
     q0: Any
-    '(fgPoint)'
+    "(fgPoint)"
     q1: Any
-    '(fgPoint)'
+    "(fgPoint)"
     q2: Any
-    '(fgPoint)'
+    "(fgPoint)"
     q3: Any
-    '(fgPoint)'
+    "(fgPoint)"
 
 class fgCuspPoint:
     """CuspPoint representation
 
-Constructors:
-  fgCuspPoint() - default
-  fgCuspPoint(fgCuspPoint) - copy
+    Constructors:
+      fgCuspPoint() - default
+      fgCuspPoint(fgCuspPoint) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCuspPoint, object
+    Captured native MRO: fgCuspPoint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A cusp point. The captured declaration exposes the attributes `hlink0`, `hlink1`, `index`, `middleH`, `middleV`, `p`, `vlink0` and `vlink1`. It is created as `fgCuspPoint()` or as a copy `fgCuspPoint(fgCuspPoint)`.
+    Supplemental documentation:
+    A cusp point. The captured declaration exposes the attributes `hlink0`, `hlink1`, `index`, `middleH`, `middleV`, `p`, `vlink0` and `vlink1`. It is created as `fgCuspPoint()` or as a copy `fgCuspPoint(fgCuspPoint)`.
 
-Source: generated/fontgate.py: fgCuspPoint captured declaration"""
+    Source: generated/fontgate.py: fgCuspPoint captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1360,33 +1363,33 @@ Source: generated/fontgate.py: fgCuspPoint captured declaration"""
         """bool middleV()"""
         ...
     hlink0: Any
-    '(int)'
+    "(int)"
     hlink1: Any
-    '(int)'
+    "(int)"
     index: Any
-    '(int)'
+    "(int)"
     p: Any
-    '(fgPoint)'
+    "(fgPoint)"
     vlink0: Any
-    '(int)'
+    "(int)"
     vlink1: Any
-    '(int)'
+    "(int)"
 
 class fgCuspPoints:
     """list of fgCuspPoint objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgCuspPoints, object
+    Captured native MRO: fgCuspPoints, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of cusp point objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of cusp point objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgCuspPoints captured declaration"""
+    Source: generated/fontgate.py: fgCuspPoints captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1407,7 +1410,7 @@ Source: generated/fontgate.py: fgCuspPoints captured declaration"""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgCuspPoints.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -1417,75 +1420,75 @@ Native spelling: del; access it through getattr on the native object."""
 class fgDesignPosition:
     """Anchor representation
 
-Constructors:
-  fgDesignPosition() - default
-  fgDesignPosition(fgDesignPosition) - copy
-  fgDesignPosition(axisCount) - parametric
+    Constructors:
+      fgDesignPosition() - default
+      fgDesignPosition(fgDesignPosition) - copy
+      fgDesignPosition(axisCount) - parametric
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgDesignPosition, object
+    Captured native MRO: fgDesignPosition, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A design position whose `data` attribute is a list of doubles. It is created as `fgDesignPosition()`, as a copy `fgDesignPosition(fgDesignPosition)` or from an axis count as `fgDesignPosition(axisCount)`.
+    Supplemental documentation:
+    A design position whose `data` attribute is a list of doubles. It is created as `fgDesignPosition()`, as a copy `fgDesignPosition(fgDesignPosition)` or from an axis count as `fgDesignPosition(axisCount)`.
 
-Source: generated/fontgate.py: fgDesignPosition captured declaration"""
+    Source: generated/fontgate.py: fgDesignPosition captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     data: Any
-    '(list(double)) - data'
+    "(list(double)) - data"
 
 class fgDeviceRecord:
     """DeviceRecord representation
 
-Constructors:
-  fgDeviceRecord() - default
-  fgDeviceRecord(fgDeviceRecord) - copy
-  fgDeviceRecord(tuple( int ppm, int correction) )
-  fgDeviceRecord( int ppm, int correction )
+    Constructors:
+      fgDeviceRecord() - default
+      fgDeviceRecord(fgDeviceRecord) - copy
+      fgDeviceRecord(tuple( int ppm, int correction) )
+      fgDeviceRecord( int ppm, int correction )
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgDeviceRecord, object
+    Captured native MRO: fgDeviceRecord, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A device record with int attributes `ppm` and `correction`. It is created as `fgDeviceRecord()`, as a copy `fgDeviceRecord(fgDeviceRecord)`, from a tuple `fgDeviceRecord(tuple(int ppm, int correction))` or as `fgDeviceRecord(int ppm, int correction)`.
+    Supplemental documentation:
+    A device record with int attributes `ppm` and `correction`. It is created as `fgDeviceRecord()`, as a copy `fgDeviceRecord(fgDeviceRecord)`, from a tuple `fgDeviceRecord(tuple(int ppm, int correction))` or as `fgDeviceRecord(int ppm, int correction)`.
 
-Source: generated/fontgate.py: fgDeviceRecord captured declaration"""
+    Source: generated/fontgate.py: fgDeviceRecord captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     correction: Any
-    '(int)'
+    "(int)"
     ppm: Any
-    '(int)'
+    "(int)"
 
 class fgDeviceRecords:
     """list of fgDeviceRecord objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgDeviceRecords, object
+    Captured native MRO: fgDeviceRecords, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of device record objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of device record objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgDeviceRecords captured declaration"""
+    Source: generated/fontgate.py: fgDeviceRecords captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1506,7 +1509,7 @@ Source: generated/fontgate.py: fgDeviceRecords captured declaration"""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -1516,13 +1519,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgExtMapIntTofgShape:
     """fgExtMapIntTofgShape dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgExtMapIntTofgShape, object
+    Captured native MRO: fgExtMapIntTofgShape, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1535,7 +1538,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgExtMapIntTofgShape.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -1553,13 +1556,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgExtMapUCharToUChar:
     """fgExtMapUCharToUChar dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgExtMapUCharToUChar, object
+    Captured native MRO: fgExtMapUCharToUChar, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1572,7 +1575,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgExtMapUCharToUChar.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -1590,13 +1593,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgExtMapUIntToString:
     """fgExtMapUIntToString dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgExtMapUIntToString, object
+    Captured native MRO: fgExtMapUIntToString, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1609,7 +1612,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgExtMapUIntToString.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -1627,13 +1630,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgExtMapUShortToShort:
     """fgExtMapUShortToShort dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgExtMapUShortToShort, object
+    Captured native MRO: fgExtMapUShortToShort, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1646,7 +1649,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgExtMapUShortToShort.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -1664,13 +1667,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgFlagsDict:
     """bool flags diactionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFlagsDict, object
+    Captured native MRO: fgFlagsDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1683,7 +1686,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgFlagsDict.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -1701,22 +1704,22 @@ Native spelling: del; access it through getattr on the native object."""
 class fgFont:
     """Font representation
 
-Constructors:
-  fgFont() - create new empty font
-  fgFont('font_name') -  - create new empty font with name 'font_name'
+    Constructors:
+      fgFont() - create new empty font
+      fgFont('font_name') -  - create new empty font with name 'font_name'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFont, object
+    Captured native MRO: fgFont, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A font data object. The captured declaration exposes `glyphs`, `info`, `features`, `kerning` and `axes`. Access naming information through `info`; the captured fgFont has no family attribute. Consult each native member declaration for its return type and calling convention.
+    Supplemental documentation:
+    A font data object. The captured declaration exposes `glyphs`, `info`, `features`, `kerning` and `axes`. Access naming information through `info`; the captured fgFont has no family attribute. Consult each native member declaration for its return type and calling convention.
 
-Source: generated/fontgate.py: fgFont captured declaration"""
+    Source: generated/fontgate.py: fgFont captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1762,7 +1765,7 @@ Source: generated/fontgate.py: fgFont captured declaration"""
         """copyFrom(fgFont sourceFont) - copy all data and glyphs from source font"""
         ...
 
-    def createGlyph(self, clearExisting: Any=...) -> fgGlyph:
+    def createGlyph(self, clearExisting: Any = ...) -> fgGlyph:
         """fgGlyph createGlyph('name'[, int unicode[, bool clearExisting = false]])"""
         ...
 
@@ -1774,7 +1777,7 @@ Source: generated/fontgate.py: fgFont captured declaration"""
         """dropLayoutTables()"""
         ...
 
-    def fixOrdering(self, sortMethod: Any=...) -> bool:
+    def fixOrdering(self, sortMethod: Any = ...) -> bool:
         """bool fixOrdering(float upm[, sortMethod='sortUnicode']) - sort glyphs by selected method. Methods are 'sortNone', 'sortName', 'sortUnicode', 'sortIndex', 'sortIndexReverse'"""
         ...
 
@@ -1810,7 +1813,7 @@ Source: generated/fontgate.py: fgFont captured declaration"""
         """bool/Nothing removeGlyph('name'/unicode) - remove glyph selected by 'name' or unicode (int)"""
         ...
 
-    def save(self, save_vfb: Any=...) -> Any:
+    def save(self, save_vfb: Any = ...) -> Any:
         """save('path/filename'[, bool save_vfb=false]) - save font in UFO or VFB format"""
         ...
 
@@ -1830,56 +1833,56 @@ Source: generated/fontgate.py: fgFont captured declaration"""
         """[fgGlyph] values() - returns list of font's fgGlyph"""
         ...
     axes: Any
-    '(fgAxes) axes info'
+    "(fgAxes) axes info"
     coding: Any
-    '(fgCoding) encoding info'
+    "(fgCoding) encoding info"
     features: Any
-    '(fgOTLayout) features data'
+    "(fgOTLayout) features data"
     glyphs: Any
-    '([fgGlyph]) font glyphs list'
+    "([fgGlyph]) font glyphs list"
     groups: Any
-    '(fgGroups) glyph groups list'
+    "(fgGroups) glyph groups list"
     guides: Any
-    '(fgGuides) guides list'
+    "(fgGuides) guides list"
     hinting: Any
-    '(fgFontHinting) hinting info'
+    "(fgFontHinting) hinting info"
     hints: Any
     "(fgHints) hints list for font 'Body' layer"
     id: Any
-    '(long) package id'
+    "(long) package id"
     info: Any
-    '(fgFontInfo) font info data'
+    "(fgFontInfo) font info data"
     kerning: Any
-    '(fgKerning) kerning data'
+    "(fgKerning) kerning data"
     lib: Any
-    '(fgLib) additional font data'
+    "(fgLib) additional font data"
     master: Any
-    '(fgLayer) font master layer'
+    "(fgLayer) font master layer"
     metricsClasses: Any
-    '(fgMetricsClasses) list of metrics classes'
+    "(fgMetricsClasses) list of metrics classes"
     path: Any
-    '(string) path and font file name'
+    "(string) path and font file name"
     shapes: Any
-    '(fgMapShapes) font shapes map'
+    "(fgMapShapes) font shapes map"
     tables: Any
-    '(fgMapBytes) raw OT tables data'
+    "(fgMapBytes) raw OT tables data"
     translatedNames: Any
-    '([tuples]) raw style->names.translated data'
+    "([tuples]) raw style->names.translated data"
 
 class fgFontGateData:
     """FontGateData representation
 
-Constructors:
-  fgFontGateData() - default
-  fgFontGateData(fgFontGateData) - copy
+    Constructors:
+      fgFontGateData() - default
+      fgFontGateData(fgFontGateData) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFontGateData, object
+    Captured native MRO: fgFontGateData, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -1913,7 +1916,9 @@ Create and return a new object.  See help(type) for accurate signature."""
         """fgLayer bodyLayerStrict() - get layer named 'Body'. if it's not present, create it on the fly"""
         ...
 
-    def boundingBox(self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool) -> fgRect:
+    def boundingBox(
+        self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool
+    ) -> fgRect:
         """fgRect boundingBox(fgGlyphsR, fgMatrix, bool prepareExport) - calculate bounding box"""
         ...
 
@@ -1993,22 +1998,22 @@ Create and return a new object.  See help(type) for accurate signature."""
         """updated() - mark data as changed, reset internal caches"""
         ...
     layers: Any
-    '(fgLayers) layers list'
+    "(fgLayers) layers list"
 
 class fgFontHinting:
     """Font Hinting data representation
 
-Constructors:
-  fgFontHinting() - default
-  fgFontHinting(fgFontHinting) - copy
+    Constructors:
+      fgFontHinting() - default
+      fgFontHinting(fgFontHinting) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFontHinting, object
+    Captured native MRO: fgFontHinting, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2042,283 +2047,283 @@ Create and return a new object.  See help(type) for accurate signature."""
         """int getZonesCount(bool top)"""
         ...
     blueFuzz: Any
-    '(int)'
+    "(int)"
     blueScale: Any
-    '(float)'
+    "(float)"
     blueShift: Any
-    '(int)'
+    "(int)"
     codePPM: Any
-    '(int)'
+    "(int)"
     cvt: Any
-    '( bytesarray )'
+    "( bytesarray )"
     dict: Any
-    '( { string : int } )'
+    "( { string : int } )"
     dropoutPPM: Any
-    '(int)'
+    "(int)"
     familyZones: Any
-    '(fgZones)'
+    "(fgZones)"
     flex: Any
-    '(bool)'
+    "(bool)"
     forceBold: Any
-    '(bool)'
+    "(bool)"
     forceBoldTreshold: Any
-    '(float)'
+    "(float)"
     fpgm: Any
-    '( bytesarray )'
+    "( bytesarray )"
     gasp: Any
-    '( [ fgGaspRecord ] )'
+    "( [ fgGaspRecord ] )"
     hdmx: Any
-    '( [ int ] )'
+    "( [ int ] )"
     maxp: Any
-    '( fgMaxP )'
+    "( fgMaxP )"
     prep: Any
-    '( bytesarray )'
+    "( bytesarray )"
     stemH: Any
-    '(float)'
+    "(float)"
     stemSnapLimit: Any
-    '(int)'
+    "(int)"
     stemV: Any
-    '(float)'
+    "(float)"
     stemsH: Any
-    '(fgStems)'
+    "(fgStems)"
     stemsV: Any
-    '(fgStems)'
+    "(fgStems)"
     t1stemsH: Any
-    '(fgStems)'
+    "(fgStems)"
     t1stemsV: Any
-    '(fgStems)'
+    "(fgStems)"
     t1zones: Any
-    '(fgZones)'
+    "(fgZones)"
     vdmx: Any
-    '( [ fgVdmxRecord ] )'
+    "( [ fgVdmxRecord ] )"
     zonePPM: Any
-    '(int)'
+    "(int)"
     zones: Any
-    '(fgZones)'
+    "(fgZones)"
 
 class fgFontInfo:
     """FontInfo data
 
-No constructors - it's the direct member of the fgFont object
+    No constructors - it's the direct member of the fgFont object
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFontInfo, object
+    Captured native MRO: fgFontInfo, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     ascender: Any
-    'Ascender value'
+    "Ascender value"
     capHeight: Any
-    'Cap height value'
+    "Cap height value"
     caretOffset: Any
-    'Caret offset value'
+    "Caret offset value"
     copyright: Any
-    'Copyright statement'
+    "Copyright statement"
     descender: Any
-    'Descender value'
+    "Descender value"
     dict: Any
-    'Other font info tags and data'
+    "Other font info tags and data"
     familyName: Any
-    'Family name'
+    "Family name"
     italicAngle: Any
-    'Italic angle'
+    "Italic angle"
     macintoshFONDFamilyID: Any
-    'Family ID number. Corresponds to the ffFamID in the Macintosh FOND resource'
+    "Family ID number. Corresponds to the ffFamID in the Macintosh FOND resource"
     macintoshFONDName: Any
-    'Font name for the Macintosh FOND resource'
+    "Font name for the Macintosh FOND resource"
     note: Any
-    'Arbitrary note about the font'
+    "Arbitrary note about the font"
     openTypeHeadCreated: Any
-    'Creation date and time'
+    "Creation date and time"
     openTypeHeadFlags: Any
-    'A list of bit numbers indicating the flags. Corresponds to the OpenType head table flags field'
+    "A list of bit numbers indicating the flags. Corresponds to the OpenType head table flags field"
     openTypeHeadFontDirectionHint: Any
-    'Deprecated (Set to 2). Corresponds to the OpenType head table fontDirectionHint field'
+    "Deprecated (Set to 2). Corresponds to the OpenType head table fontDirectionHint field"
     openTypeHeadLowestRecPPEM: Any
-    'Smallest readable size in pixels. Corresponds to the OpenType head table lowestRecPPEM field'
+    "Smallest readable size in pixels. Corresponds to the OpenType head table lowestRecPPEM field"
     openTypeHeadModified: Any
-    'Last modification date and time'
+    "Last modification date and time"
     openTypeHheaAscender: Any
-    'Ascender value. Corresponds to the OpenType hhea table Ascender field'
+    "Ascender value. Corresponds to the OpenType hhea table Ascender field"
     openTypeHheaCaretOffset: Any
-    'Caret offset value. Corresponds to the OpenType hhea table caretOffset field'
+    "Caret offset value. Corresponds to the OpenType hhea table caretOffset field"
     openTypeHheaCaretSlopeRise: Any
-    'Caret slope rise value. Corresponds to the OpenType hhea table caretSlopeRise field'
+    "Caret slope rise value. Corresponds to the OpenType hhea table caretSlopeRise field"
     openTypeHheaCaretSlopeRun: Any
-    'Caret slope run value. Corresponds to the OpenType hhea table caretSlopeRun field'
+    "Caret slope run value. Corresponds to the OpenType hhea table caretSlopeRun field"
     openTypeHheaDescender: Any
-    'Descender value. Corresponds to the OpenType hhea table Descender field'
+    "Descender value. Corresponds to the OpenType hhea table Descender field"
     openTypeHheaLineGap: Any
-    'Line gap value. Corresponds to the OpenType hhea table LineGap field'
+    "Line gap value. Corresponds to the OpenType hhea table LineGap field"
     openTypeNameCompatibleFullName: Any
-    'Compatible full name. Corresponds to the OpenType name table name ID 18'
+    "Compatible full name. Corresponds to the OpenType name table name ID 18"
     openTypeNameDescription: Any
-    'Description of the font. Corresponds to the OpenType name table name ID 10'
+    "Description of the font. Corresponds to the OpenType name table name ID 10"
     openTypeNameDesigner: Any
-    'Designer name. Corresponds to the OpenType name table name ID 9'
+    "Designer name. Corresponds to the OpenType name table name ID 9"
     openTypeNameDesignerURL: Any
-    'URL for the designer. Corresponds to the OpenType name table name ID 12'
+    "URL for the designer. Corresponds to the OpenType name table name ID 12"
     openTypeNameLicense: Any
-    'License text. Corresponds to the OpenType name table name ID 13'
+    "License text. Corresponds to the OpenType name table name ID 13"
     openTypeNameLicenseURL: Any
-    'URL for the license. Corresponds to the OpenType name table name ID 14'
+    "URL for the license. Corresponds to the OpenType name table name ID 14"
     openTypeNameManufacturer: Any
-    'Manufacturer name. Corresponds to the OpenType name table name ID 8'
+    "Manufacturer name. Corresponds to the OpenType name table name ID 8"
     openTypeNameManufacturerURL: Any
-    'Manufacturer URL. Corresponds to the OpenType name table name ID 11'
+    "Manufacturer URL. Corresponds to the OpenType name table name ID 11"
     openTypeNamePreferredFamilyName: Any
-    'Preferred family name. Corresponds to the OpenType name table name ID 16'
+    "Preferred family name. Corresponds to the OpenType name table name ID 16"
     openTypeNamePreferredSubfamilyName: Any
-    'Preferred subfamily name. Corresponds to the OpenType name table name ID 17'
+    "Preferred subfamily name. Corresponds to the OpenType name table name ID 17"
     openTypeNameSampleText: Any
-    'Sample text. Corresponds to the OpenType name table name ID 20'
+    "Sample text. Corresponds to the OpenType name table name ID 20"
     openTypeNameUniqueID: Any
-    'Unique ID string. Corresponds to the OpenType name table name ID 3'
+    "Unique ID string. Corresponds to the OpenType name table name ID 3"
     openTypeNameVersion: Any
-    'Version string. Corresponds to the OpenType name table name ID 5'
+    "Version string. Corresponds to the OpenType name table name ID 5"
     openTypeNameWWSFamilyName: Any
-    'WWS family name. Corresponds to the OpenType name table name ID 21'
+    "WWS family name. Corresponds to the OpenType name table name ID 21"
     openTypeNameWWSSubfamilyName: Any
-    'WWS Subfamily name. Corresponds to the OpenType name table name ID 22'
+    "WWS Subfamily name. Corresponds to the OpenType name table name ID 22"
     openTypeOS2CodePageRanges: Any
-    'A list of bit numbers that are supported code page ranges in the font. Corresponds to the OpenType OS/2 table ulCodePageRange1 and ulCodePageRange2 fields'
+    "A list of bit numbers that are supported code page ranges in the font. Corresponds to the OpenType OS/2 table ulCodePageRange1 and ulCodePageRange2 fields"
     openTypeOS2FamilyClass: Any
-    'Two integers representing the IBM font class and font subclass of the font. The first number, representing the class ID, should be in the range 0-14. The second number, representing the subclass, should be in the range 0-15. Corresponds to the OpenType OS/2 table sFamilyClass field'
+    "Two integers representing the IBM font class and font subclass of the font. The first number, representing the class ID, should be in the range 0-14. The second number, representing the subclass, should be in the range 0-15. Corresponds to the OpenType OS/2 table sFamilyClass field"
     openTypeOS2Panose: Any
-    'The list should contain 10 integers that represent the setting for each category in the Panose specification. This corresponds to the OpenType OS/2 table Panose field'
+    "The list should contain 10 integers that represent the setting for each category in the Panose specification. This corresponds to the OpenType OS/2 table Panose field"
     openTypeOS2Selection: Any
-    'A list of bit numbers indicating the bits that should be set in fsSelection. Corresponds to the OpenType OS/2 table selection field'
+    "A list of bit numbers indicating the bits that should be set in fsSelection. Corresponds to the OpenType OS/2 table selection field"
     openTypeOS2StrikeoutPosition: Any
-    'Strikeout position. Corresponds to the OpenType OS/2 table yStrikeoutPosition field'
+    "Strikeout position. Corresponds to the OpenType OS/2 table yStrikeoutPosition field"
     openTypeOS2StrikeoutSize: Any
-    'Strikeout size. Corresponds to the OpenType OS/2 table yStrikeoutSize field'
+    "Strikeout size. Corresponds to the OpenType OS/2 table yStrikeoutSize field"
     openTypeOS2SubscriptXOffset: Any
-    'Subscript x offset. Corresponds to the OpenType OS/2 table ySubscriptXOffset field'
+    "Subscript x offset. Corresponds to the OpenType OS/2 table ySubscriptXOffset field"
     openTypeOS2SubscriptXSize: Any
-    'Subscript horizontal font size. Corresponds to the OpenType OS/2 table ySubscriptXSize field'
+    "Subscript horizontal font size. Corresponds to the OpenType OS/2 table ySubscriptXSize field"
     openTypeOS2SubscriptYOffset: Any
-    'Subscript y offset. Corresponds to the OpenType OS/2 table ySubscriptYOffset field'
+    "Subscript y offset. Corresponds to the OpenType OS/2 table ySubscriptYOffset field"
     openTypeOS2SubscriptYSize: Any
-    'Subscript vertical font size. Corresponds to the OpenType OS/2 table ySubscriptYSize field'
+    "Subscript vertical font size. Corresponds to the OpenType OS/2 table ySubscriptYSize field"
     openTypeOS2SuperscriptXOffset: Any
-    'Superscript x offset. Corresponds to the OpenType OS/2 table ySuperscriptXOffset field'
+    "Superscript x offset. Corresponds to the OpenType OS/2 table ySuperscriptXOffset field"
     openTypeOS2SuperscriptXSize: Any
-    'Superscript horizontal font size. Corresponds to the OpenType OS/2 table ySuperscriptXSize field'
+    "Superscript horizontal font size. Corresponds to the OpenType OS/2 table ySuperscriptXSize field"
     openTypeOS2SuperscriptYOffset: Any
-    'Superscript y offset. Corresponds to the OpenType OS/2 table ySuperscriptYOffset field'
+    "Superscript y offset. Corresponds to the OpenType OS/2 table ySuperscriptYOffset field"
     openTypeOS2SuperscriptYSize: Any
-    'Superscript vertical font size. Corresponds to the OpenType OS/2 table ySuperscriptYSize field'
+    "Superscript vertical font size. Corresponds to the OpenType OS/2 table ySuperscriptYSize field"
     openTypeOS2Type: Any
-    'A list of bit numbers indicating the embedding type. Corresponds to the OpenType OS/2 table fsType field'
+    "A list of bit numbers indicating the embedding type. Corresponds to the OpenType OS/2 table fsType field"
     openTypeOS2TypoAscender: Any
-    'Ascender value. Corresponds to the OpenType OS/2 table sTypoAscender field'
+    "Ascender value. Corresponds to the OpenType OS/2 table sTypoAscender field"
     openTypeOS2TypoDescender: Any
-    'Descender value. Corresponds to the OpenType OS/2 table sTypoDescender field'
+    "Descender value. Corresponds to the OpenType OS/2 table sTypoDescender field"
     openTypeOS2TypoLineGap: Any
-    'Line gap value. Corresponds to the OpenType OS/2 table sTypoLineGap field'
+    "Line gap value. Corresponds to the OpenType OS/2 table sTypoLineGap field"
     openTypeOS2UnicodeRanges: Any
-    'A list of bit numbers that are supported Unicode ranges in the font. Corresponds to the OpenType OS/2 table ulUnicodeRange1, ulUnicodeRange2, ulUnicodeRange3 and ulUnicodeRange4 fields'
+    "A list of bit numbers that are supported Unicode ranges in the font. Corresponds to the OpenType OS/2 table ulUnicodeRange1, ulUnicodeRange2, ulUnicodeRange3 and ulUnicodeRange4 fields"
     openTypeOS2VendorID: Any
-    'Four character identifier for the creator of the font. Corresponds to the OpenType OS/2 table achVendID field'
+    "Four character identifier for the creator of the font. Corresponds to the OpenType OS/2 table achVendID field"
     openTypeOS2WeightClass: Any
-    'Weight class value. Must be a positive integer. Corresponds to the OpenType OS/2 table usWeightClass field'
+    "Weight class value. Must be a positive integer. Corresponds to the OpenType OS/2 table usWeightClass field"
     openTypeOS2WidthClass: Any
-    'Width class value. Must be in the range 1-9. Corresponds to the OpenType OS/2 table usWidthClass field'
+    "Width class value. Must be in the range 1-9. Corresponds to the OpenType OS/2 table usWidthClass field"
     openTypeOS2WinAscent: Any
-    'Ascender value. Corresponds to the OpenType OS/2 table usWinAscent field'
+    "Ascender value. Corresponds to the OpenType OS/2 table usWinAscent field"
     openTypeOS2WinDescent: Any
-    'Descender value. Corresponds to the OpenType OS/2 table usWinDescent field'
+    "Descender value. Corresponds to the OpenType OS/2 table usWinDescent field"
     openTypeVheaCaretOffset: Any
-    'Caret offset value. Corresponds to the OpenType vhea table caretOffset field'
+    "Caret offset value. Corresponds to the OpenType vhea table caretOffset field"
     openTypeVheaCaretSlopeRise: Any
-    'Caret slope rise value. Corresponds to the OpenType vhea table caretSlopeRise field'
+    "Caret slope rise value. Corresponds to the OpenType vhea table caretSlopeRise field"
     openTypeVheaCaretSlopeRun: Any
-    'Caret slope run value. Corresponds to the OpenType vhea table caretSlopeRun field'
+    "Caret slope run value. Corresponds to the OpenType vhea table caretSlopeRun field"
     openTypeVheaVertTypoAscender: Any
-    'Ascender value. Corresponds to the OpenType vhea table vertTypoAscender field'
+    "Ascender value. Corresponds to the OpenType vhea table vertTypoAscender field"
     openTypeVheaVertTypoDescender: Any
-    'Descender value. Corresponds to the OpenType vhea table vertTypoDescender field'
+    "Descender value. Corresponds to the OpenType vhea table vertTypoDescender field"
     openTypeVheaVertTypoLineGap: Any
-    'Line gap value. Corresponds to the OpenType vhea table vertTypoLineGap field'
+    "Line gap value. Corresponds to the OpenType vhea table vertTypoLineGap field"
     postscriptBlueFuzz: Any
-    'BlueFuzz value. This corresponds to the Type 1/CFF BlueFuzz field'
+    "BlueFuzz value. This corresponds to the Type 1/CFF BlueFuzz field"
     postscriptBlueScale: Any
-    'BlueScale value. This corresponds to the Type 1/CFF BlueScale field'
+    "BlueScale value. This corresponds to the Type 1/CFF BlueScale field"
     postscriptBlueShift: Any
-    'BlueShift value. This corresponds to the Type 1/CFF BlueShift field'
+    "BlueShift value. This corresponds to the Type 1/CFF BlueShift field"
     postscriptBlueValues: Any
-    'A list of up to 14 integers or floats specifying the values that should be in the Type 1/CFF BlueValues field'
+    "A list of up to 14 integers or floats specifying the values that should be in the Type 1/CFF BlueValues field"
     postscriptDefaultCharacter: Any
-    'The name of the glyph that should be used as the default character in PFM files'
+    "The name of the glyph that should be used as the default character in PFM files"
     postscriptDefaultWidthX: Any
-    'Default width for glyphs'
+    "Default width for glyphs"
     postscriptFamilyBlues: Any
-    'A list of up to 14 integers or floats specifying the values that should be in the Type 1/CFF FamilyBlues field'
+    "A list of up to 14 integers or floats specifying the values that should be in the Type 1/CFF FamilyBlues field"
     postscriptFamilyOtherBlues: Any
-    'A list of up to 10 integers or floats specifying the values that should be in the Type 1/CFF FamilyOtherBlues field'
+    "A list of up to 10 integers or floats specifying the values that should be in the Type 1/CFF FamilyOtherBlues field"
     postscriptFontName: Any
-    'Name to be used for the FontName field in Type 1/CFF table'
+    "Name to be used for the FontName field in Type 1/CFF table"
     postscriptForceBold: Any
-    'Indicates how the Type 1/CFF ForceBold field should be set'
+    "Indicates how the Type 1/CFF ForceBold field should be set"
     postscriptFullName: Any
-    'Name to be used for the FullName field in Type 1/CFF table'
+    "Name to be used for the FullName field in Type 1/CFF table"
     postscriptIsFixedPitch: Any
-    'Indicates if the font is monospaced. A compiler could calculate this automatically, but the designer may wish to override this setting. This corresponds to the Type 1/CFF isFixedPitched field'
+    "Indicates if the font is monospaced. A compiler could calculate this automatically, but the designer may wish to override this setting. This corresponds to the Type 1/CFF isFixedPitched field"
     postscriptNominalWidthX: Any
-    'Nominal width for glyphs'
+    "Nominal width for glyphs"
     postscriptOtherBlues: Any
-    'A list of up to 10 integers or floats specifying the values that should be in the Type 1/CFF OtherBlues field'
+    "A list of up to 10 integers or floats specifying the values that should be in the Type 1/CFF OtherBlues field"
     postscriptSlantAngle: Any
-    'Artificial slant angle'
+    "Artificial slant angle"
     postscriptStemSnapH: Any
-    'List of horizontal stems sorted in increasing order. Up to 12 integers or floats are possible. This corresponds to the Type 1/CFF StemSnapH field'
+    "List of horizontal stems sorted in increasing order. Up to 12 integers or floats are possible. This corresponds to the Type 1/CFF StemSnapH field"
     postscriptStemSnapV: Any
-    'List of vertical stems sorted in increasing order. Up to 12 integers or floats are possible. This corresponds to the Type 1/CFF StemSnapV field'
+    "List of vertical stems sorted in increasing order. Up to 12 integers or floats are possible. This corresponds to the Type 1/CFF StemSnapV field"
     postscriptUnderlinePosition: Any
-    'Underline position value. Corresponds to the Type 1/CFF/post table UnderlinePosition field'
+    "Underline position value. Corresponds to the Type 1/CFF/post table UnderlinePosition field"
     postscriptUnderlineThickness: Any
-    'Underline thickness value. Corresponds to the Type 1/CFF/post table UnderlineThickness field'
+    "Underline thickness value. Corresponds to the Type 1/CFF/post table UnderlineThickness field"
     postscriptUniqueID: Any
-    'A unique ID number as defined in the Type 1/CFF specification'
+    "A unique ID number as defined in the Type 1/CFF specification"
     postscriptWeightName: Any
-    'A string indicating the overall weight of the font. This corresponds to the Type 1/CFF Weight field. It should be in sync with the openTypeOS2WeightClass value'
+    "A string indicating the overall weight of the font. This corresponds to the Type 1/CFF Weight field. It should be in sync with the openTypeOS2WeightClass value"
     postscriptWindowsCharacterSet: Any
-    'The Windows character set. postscriptWindowsCharacterSet Options. Possible values are 1..20'
+    "The Windows character set. postscriptWindowsCharacterSet Options. Possible values are 1..20"
     styleMapFamilyName: Any
-    'Family name used for bold, italic and bold italic style mapping'
+    "Family name used for bold, italic and bold italic style mapping"
     styleMapStyleName: Any
     "Styling link name. Perrmitted values are 'Regular', 'Italic', 'Bold', 'Bold Italic' (exactly as spelled). No other values are permitted"
     styleName: Any
-    'Style name'
+    "Style name"
     trademark: Any
-    'Trademark statement'
+    "Trademark statement"
     unitsPerEm: Any
-    'Units per em'
+    "Units per em"
     versionMajor: Any
-    'Major version'
+    "Major version"
     versionMinor: Any
-    'Minor version'
+    "Minor version"
     xHeight: Any
-    'x-height value'
+    "x-height value"
     year: Any
-    'The year the font was created'
+    "The year the font was created"
 
 class fgFontInfoDict:
     """Font info dictionaries
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgFontInfoDict, object
+    Captured native MRO: fgFontInfoDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2332,22 +2337,22 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgGaspRecord:
     """GaspRecord representation
 
-Constructors:  fgGaspRecord() - default
-  fgGaspRecord(fgGaspRecord) - copy
-  fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior) - parametric
+    Constructors:  fgGaspRecord() - default
+      fgGaspRecord(fgGaspRecord) - copy
+      fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior) - parametric
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGaspRecord, object
+    Captured native MRO: fgGaspRecord, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A gasp record. The captured declaration exposes the attributes `rangeMaxpPPEM` and the behavior constants `DOGRAY`, `GRIDFIT`, `SYMMETRIC_GRIDFIT` and `SYMMETRIC_SMOOTHING`, and the methods `addSymmetry`, `rangeGaspBehavior` and `set`. It is created as `fgGaspRecord()`, as a copy `fgGaspRecord(fgGaspRecord)` or as `fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior)`.
+    Supplemental documentation:
+    A gasp record. The captured declaration exposes the attributes `rangeMaxpPPEM` and the behavior constants `DOGRAY`, `GRIDFIT`, `SYMMETRIC_GRIDFIT` and `SYMMETRIC_SMOOTHING`, and the methods `addSymmetry`, `rangeGaspBehavior` and `set`. It is created as `fgGaspRecord()`, as a copy `fgGaspRecord(fgGaspRecord)` or as `fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior)`.
 
-Source: generated/fontgate.py: fgGaspRecord captured declaration"""
+    Source: generated/fontgate.py: fgGaspRecord captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2365,31 +2370,31 @@ Source: generated/fontgate.py: fgGaspRecord captured declaration"""
         """Native fontgate.fgGaspRecord.set; argument details are not documented."""
         ...
     DOGRAY: Any
-    '(bool)'
+    "(bool)"
     GRIDFIT: Any
-    '(bool)'
+    "(bool)"
     SYMMETRIC_GRIDFIT: Any
-    '(bool)'
+    "(bool)"
     SYMMETRIC_SMOOTHING: Any
-    '(bool)'
+    "(bool)"
     rangeMaxpPPEM: Any
-    '(int)'
+    "(int)"
 
 class fgGaspRecords:
     """list of fgGaspRecord objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGaspRecords, object
+    Captured native MRO: fgGaspRecords, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of gasp record objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of gasp record objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgGaspRecords captured declaration"""
+    Source: generated/fontgate.py: fgGaspRecords captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2410,7 +2415,7 @@ Source: generated/fontgate.py: fgGaspRecords captured declaration"""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -2420,29 +2425,29 @@ Native spelling: del; access it through getattr on the native object."""
 class fgGlyph:
     """Glyph representation
 
-Constructors:
-  fgGlyph() - default
-  fgGlyph(fgGlyph) - copy
-  fgGlyph('name') - create by name
+    Constructors:
+      fgGlyph() - default
+      fgGlyph(fgGlyph) - copy
+      fgGlyph('name') - create by name
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyph, object
+    Captured native MRO: fgGlyph, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A glyph data object. The captured declaration exposes `name`, `unicode`, `unicodes`, `width`, `anchors` and `components`. Outlines are associated with layer data rather than a contours attribute.
+    Supplemental documentation:
+    A glyph data object. The captured declaration exposes `name`, `unicode`, `unicodes`, `width`, `anchors` and `components`. Outlines are associated with layer data rather than a contours attribute.
 
-Example::
+    Example::
 
-    print(glyph.name)
-    print(glyph.unicode)
-    print(glyph.width)
+        print(glyph.name)
+        print(glyph.unicode)
+        print(glyph.width)
 
-Source: generated/fontgate.py: fgGlyph captured declaration"""
+    Source: generated/fontgate.py: fgGlyph captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2452,11 +2457,18 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
         """addUnicode(unicode) - add unicode to glyph"""
         ...
 
-    def append(self, mtx: Any=...) -> Any:
+    def append(self, mtx: Any = ...) -> Any:
         """append(fgGlyph[, mtx=fgMatrix()]) - append contours of source glyph to current glyph"""
         ...
 
-    def clear(self, contours: Any=True, components: Any=True, anchors: Any=True, guides: Any=True, hints: Any=True) -> Any:
+    def clear(
+        self,
+        contours: Any = True,
+        components: Any = True,
+        anchors: Any = True,
+        guides: Any = True,
+        hints: Any = True,
+    ) -> Any:
         """clear(contours=true, components=true, anchors=true, guides=true, hints=true) - clear glyph's data"""
         ...
 
@@ -2492,7 +2504,7 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
         """fgFontGateData fgDataCreate() - get dtFontGate data (create new one if missing)"""
         ...
 
-    def fixComposites(self, fixRotation: Any=False) -> bool:
+    def fixComposites(self, fixRotation: Any = False) -> bool:
         """bool fixComposites(fixRotation=false)"""
         ...
 
@@ -2576,7 +2588,7 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
         """update()"""
         ...
     activeLayer: Any
-    '(fgLayer) active layer or Nothing if not found'
+    "(fgLayer) active layer or Nothing if not found"
     anchors: Any
     "([ fgAnchor ]) anchor's list"
     bodyLayer: Any
@@ -2584,7 +2596,7 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
     bodyLayerStrict: Any
     "(fgLayer) layer 'Body' (create one if not found)"
     box: Any
-    '(fgRect) glyph bounding box (int values)'
+    "(fgRect) glyph bounding box (int values)"
     carets: Any
     "([ fgCaret ]) caret's list"
     components: Any
@@ -2592,27 +2604,27 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
     dict: Any
     "(fgGlyphDict) glyph's data dictionary"
     fbox: Any
-    '(fgRect) glyph bounding box (int/float values)'
+    "(fgRect) glyph bounding box (int/float values)"
     guides: Any
     "([ fgGuide ]) guide's list"
     height: Any
-    '(float) advancedHeight'
+    "(float) advancedHeight"
     hints: Any
     "([ fgHint ]) hint's list"
     id: Any
-    '(long) glyph ID'
+    "(long) glyph ID"
     image: Any
-    '(fgBitmap) first glyph image'
+    "(fgBitmap) first glyph image"
     index: Any
-    '(int) glyph index '
+    "(int) glyph index "
     kerningLeft: Any
-    '(int)'
+    "(int)"
     kerningRight: Any
-    '(int)'
+    "(int)"
     layer: Any
     "(fgLayer) working layer (if present) or None. Read-only attribute, use layerName='string'|index  to change"
     layerName: Any
-    '(string) name of the working layer name'
+    "(string) name of the working layer name"
     layers: Any
     "([ fgLayer ]) layer's list"
     leftMargin: Any
@@ -2621,41 +2633,41 @@ Source: generated/fontgate.py: fgGlyph captured declaration"""
     mark: Any
     "(int) glyph's mark value"
     mask: Any
-    '(fgGlyph/Nothing) mask glyph'
+    "(fgGlyph/Nothing) mask glyph"
     metrics: Any
-    '(fgPoint) advancedWidth and advancedHeight'
+    "(fgPoint) advancedWidth and advancedHeight"
     name: Any
-    '(string) glyph name'
+    "(string) glyph name"
     note: Any
-    '(string)'
+    "(string)"
     otInfo: Any
-    '(fgOtInfo)'
+    "(fgOtInfo)"
     parent: Any
-    '(fgFont) parent font for glyph'
+    "(fgFont) parent font for glyph"
     rightMargin: Any
     unicode: Any
     "(int/Nothing) first glyph's unicode or Nothing if unicodes aren't defined"
     unicodes: Any
     "([ int ]) unicode's list"
     vsb: Any
-    '(float) vsb'
+    "(float) vsb"
     width: Any
-    '(float) advancedWidth'
+    "(float) advancedWidth"
 
 class fgGlyphData:
     """GlyphData representation
 
-Constructors:
-  fgGlyphData() - default
-  fgGlyphData(fgGlyphData) - copy
+    Constructors:
+      fgGlyphData() - default
+      fgGlyphData(fgGlyphData) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyphData, object
+    Captured native MRO: fgGlyphData, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2669,7 +2681,9 @@ Create and return a new object.  See help(type) for accurate signature."""
         """bool bad() - return true if status isn't gdsOK"""
         ...
 
-    def boundingBox(self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool) -> fgRect:
+    def boundingBox(
+        self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool
+    ) -> fgRect:
         """fgRect boundingBox(fgGlyphsR, fgMatrix, bool prepareExport) - calculate bounding box"""
         ...
 
@@ -2732,18 +2746,18 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgGlyphDict:
     """Glyph dictionaries
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyphDict, object
+    Captured native MRO: fgGlyphDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-Glyph dictionaries. The captured declaration exposes the attributes `flags`, `lib`, `tags` and `values`.
+    Supplemental documentation:
+    Glyph dictionaries. The captured declaration exposes the attributes `flags`, `lib`, `tags` and `values`.
 
-Source: generated/fontgate.py: fgGlyphDict captured declaration"""
+    Source: generated/fontgate.py: fgGlyphDict captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2756,22 +2770,22 @@ Source: generated/fontgate.py: fgGlyphDict captured declaration"""
 class fgGlyphIDsSet:
     """GlyphIDs set
 
-Constructors:
-  fgGlyphIDsSet() - default
-  fgGlyphIDsSet(fgGlyphIDsSet) - copy
+    Constructors:
+      fgGlyphIDsSet() - default
+      fgGlyphIDsSet(fgGlyphIDsSet) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyphIDsSet, object
+    Captured native MRO: fgGlyphIDsSet, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A set of glyph ids. The captured declaration exposes `asList`, `clean`, `contains` (which returns a bool) and `del_`. It is created as `fgGlyphIDsSet()` or as a copy `fgGlyphIDsSet(fgGlyphIDsSet)`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A set of glyph ids. The captured declaration exposes `asList`, `clean`, `contains` (which returns a bool) and `del_`. It is created as `fgGlyphIDsSet()` or as a copy `fgGlyphIDsSet(fgGlyphIDsSet)`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgGlyphIDsSet captured declaration"""
+    Source: generated/fontgate.py: fgGlyphIDsSet captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2792,24 +2806,24 @@ Source: generated/fontgate.py: fgGlyphIDsSet captured declaration"""
     def del_(self, id: int) -> Any:
         """del(int id) - remove id from set
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
 class fgGlyphs:
     """list of fgGlyph objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyphs, object
+    Captured native MRO: fgGlyphs, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of glyph objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of glyph objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgGlyphs captured declaration"""
+    Source: generated/fontgate.py: fgGlyphs captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2830,7 +2844,7 @@ Source: generated/fontgate.py: fgGlyphs captured declaration"""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgGlyphs.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -2840,18 +2854,18 @@ Native spelling: del; access it through getattr on the native object."""
 class fgGlyphsR:
     """fgGlyphsR representation
 
-Constructors:
-  fgGlyphsR() - default
-  fgGlyphsR(fgGlyphsR) - copy
-  fgGlyphsR(fgGlyphs) - create from list(fgGlyph)
+    Constructors:
+      fgGlyphsR() - default
+      fgGlyphsR(fgGlyphsR) - copy
+      fgGlyphsR(fgGlyphs) - create from list(fgGlyph)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGlyphsR, object
+    Captured native MRO: fgGlyphsR, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2888,24 +2902,24 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgGroup:
     """Kerning/Metrics group
 
-Constructors:
-  fgGroup() - default
-  fgGroup(fgGroup) - copy
-  fgGroup( tuple('name', list(ids), mode, 'mainglyphname') ) - parametric
-           possible values for mode are 'FeaClassGroupMode', 'KernLeftGroupMode', 'KernRightGroupMode', 'KernBothSideGroupMode'
+    Constructors:
+      fgGroup() - default
+      fgGroup(fgGroup) - copy
+      fgGroup( tuple('name', list(ids), mode, 'mainglyphname') ) - parametric
+               possible values for mode are 'FeaClassGroupMode', 'KernLeftGroupMode', 'KernRightGroupMode', 'KernBothSideGroupMode'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGroup, object
+    Captured native MRO: fgGroup, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A kerning or metrics group with an int `id`, a string `name` and a `mode`. The captured mode values are `'FeaClassGroupMode'`, `'KernLeftGroupMode'`, `'KernRightGroupMode'` and `'KernBothSideGroupMode'`. The captured declaration exposes `isBoth`, `isFeaGroup`, `isLeft` and `isRight`. It is created as `fgGroup()`, as a copy `fgGroup(fgGroup)` or as `fgGroup(('name', [ids], mode, 'mainglyphname'))`.
+    Supplemental documentation:
+    A kerning or metrics group with an int `id`, a string `name` and a `mode`. The captured mode values are `'FeaClassGroupMode'`, `'KernLeftGroupMode'`, `'KernRightGroupMode'` and `'KernBothSideGroupMode'`. The captured declaration exposes `isBoth`, `isFeaGroup`, `isLeft` and `isRight`. It is created as `fgGroup()`, as a copy `fgGroup(fgGroup)` or as `fgGroup(('name', [ids], mode, 'mainglyphname'))`.
 
-Source: generated/fontgate.py: fgGroup captured declaration"""
+    Source: generated/fontgate.py: fgGroup captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -2927,26 +2941,26 @@ Source: generated/fontgate.py: fgGroup captured declaration"""
         """True if group mode is 'KernRightGroupMode' or 'KernBothSideGroupMode'"""
         ...
     id: Any
-    '(int) group id'
+    "(int) group id"
     mode: Any
     "('FeaClassGroupMode'/'KernLeftGroupMode'/'KernRightGroupMode'/'KernBothSideGroupMode') group mode"
     name: Any
-    '(string) group name'
+    "(string) group name"
 
 class fgGroups:
     """Glyph groups list
 
-Constructors:
-  fgGroups() - default
-  fgGroups(fgDataOwnerData) - parametric
+    Constructors:
+      fgGroups() - default
+      fgGroups(fgDataOwnerData) - parametric
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGroups, object
+    Captured native MRO: fgGroups, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3007,24 +3021,24 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgGuide:
     """Guide representation
 
-Constructors:
-  fgGuide() - default
-  fgGuide(fgGuide) - copy
-  fgGuide(float pos[, bool horizontal = false])
-  fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])
+    Constructors:
+      fgGuide() - default
+      fgGuide(fgGuide) - copy
+      fgGuide(float pos[, bool horizontal = false])
+      fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGuide, object
+    Captured native MRO: fgGuide, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A guide. The captured declaration exposes the attributes `color`, `horizontal`, `index`, `name`, `p0`, `p1`, `position` and `vertical`, and the method `copy`. It is created as `fgGuide()`, as a copy `fgGuide(fgGuide)`, as `fgGuide(float pos[, bool horizontal = false])` or as `fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])`.
+    Supplemental documentation:
+    A guide. The captured declaration exposes the attributes `color`, `horizontal`, `index`, `name`, `p0`, `p1`, `position` and `vertical`, and the method `copy`. It is created as `fgGuide()`, as a copy `fgGuide(fgGuide)`, as `fgGuide(float pos[, bool horizontal = false])` or as `fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])`.
 
-Source: generated/fontgate.py: fgGuide captured declaration"""
+    Source: generated/fontgate.py: fgGuide captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3034,32 +3048,32 @@ Source: generated/fontgate.py: fgGuide captured declaration"""
         """fgGuide copy() - copy object"""
         ...
     color: Any
-    '(fgColor)'
+    "(fgColor)"
     horizontal: Any
-    'True if guide is horizontal'
+    "True if guide is horizontal"
     index: Any
-    '(int) index in owner guides list'
+    "(int) index in owner guides list"
     name: Any
-    '(string) guide name'
+    "(string) guide name"
     p0: Any
-    '(fgPoint)'
+    "(fgPoint)"
     p1: Any
-    '(fgPoint)'
+    "(fgPoint)"
     position: Any
-    '(int) y value of p0, p1 if guide is horizontal, x value - if vertical, none if guide nor horizontal/vertical'
+    "(int) y value of p0, p1 if guide is horizontal, x value - if vertical, none if guide nor horizontal/vertical"
     vertical: Any
-    'True if guide is vertical'
+    "True if guide is vertical"
 
 class fgGuides:
     """list of fgGuide objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgGuides, object
+    Captured native MRO: fgGuides, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3080,7 +3094,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -3098,18 +3112,18 @@ Native spelling: del; access it through getattr on the native object."""
 class fgHint:
     """Hint representation
 
-Constructors:
-  fgHint() - default
-  fgHint(fgHint) - copy
-  fgHint(name= , v= , dv= , point0= , point1= , p0= , p1= , points0= , points1= , horizontal= )
+    Constructors:
+      fgHint() - default
+      fgHint(fgHint) - copy
+      fgHint(name= , v= , dv= , point0= , point1= , p0= , p1= , points0= , points1= , horizontal= )
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgHint, object
+    Captured native MRO: fgHint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3119,48 +3133,48 @@ Create and return a new object.  See help(type) for accurate signature."""
         """Native fontgate.fgHint.copy; argument details are not documented."""
         ...
     dv: Any
-    '(float)'
+    "(float)"
     horizontal: Any
-    '(bool)'
+    "(bool)"
     index: Any
     "(int) index from owner's hints list"
     name: Any
-    '(string) hint name'
+    "(string) hint name"
     p0: Any
-    '(float)'
+    "(float)"
     p1: Any
-    '(float)'
+    "(float)"
     point0: Any
-    '(string)'
+    "(string)"
     point1: Any
-    '(string)'
+    "(string)"
     points0: Any
-    '([int])'
+    "([int])"
     points1: Any
-    '([int])'
+    "([int])"
     v: Any
-    '(float)'
+    "(float)"
 
 class fgHintCommand:
     """HintCommand representation
 
-Constructors:
-  fgHintCommand() - default
-  fgHintCommand(fgHintCommand) - copy
-  fgHintCommand(code, index) - parametric, possible values for code are 'none'/'hintH'/'hintV'/'replace'
+    Constructors:
+      fgHintCommand() - default
+      fgHintCommand(fgHintCommand) - copy
+      fgHintCommand(code, index) - parametric, possible values for code are 'none'/'hintH'/'hintV'/'replace'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgHintCommand, object
+    Captured native MRO: fgHintCommand, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A hint command. The captured declaration exposes the attributes `code`, `index`, `pointName` and `subrIndex`. It is created as `fgHintCommand()`, as a copy `fgHintCommand(fgHintCommand)` or as `fgHintCommand(code, index)`, where the possible values for code are 'none'/'hintH'/'hintV'/'replace'.
+    Supplemental documentation:
+    A hint command. The captured declaration exposes the attributes `code`, `index`, `pointName` and `subrIndex`. It is created as `fgHintCommand()`, as a copy `fgHintCommand(fgHintCommand)` or as `fgHintCommand(code, index)`, where the possible values for code are 'none'/'hintH'/'hintV'/'replace'.
 
-Source: generated/fontgate.py: fgHintCommand captured declaration"""
+    Source: generated/fontgate.py: fgHintCommand captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3168,22 +3182,22 @@ Source: generated/fontgate.py: fgHintCommand captured declaration"""
     code: Any
     "('none'/'hintH'/'hintV'/'replace') code"
     index: Any
-    '(int)'
+    "(int)"
     pointName: Any
-    '(string)'
+    "(string)"
     subrIndex: Any
-    '(int)'
+    "(int)"
 
 class fgHintCommands:
     """list of fgHintCommand objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgHintCommands, object
+    Captured native MRO: fgHintCommands, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3204,7 +3218,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgHintCommands.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -3214,13 +3228,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgHints:
     """list of fgHint objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgHints, object
+    Captured native MRO: fgHints, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3241,7 +3255,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def getAsDict(self) -> Any:
@@ -3275,13 +3289,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgIntDict:
     """int dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgIntDict, object
+    Captured native MRO: fgIntDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3294,7 +3308,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgIntDict.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -3312,21 +3326,21 @@ Native spelling: del; access it through getattr on the native object."""
 class fgKerning:
     """Kerning representation
 
-Constructors:
-  fgKerning(fgDataOwnerData)
+    Constructors:
+      fgKerning(fgDataOwnerData)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgKerning, object
+    Captured native MRO: fgKerning, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-The kerning table of a font. The captured declaration exposes `get` and `set` for a value addressed by a pair or by a tuple of two names, `has_key`, `keys`, `values`, `items`, `asDict`, `remove` and `clear`, and the group operations `addGroup`, `deleteGroup`, `deleteAllGroups`, `renameGroup` and `hasGroupKerning`. It also exposes `getPlainPairs`, `getPlainPairsDict`, `setPlainPairs`, `scale` and the `groups` attribute.
+    Supplemental documentation:
+    The kerning table of a font. The captured declaration exposes `get` and `set` for a value addressed by a pair or by a tuple of two names, `has_key`, `keys`, `values`, `items`, `asDict`, `remove` and `clear`, and the group operations `addGroup`, `deleteGroup`, `deleteAllGroups`, `renameGroup` and `hasGroupKerning`. It also exposes `getPlainPairs`, `getPlainPairsDict`, `setPlainPairs`, `scale` and the `groups` attribute.
 
-Source: generated/fontgate.py: fgKerning captured declaration"""
+    Source: generated/fontgate.py: fgKerning captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3408,21 +3422,21 @@ Source: generated/fontgate.py: fgKerning captured declaration"""
 class fgKerningGroups:
     """Dictionary of kerning groups
 
-Constructors:
-  fgKerningGroups(fgDataOwnerData) - default
+    Constructors:
+      fgKerningGroups(fgDataOwnerData) - default
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgKerningGroups, object
+    Captured native MRO: fgKerningGroups, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A dictionary of kerning groups. The captured declaration exposes `has_key`, `keys`, `values`, `items`, `asDict`, `clear`, `remove` and `rename`. Each item is a group name with a list of glyph names and a mode.
+    Supplemental documentation:
+    A dictionary of kerning groups. The captured declaration exposes `has_key`, `keys`, `values`, `items`, `asDict`, `clear`, `remove` and `rename`. Each item is a group name with a list of glyph names and a mode.
 
-Source: generated/fontgate.py: fgKerningGroups captured declaration"""
+    Source: generated/fontgate.py: fgKerningGroups captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3448,7 +3462,7 @@ Source: generated/fontgate.py: fgKerningGroups captured declaration"""
         """list('groupName') keys()"""
         ...
 
-    def remove(self, deleteDependentKerningPairs: Any=...) -> Any:
+    def remove(self, deleteDependentKerningPairs: Any = ...) -> Any:
         """remove('groupName'[, deleteDependentKerningPairs = false])"""
         ...
 
@@ -3463,22 +3477,22 @@ Source: generated/fontgate.py: fgKerningGroups captured declaration"""
 class fgKerningObject:
     """KerningObject representation
 
-Constructors:  fgKerningObject() - default
-  fgKerningObject(fgKerningObject) - copy
-  fgKerningObject('name', mode) - mode must be one of 'glyphMode'/'groupMode'
+    Constructors:  fgKerningObject() - default
+      fgKerningObject(fgKerningObject) - copy
+      fgKerningObject('name', mode) - mode must be one of 'glyphMode'/'groupMode'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgKerningObject, object
+    Captured native MRO: fgKerningObject, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-One side of a kerning pair: a glyph or a group. The captured declaration exposes `id` (the glyph or group name) and `mode` (glyphMode or groupMode), with `asDict` and `asTuple`. Consult the retained constructor documentation for the supported creation forms.
+    Supplemental documentation:
+    One side of a kerning pair: a glyph or a group. The captured declaration exposes `id` (the glyph or group name) and `mode` (glyphMode or groupMode), with `asDict` and `asTuple`. Consult the retained constructor documentation for the supported creation forms.
 
-Source: generated/fontgate.py: fgKerningObject captured declaration"""
+    Source: generated/fontgate.py: fgKerningObject captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3492,32 +3506,32 @@ Source: generated/fontgate.py: fgKerningObject captured declaration"""
         """represent object as tuple"""
         ...
     id: Any
-    '(string) glyph or group name'
+    "(string) glyph or group name"
     mode: Any
     "('glyphMode'/'groupMode')"
 
 class fgKerningObjectPair:
     """KerningObjectPair representation
 
-Constructors:  fgKerningObjectPair() - default
-  fgKerningObjectPair(fgKerningObjectPair) - copy
-  fgKerningObjectPair( tuple(fgKerningObject, fgKerningObject) )
-  fgKerningObjectPair('nameLeft', 'nameRight')
-  fgKerningObjectPair(fgKerningObject, fgKerningObject)
-  fgKerningObjectPair('nameLeft', 'nameRight', modeLeft, modeRight) - modeLeft, modeRight must be one of 'glyphMode'/'groupMode'
+    Constructors:  fgKerningObjectPair() - default
+      fgKerningObjectPair(fgKerningObjectPair) - copy
+      fgKerningObjectPair( tuple(fgKerningObject, fgKerningObject) )
+      fgKerningObjectPair('nameLeft', 'nameRight')
+      fgKerningObjectPair(fgKerningObject, fgKerningObject)
+      fgKerningObjectPair('nameLeft', 'nameRight', modeLeft, modeRight) - modeLeft, modeRight must be one of 'glyphMode'/'groupMode'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgKerningObjectPair, object
+    Captured native MRO: fgKerningObjectPair, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A kerning pair made of a `left` and a `right` kerning object, each a glyph or a group, with `asDict` and `asTuple`. Consult the retained constructor documentation for the supported creation forms, which take names, kerning objects or a tuple of two kerning objects.
+    Supplemental documentation:
+    A kerning pair made of a `left` and a `right` kerning object, each a glyph or a group, with `asDict` and `asTuple`. Consult the retained constructor documentation for the supported creation forms, which take names, kerning objects or a tuple of two kerning objects.
 
-Source: generated/fontgate.py: fgKerningObjectPair captured declaration"""
+    Source: generated/fontgate.py: fgKerningObjectPair captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3531,34 +3545,34 @@ Source: generated/fontgate.py: fgKerningObjectPair captured declaration"""
         """represent object as tuple"""
         ...
     left: Any
-    '(fgKerningObject) - left glyph or group'
+    "(fgKerningObject) - left glyph or group"
     right: Any
-    '(fgKerningObject) - right glyph or group'
+    "(fgKerningObject) - right glyph or group"
 
 class fgLayer:
     """Layer representation
 
-Constructors:
-  fgLayer() - default
-  fgLayer(fgLayer) - copy
-  fgLayer('name') - create named layer
+    Constructors:
+      fgLayer() - default
+      fgLayer(fgLayer) - copy
+      fgLayer('name') - create named layer
 
-Math operation:
-  fgLayer + fgLayer
-  fgLayer - fgLayer
+    Math operation:
+      fgLayer + fgLayer
+      fgLayer - fgLayer
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgLayer, object
+    Captured native MRO: fgLayer, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A font-data layer exposing `name`, `anchors`, `guides` and `hints`. The captured declarations identify those collections as fgAnchors, fgGuides and fgHints. `countContours()` and `countShapes()` report contour and shape counts; `addContour()` adds an fgContour and returns an fgContour. Consult the member documentation for transformation and bounding-box arguments.
+    Supplemental documentation:
+    A font-data layer exposing `name`, `anchors`, `guides` and `hints`. The captured declarations identify those collections as fgAnchors, fgGuides and fgHints. `countContours()` and `countShapes()` report contour and shape counts; `addContour()` adds an fgContour and returns an fgContour. Consult the member documentation for transformation and bounding-box arguments.
 
-Source: generated/fontgate.py: fgLayer captured declaration"""
+    Source: generated/fontgate.py: fgLayer captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3568,7 +3582,7 @@ Source: generated/fontgate.py: fgLayer captured declaration"""
         """fgContour addContour(fgContour) - add contour to layer"""
         ...
 
-    def boundingBox(self, prepareExport: Any=...) -> Any:
+    def boundingBox(self, prepareExport: Any = ...) -> Any:
         """fgRect/Nothing boundingBox(fgMatrix[, prepareExport = false])"""
         ...
 
@@ -3640,46 +3654,46 @@ Source: generated/fontgate.py: fgLayer captured declaration"""
         """removeHints(bool horizontal)"""
         ...
 
-    def transform(self, apply: Any=...) -> Any:
+    def transform(self, apply: Any = ...) -> Any:
         """transform(const Matrix& mx[, apply = true])"""
         ...
     active: Any
-    '(bool)'
+    "(bool)"
     anchors: Any
-    '(fgAnchors)'
+    "(fgAnchors)"
     guides: Any
-    '(fgGuides)'
+    "(fgGuides)"
     hints: Any
-    '(fgHints)'
+    "(fgHints)"
     hintsProgram: Any
-    '(fgHintCommands)'
+    "(fgHintCommands)"
     locked: Any
-    '(bool)'
+    "(bool)"
     matrix: Any
-    '(fgMatrix)'
+    "(fgMatrix)"
     name: Any
-    '(string)'
+    "(string)"
     opacity: Any
-    '(float)'
+    "(float)"
     reference: Any
-    '(fgPoint)'
+    "(fgPoint)"
     service: Any
-    '(bool)'
+    "(bool)"
     visible: Any
-    '(bool)'
+    "(bool)"
     wireframe: Any
-    '(bool)'
+    "(bool)"
 
 class fgLayers:
     """list of fgLayer objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgLayers, object
+    Captured native MRO: fgLayers, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3700,7 +3714,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgLayers.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -3710,18 +3724,18 @@ Native spelling: del; access it through getattr on the native object."""
 class fgLib:
     """Dictionary with font- or glyph-related data
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgLib, object
+    Captured native MRO: fgLib, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A dictionary with font- or glyph-related data. The captured declaration exposes the methods `clear`, `get`, `hasKey`, `items`, `keys` and `update`.
+    Supplemental documentation:
+    A dictionary with font- or glyph-related data. The captured declaration exposes the methods `clear`, `get`, `hasKey`, `items`, `keys` and `update`.
 
-Source: generated/fontgate.py: fgLib captured declaration"""
+    Source: generated/fontgate.py: fgLib captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3754,13 +3768,13 @@ Source: generated/fontgate.py: fgLib captured declaration"""
 class fgMapBytes:
     """Raw data dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMapBytes, object
+    Captured native MRO: fgMapBytes, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3773,7 +3787,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgMapBytes.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -3791,49 +3805,49 @@ Native spelling: del; access it through getattr on the native object."""
 class fgMaster:
     """Anchor representation
 
-Constructors:
-  fgMaster() - default
-  fgMaster(fgMaster) - copy
-  fgMaster('name') - create with name='name'
+    Constructors:
+      fgMaster() - default
+      fgMaster(fgMaster) - copy
+      fgMaster('name') - create with name='name'
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMaster, object
+    Captured native MRO: fgMaster, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A master. The captured declaration exposes the attributes `name`, `penColor` and `position`. It is created as `fgMaster()`, as a copy `fgMaster(fgMaster)` or as `fgMaster('name')`.
+    Supplemental documentation:
+    A master. The captured declaration exposes the attributes `name`, `penColor` and `position`. It is created as `fgMaster()`, as a copy `fgMaster(fgMaster)` or as `fgMaster('name')`.
 
-Source: generated/fontgate.py: fgMaster captured declaration"""
+    Source: generated/fontgate.py: fgMaster captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     name: Any
-    '(string) - name'
+    "(string) - name"
     penColor: Any
-    '(int) - penColor'
+    "(int) - penColor"
     position: Any
-    '(fgDesignPosition)'
+    "(fgDesignPosition)"
 
 class fgMasters:
     """list of fgMaster objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMasters, object
+    Captured native MRO: fgMasters, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A list of fgMaster objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
+    Supplemental documentation:
+    A list of fgMaster objects. The captured declaration exposes `append`, `asList`, `clean`, `del_` and `insert`. The native spelling of `del_` is del, which the capture says to reach through getattr on the native object.
 
-Source: generated/fontgate.py: fgMasters captured declaration"""
+    Source: generated/fontgate.py: fgMasters captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3854,7 +3868,7 @@ Source: generated/fontgate.py: fgMasters captured declaration"""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -3864,27 +3878,27 @@ Native spelling: del; access it through getattr on the native object."""
 class fgMatrix:
     """Transformation matrix representation
 
-Constructors:
-  fgMatrix() - default
-  fgMatrix(fgMatrix) - copy
-  fgMatrix(float m11, float m12, float m21, float m22, float dx, float dy)
+    Constructors:
+      fgMatrix() - default
+      fgMatrix(fgMatrix) - copy
+      fgMatrix(float m11, float m12, float m21, float m22, float dx, float dy)
 
-Math operation:
-  fgMatrix * fgMatrix
-  
+    Math operation:
+      fgMatrix * fgMatrix
 
-Native bases: object
 
-Captured native MRO: fgMatrix, object
+    Native bases: object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Captured native MRO: fgMatrix, object
 
-Supplemental documentation:
-A transformation matrix with the attributes `m11`, `m12`, `m21`, `m22`, `dx` and `dy`. The captured declaration exposes `asDict`, `asTuple`, `assign`, `determinant`, `invert`, `inverted`, `invertible`, `noMove`, `noRotate`, `noScale`, `scale`, `slant` and `standard`. It is created as `fgMatrix()`, as a copy `fgMatrix(fgMatrix)` or as `fgMatrix(m11, m12, m21, m22, dx, dy)`; two matrices combine with `fgMatrix * fgMatrix`.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Source: generated/fontgate.py: fgMatrix captured declaration"""
+    Supplemental documentation:
+    A transformation matrix with the attributes `m11`, `m12`, `m21`, `m22`, `dx` and `dy`. The captured declaration exposes `asDict`, `asTuple`, `assign`, `determinant`, `invert`, `inverted`, `invertible`, `noMove`, `noRotate`, `noScale`, `scale`, `slant` and `standard`. It is created as `fgMatrix()`, as a copy `fgMatrix(fgMatrix)` or as `fgMatrix(m11, m12, m21, m22, dx, dy)`; two matrices combine with `fgMatrix * fgMatrix`.
+
+    Source: generated/fontgate.py: fgMatrix captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3951,18 +3965,18 @@ Source: generated/fontgate.py: fgMatrix captured declaration"""
 class fgMaxP:
     """fgMaxP representation
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMaxP, object
+    Captured native MRO: fgMaxP, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-The maxp table values. The captured declaration exposes the attributes `maxFunctionDefs`, `maxInstructionDefs`, `maxStackElements`, `maxStorage`, `maxTwilightPoints` and `maxZones`, and the methods `asDict` and `asTuple`.
+    Supplemental documentation:
+    The maxp table values. The captured declaration exposes the attributes `maxFunctionDefs`, `maxInstructionDefs`, `maxStackElements`, `maxStorage`, `maxTwilightPoints` and `maxZones`, and the methods `asDict` and `asTuple`.
 
-Source: generated/fontgate.py: fgMaxP captured declaration"""
+    Source: generated/fontgate.py: fgMaxP captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -3985,22 +3999,22 @@ Source: generated/fontgate.py: fgMaxP captured declaration"""
 class fgMetricsClass:
     """MetricsClass representation
 
-Constructors:
-  fgMetricsClass() - default
-  fgMetricsClass(fgMetricsClass) - copy
+    Constructors:
+      fgMetricsClass() - default
+      fgMetricsClass(fgMetricsClass) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMetricsClass, object
+    Captured native MRO: fgMetricsClass, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A metrics class. The captured declaration exposes the attributes `glyphs`, `keyGlyphName`, `left`, `name`, `right` and `width`, and the method `hasGlyph`. It is created as `fgMetricsClass()` or as a copy `fgMetricsClass(fgMetricsClass)`.
+    Supplemental documentation:
+    A metrics class. The captured declaration exposes the attributes `glyphs`, `keyGlyphName`, `left`, `name`, `right` and `width`, and the method `hasGlyph`. It is created as `fgMetricsClass()` or as a copy `fgMetricsClass(fgMetricsClass)`.
 
-Source: generated/fontgate.py: fgMetricsClass captured declaration"""
+    Source: generated/fontgate.py: fgMetricsClass captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4014,26 +4028,26 @@ Source: generated/fontgate.py: fgMetricsClass captured declaration"""
         """'keyGlyphName' keyGlyphName()"""
         ...
     glyphs: Any
-    '(fgGlyphIDsSet)'
+    "(fgGlyphIDsSet)"
     left: Any
-    '(bool)'
+    "(bool)"
     name: Any
-    '(string)'
+    "(string)"
     right: Any
-    '(bool)'
+    "(bool)"
     width: Any
-    '(bool)'
+    "(bool)"
 
 class fgMetricsClasses:
     """list of fgMetricsClass objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgMetricsClasses, object
+    Captured native MRO: fgMetricsClasses, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4054,7 +4068,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgMetricsClasses.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -4064,13 +4078,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgNametable:
     """NameTable - unicode->name translation and vice versa
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgNametable, object
+    Captured native MRO: fgNametable, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4096,29 +4110,29 @@ Create and return a new object.  See help(type) for accurate signature."""
         """int unc('glyphName')"""
         ...
     loaded: Any
-    '(bool)'
+    "(bool)"
 
 class fgNode:
     """Node representation
 
-Constructors:
-  fgNode() - default
-  fgNode(fgNode) - copy
-  fgNode('Move'/'On'/'Off'/'Curve', fgPoint[, smooth=false])
-  fgNode('Move'/'On'/'Off'/'Curve', fgPoint, 'name'[, smooth=false])
+    Constructors:
+      fgNode() - default
+      fgNode(fgNode) - copy
+      fgNode('Move'/'On'/'Off'/'Curve', fgPoint[, smooth=false])
+      fgNode('Move'/'On'/'Off'/'Curve', fgPoint, 'name'[, smooth=false])
 
-Math operation:
-  fgNode + fgNode
-  fgNode - fgNode
-  fgNode * float
+    Math operation:
+      fgNode + fgNode
+      fgNode - fgNode
+      fgNode * float
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgNode, object
+    Captured native MRO: fgNode, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4176,26 +4190,26 @@ Create and return a new object.  See help(type) for accurate signature."""
         """transform(fgMatrix)"""
         ...
     flags: Any
-    '(int)'
+    "(int)"
     kind: Any
     "('Move'/'On'/'Off'/'Curve')"
     name: Any
-    '(string)'
+    "(string)"
     point: Any
-    '(fgPoint)'
+    "(fgPoint)"
     smooth: Any
-    '(bool)'
+    "(bool)"
 
 class fgNodes:
     """list of fgNode objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgNodes, object
+    Captured native MRO: fgNodes, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4216,7 +4230,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgNodes.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -4226,17 +4240,17 @@ Native spelling: del; access it through getattr on the native object."""
 class fgOTLayout:
     """OpenType Layout representation
 
-Constructors:
-  fgOTLayout(fgDataOwnerData)
-  fgOTLayout(fgFont)
+    Constructors:
+      fgOTLayout(fgDataOwnerData)
+      fgOTLayout(fgFont)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOTLayout, object
+    Captured native MRO: fgOTLayout, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4277,13 +4291,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_AutoMetrics:
     """fgOpt_AutoMetrics options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_AutoMetrics, object
+    Captured native MRO: fgOpt_AutoMetrics, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4295,13 +4309,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_EOTExport:
     """fgOpt_EOTExport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_EOTExport, object
+    Captured native MRO: fgOpt_EOTExport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4312,13 +4326,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_ExpandKerning:
     """fgOpt_ExpandKerning options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_ExpandKerning, object
+    Captured native MRO: fgOpt_ExpandKerning, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4336,13 +4350,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_Font:
     """fgOpt_Font options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_Font, object
+    Captured native MRO: fgOpt_Font, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4365,13 +4379,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_KerningOptions:
     """fgOpt_KerningOptions options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_KerningOptions, object
+    Captured native MRO: fgOpt_KerningOptions, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4382,13 +4396,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_OTExport:
     """fgOpt_OTExport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_OTExport, object
+    Captured native MRO: fgOpt_OTExport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4403,7 +4417,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     autohintGlyphs: Any
     autohinterMode: Any
     autohintingMode: Any
-    'Compatibility alias for autohinterMode'
+    "Compatibility alias for autohinterMode"
     autotrace: Any
     cff: Any
     cff_adobe: Any
@@ -4446,13 +4460,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_OTExportFeaFile:
     """fgOpt_OTExportFeaFile options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_OTExportFeaFile, object
+    Captured native MRO: fgOpt_OTExportFeaFile, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4467,13 +4481,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_OTImport:
     """fgOpt_OTImport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_OTImport, object
+    Captured native MRO: fgOpt_OTImport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4495,13 +4509,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_Optimize:
     """fgOpt_Optimize options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_Optimize, object
+    Captured native MRO: fgOpt_Optimize, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4512,13 +4526,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_T1Autohint:
     """fgOpt_T1Autohint options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_T1Autohint, object
+    Captured native MRO: fgOpt_T1Autohint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4541,13 +4555,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_T1Export:
     """fgOpt_T1Export options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_T1Export, object
+    Captured native MRO: fgOpt_T1Export, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4575,13 +4589,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_T1Import:
     """fgOpt_T1Import options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_T1Import, object
+    Captured native MRO: fgOpt_T1Import, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4595,13 +4609,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_TTAutohint:
     """fgOpt_TTAutohint options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_TTAutohint, object
+    Captured native MRO: fgOpt_TTAutohint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4619,13 +4633,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_TTFAutohint:
     """fgOpt_TTFAutohint options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_TTFAutohint, object
+    Captured native MRO: fgOpt_TTFAutohint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4656,13 +4670,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_UfoFontExport:
     """fgOpt_UfoFontExport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_UfoFontExport, object
+    Captured native MRO: fgOpt_UfoFontExport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4675,13 +4689,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_UfoFontImport:
     """fgOpt_UfoFontImport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_UfoFontImport, object
+    Captured native MRO: fgOpt_UfoFontImport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4693,13 +4707,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_VfbExport:
     """fgOpt_VfbExport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_VfbExport, object
+    Captured native MRO: fgOpt_VfbExport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4709,13 +4723,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_VfbImport:
     """fgOpt_VfbImport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_VfbImport, object
+    Captured native MRO: fgOpt_VfbImport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4727,13 +4741,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOpt_WOFFExport:
     """fgOpt_WOFFExport options page
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOpt_WOFFExport, object
+    Captured native MRO: fgOpt_WOFFExport, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4742,13 +4756,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOptions:
     """FontGate options
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOptions, object
+    Captured native MRO: fgOptions, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4768,17 +4782,17 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgOtInfo:
     """OT Info representation
 
-Constructors:
-  fgOtInfo() - default
-  fgOtInfo(fgOtInfo) - copy
+    Constructors:
+      fgOtInfo() - default
+      fgOtInfo(fgOtInfo) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOtInfo, object
+    Captured native MRO: fgOtInfo, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4786,62 +4800,62 @@ Create and return a new object.  See help(type) for accurate signature."""
     glyphClass: Any
     "('Unspecified'/'Simple'/'Ligature'/'Mark'/'Component')"
     markClass: Any
-    '(int)'
+    "(int)"
     otClasses: Any
-    '( [ int ] )'
+    "( [ int ] )"
 
 class fgOtValue:
     """OT Value representation
 
-Constructors:
-  fgOtValue() - default
-  fgOtValue(fgOtValue) - copy
-  fgOtValue(float) - by float value
-  fgOtValue(int/long) - by int/long value
+    Constructors:
+      fgOtValue() - default
+      fgOtValue(fgOtValue) - copy
+      fgOtValue(float) - by float value
+      fgOtValue(int/long) - by int/long value
 
-Math operation:
-  fgOtValue + fgOtValue
-  fgOtValue - fgOtValue
-  fgOtValue * float
+    Math operation:
+      fgOtValue + fgOtValue
+      fgOtValue - fgOtValue
+      fgOtValue * float
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgOtValue, object
+    Captured native MRO: fgOtValue, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-An OpenType value. The captured declaration exposes the attributes `coordinate`, `deviceTable` and `point_index`. It is created as `fgOtValue()`, as a copy `fgOtValue(fgOtValue)`, from a float as `fgOtValue(float)` or from an int or long as `fgOtValue(int/long)`. The captured math operations are `fgOtValue + fgOtValue`, `fgOtValue - fgOtValue` and `fgOtValue * float`.
+    Supplemental documentation:
+    An OpenType value. The captured declaration exposes the attributes `coordinate`, `deviceTable` and `point_index`. It is created as `fgOtValue()`, as a copy `fgOtValue(fgOtValue)`, from a float as `fgOtValue(float)` or from an int or long as `fgOtValue(int/long)`. The captured math operations are `fgOtValue + fgOtValue`, `fgOtValue - fgOtValue` and `fgOtValue * float`.
 
-Source: generated/fontgate.py: fgOtValue captured declaration"""
+    Source: generated/fontgate.py: fgOtValue captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
     coordinate: Any
-    '(float)'
+    "(float)"
     deviceTable: Any
-    '(fgDeviceRecords)'
+    "(fgDeviceRecords)"
     point_index: Any
-    '(int)'
+    "(int)"
 
 class fgPackages:
     """Font packages representation
 
-Constructors:
-  fgPackages() - default
-  fgPackages(fgPackages) - copy
-  fgPackages('pathToFontFileOrFolder')
+    Constructors:
+      fgPackages() - default
+      fgPackages(fgPackages) - copy
+      fgPackages('pathToFontFileOrFolder')
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgPackages, object
+    Captured native MRO: fgPackages, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4878,22 +4892,22 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgPen:
     """Pen representation
 
-Constructors:
-  fgPen(fgGlyph) - default
-  fgPen(fgPen) - copy
+    Constructors:
+      fgPen(fgGlyph) - default
+      fgPen(fgPen) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgPen, object
+    Captured native MRO: fgPen, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A pen with a bool `smooth` attribute. The captured declaration exposes `beginPath`, `closePath`, `curveTo`, `curveToOne`, `endPath`, `lineTo`, `moveTo` and `qCurveToOne`. It is created as `fgPen(fgGlyph)` or as a copy `fgPen(fgPen)`.
+    Supplemental documentation:
+    A pen with a bool `smooth` attribute. The captured declaration exposes `beginPath`, `closePath`, `curveTo`, `curveToOne`, `endPath`, `lineTo`, `moveTo` and `qCurveToOne`. It is created as `fgPen(fgGlyph)` or as a copy `fgPen(fgPen)`.
 
-Source: generated/fontgate.py: fgPen captured declaration"""
+    Source: generated/fontgate.py: fgPen captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4931,40 +4945,40 @@ Source: generated/fontgate.py: fgPen captured declaration"""
         """qCurveToOne(fgPoint, fgPoint)"""
         ...
     smooth: Any
-    '(bool)'
+    "(bool)"
 
 class fgPoint:
     """Point representation
 
-Constructors:
-  fgPoint() - default
-  fgPoint(fgPoint) - copy
-  fgPoint(float x)
-  fgPoint(tuple(float x, float y))
-  fgPoint(float x, float y)
+    Constructors:
+      fgPoint() - default
+      fgPoint(fgPoint) - copy
+      fgPoint(float x)
+      fgPoint(tuple(float x, float y))
+      fgPoint(float x, float y)
 
-Math Operations:
-  fgPoint + fgPoint
-  fgPoint - fgPoint
-  fgPoint * fgPoint
-  fgPoint * float - vector product
-  fgPoint / float
-  fgPoint << fgPoint - True if first point is less or equal to second
-  fgPoint >> fgPoint - True if first point is greater or equal to second
-  fgPoint ^ fgPoint - scalar product
+    Math Operations:
+      fgPoint + fgPoint
+      fgPoint - fgPoint
+      fgPoint * fgPoint
+      fgPoint * float - vector product
+      fgPoint / float
+      fgPoint << fgPoint - True if first point is less or equal to second
+      fgPoint >> fgPoint - True if first point is greater or equal to second
+      fgPoint ^ fgPoint - scalar product
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgPoint, object
+    Captured native MRO: fgPoint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A two-dimensional point. The captured declaration exposes the coordinates `x` and `y` and the native vector operations. The captured fgPoint has no point type attribute. Read `x` and `y` or use `asTuple` to inspect coordinates.
+    Supplemental documentation:
+    A two-dimensional point. The captured declaration exposes the coordinates `x` and `y` and the native vector operations. The captured fgPoint has no point type attribute. Read `x` and `y` or use `asTuple` to inspect coordinates.
 
-Source: generated/fontgate.py: fgPoint captured declaration"""
+    Source: generated/fontgate.py: fgPoint captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -4994,7 +5008,7 @@ Source: generated/fontgate.py: fgPoint captured declaration"""
         """clear()"""
         ...
 
-    def close_to(self, d: Any=...) -> bool:
+    def close_to(self, d: Any = ...) -> bool:
         """bool close_to(fgPoint[, d=0.00001])"""
         ...
 
@@ -5082,38 +5096,38 @@ Source: generated/fontgate.py: fgPoint captured declaration"""
         """bool zero()"""
         ...
     x: Any
-    '(float)'
+    "(float)"
     y: Any
-    '(float)'
+    "(float)"
 
 class fgPointU:
     """PointU representation
 
-Constructors:
-  fgPointU() - default
-  fgPointU(fgPoint) - copy
-  fgPointU(fgPointU) - copy
-  fgPointU(fgPoint, float u)
-  fgPointU(tuple(float x, float y, float u))
-  fgPointU(float x, float y, float u)
+    Constructors:
+      fgPointU() - default
+      fgPointU(fgPoint) - copy
+      fgPointU(fgPointU) - copy
+      fgPointU(fgPoint, float u)
+      fgPointU(tuple(float x, float y, float u))
+      fgPointU(float x, float y, float u)
 
-Math Operations:
-  fgPointU + fgPoint/fgPointU
-  fgPointU - fgPoint/fgPointU
-  fgPointU * fgPoint/fgPointU
-  fgPointU * float - vector product
-  fgPointU / float
-  fgPointU << fgPointU - True if first point is less or equal to second
-  fgPointU >> fgPointU - True if first point is greater or equal to second
-  fgPointU ^ fgPointU - scalar product
+    Math Operations:
+      fgPointU + fgPoint/fgPointU
+      fgPointU - fgPoint/fgPointU
+      fgPointU * fgPoint/fgPointU
+      fgPointU * float - vector product
+      fgPointU / float
+      fgPointU << fgPointU - True if first point is less or equal to second
+      fgPointU >> fgPointU - True if first point is greater or equal to second
+      fgPointU ^ fgPointU - scalar product
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgPointU, object
+    Captured native MRO: fgPointU, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5143,7 +5157,7 @@ Create and return a new object.  See help(type) for accurate signature."""
         """clear()"""
         ...
 
-    def close_to(self, d: Any=...) -> bool:
+    def close_to(self, d: Any = ...) -> bool:
         """bool close_to(fgPointU[, d=0.00001])"""
         ...
 
@@ -5231,41 +5245,41 @@ Create and return a new object.  See help(type) for accurate signature."""
         """bool zero()"""
         ...
     u: Any
-    '(float)'
+    "(float)"
     x: Any
-    '(float)'
+    "(float)"
     y: Any
-    '(float)'
+    "(float)"
 
 class fgRect:
     """Rectangle representation
 
-Constructors:
-  fgRect() - default
-  fgRect(fgRect) - copy
-  fgRect(fgPoint, fgPoint)
-  fgRect(fgPoint, fgPoint, bool empty)
-  fgRect(float x1, float y1, float x2, float y2)
+    Constructors:
+      fgRect() - default
+      fgRect(fgRect) - copy
+      fgRect(fgPoint, fgPoint)
+      fgRect(fgPoint, fgPoint, bool empty)
+      fgRect(float x1, float y1, float x2, float y2)
 
-Math Operations:
-  fgRect + fgPoint
-  fgRect + fgRect
-  fgRect + float
-  fgRect - fgPoint
-  fgRect - fgRect
-  fgRect - float
-  fgRect * float
-  fgRect / float
-  fgRect & fgRect
-  fgRect | fgRect
+    Math Operations:
+      fgRect + fgPoint
+      fgRect + fgRect
+      fgRect + float
+      fgRect - fgPoint
+      fgRect - fgRect
+      fgRect - float
+      fgRect * float
+      fgRect / float
+      fgRect & fgRect
+      fgRect | fgRect
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgRect, object
+    Captured native MRO: fgRect, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5287,7 +5301,7 @@ Create and return a new object.  See help(type) for accurate signature."""
         """represent Py::Object as tuple"""
         ...
 
-    def assign(self, arg0: float, arg1: float, arg2: float, fix: Any=...) -> Any:
+    def assign(self, arg0: float, arg1: float, arg2: float, fix: Any = ...) -> Any:
         """assign(fgPoint, fgPoint[, fix=true]) or assign(float, float, float, float[, fix=true])"""
         ...
 
@@ -5415,22 +5429,22 @@ Create and return a new object.  See help(type) for accurate signature."""
         """zero()"""
         ...
     _empty: Any
-    '(bool) True if Rect is empty'
+    "(bool) True if Rect is empty"
     ll: Any
-    '(fgPoint) lower left point'
+    "(fgPoint) lower left point"
     ur: Any
-    '(fgPoint) upper right point'
+    "(fgPoint) upper right point"
 
 class fgRendered:
     """fgRendered representation
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgRendered, object
+    Captured native MRO: fgRendered, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5451,29 +5465,29 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgShape:
     """Shape representation
 
-Constructors:
-  fgShape() - default
-  fgShape(fgShape) - copy
-  fgShape(fgShape, fgShape, float tx, float ty)
-  fgShape(fgShape, fgShape, float tx, float ty, int blend_mode)
+    Constructors:
+      fgShape() - default
+      fgShape(fgShape) - copy
+      fgShape(fgShape, fgShape, float tx, float ty)
+      fgShape(fgShape, fgShape, float tx, float ty, int blend_mode)
 
-Math Operations:
-  fgShape + fgShape
-  fgShape - fgShape
-  fgShape * float
+    Math Operations:
+      fgShape + fgShape
+      fgShape - fgShape
+      fgShape * float
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgShape, object
+    Captured native MRO: fgShape, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A font-data shape whose `contours` attribute holds fgContours. `countContours()` and `countNodes()` report outline counts; `addContour()` adds an fgContour. `matrix` exposes an fgMatrix, while `name` and `opacity` describe the shape.
+    Supplemental documentation:
+    A font-data shape whose `contours` attribute holds fgContours. `countContours()` and `countNodes()` report outline counts; `addContour()` adds an fgContour. `matrix` exposes an fgMatrix, while `name` and `opacity` describe the shape.
 
-Source: generated/fontgate.py: fgShape captured declaration"""
+    Source: generated/fontgate.py: fgShape captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5507,7 +5521,7 @@ Source: generated/fontgate.py: fgShape captured declaration"""
         """bool autoSmooth()"""
         ...
 
-    def boundingBox(self, prepareExport: Any=...) -> Any:
+    def boundingBox(self, prepareExport: Any = ...) -> Any:
         """fgRect/Nothing boundingBox(fgMatrix[, bool prepareExport=false])"""
         ...
 
@@ -5571,30 +5585,30 @@ Source: generated/fontgate.py: fgShape captured declaration"""
         """transform(fgMatrix)"""
         ...
     body: Any
-    '(fgBrush)'
+    "(fgBrush)"
     contours: Any
-    '(fgContours)'
+    "(fgContours)"
     matrix: Any
-    '(fgMatrix)'
+    "(fgMatrix)"
     name: Any
-    '(string)'
+    "(string)"
     opacity: Any
-    '(float)'
+    "(float)"
     pen: Any
-    '(fgBrush)'
+    "(fgBrush)"
     picture: Any
-    '(fgBitmap)'
+    "(fgBitmap)"
 
 class fgShapes:
     """list of fgShape objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgShapes, object
+    Captured native MRO: fgShapes, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5615,7 +5629,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgShapes.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, *args: Any, **kwargs: Any) -> Any:
@@ -5625,23 +5639,23 @@ Native spelling: del; access it through getattr on the native object."""
 class fgStem:
     """Stem representation
 
-Constructors:
-  fgStem() - default
-  fgStem(fgStem) - copy
-  fgStem(float)
+    Constructors:
+      fgStem() - default
+      fgStem(fgStem) - copy
+      fgStem(float)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgStem, object
+    Captured native MRO: fgStem, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A stem described by a string `name`, a float `value` and a `program` dict of int to int. The captured declaration exposes `clear`, `fillProgram`, `ppm` and `setProgram`. It is created as `fgStem()`, as a copy `fgStem(fgStem)` or as `fgStem(value)`.
+    Supplemental documentation:
+    A stem described by a string `name`, a float `value` and a `program` dict of int to int. The captured declaration exposes `clear`, `fillProgram`, `ppm` and `setProgram`. It is created as `fgStem()`, as a copy `fgStem(fgStem)` or as `fgStem(value)`.
 
-Source: generated/fontgate.py: fgStem captured declaration"""
+    Source: generated/fontgate.py: fgStem captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5663,22 +5677,22 @@ Source: generated/fontgate.py: fgStem captured declaration"""
         """setProgram(int k, int ppm, bool keepValues)"""
         ...
     name: Any
-    '(string)'
+    "(string)"
     program: Any
-    '( dict(int:int) )'
+    "( dict(int:int) )"
     value: Any
-    '(float)'
+    "(float)"
 
 class fgStems:
     """list of fgStem objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgStems, object
+    Captured native MRO: fgStems, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5699,7 +5713,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -5709,13 +5723,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgStringDict:
     """string dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgStringDict, object
+    Captured native MRO: fgStringDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5728,7 +5742,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgStringDict.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -5746,17 +5760,17 @@ Native spelling: del; access it through getattr on the native object."""
 class fgTTInterpreter:
     """TTInterpreter representation
 
-Constructors:
-  fgTTInterpreter() - default
-  fgTTInterpreter(fgTTInterpreter) - copy
+    Constructors:
+      fgTTInterpreter() - default
+      fgTTInterpreter(fgTTInterpreter) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgTTInterpreter, object
+    Captured native MRO: fgTTInterpreter, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5765,17 +5779,17 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgTrueTypeData:
     """TrueTypeData representation
 
-Constructors:
-  fgTrueTypeData() - default
-  fgTrueTypeData(fgTrueTypeData) - copy
+    Constructors:
+      fgTrueTypeData() - default
+      fgTrueTypeData(fgTrueTypeData) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgTrueTypeData, object
+    Captured native MRO: fgTrueTypeData, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5793,7 +5807,9 @@ Create and return a new object.  See help(type) for accurate signature."""
         """int bottomSideBearing()"""
         ...
 
-    def boundingBox(self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool) -> fgRect:
+    def boundingBox(
+        self, arg0: fgGlyphsR, arg1: fgMatrix, prepareExport: bool
+    ) -> fgRect:
         """fgRect boundingBox(fgGlyphsR, fgMatrix, bool prepareExport) - calculate bounding box"""
         ...
 
@@ -5877,50 +5893,50 @@ Create and return a new object.  See help(type) for accurate signature."""
         """int yExtent()"""
         ...
     advanceHeight: Any
-    '(int)'
+    "(int)"
     advanceWidth: Any
-    '(int)'
+    "(int)"
     endpoint: Any
-    '([int])'
+    "([int])"
     hdmx: Any
-    '(fgHdmx)'
+    "(fgHdmx)"
     instructions: Any
-    '(fgBuffer)'
+    "(fgBuffer)"
     leftSideBearing: Any
-    '(int)'
+    "(int)"
     points: Any
-    '(fgTrueTypePoints)'
+    "(fgTrueTypePoints)"
     pointsMap: Any
     "({ 'name': int value })"
     topSideBearing: Any
-    '(int)'
+    "(int)"
     xMax: Any
-    '(int)'
+    "(int)"
     xMin: Any
-    '(int)'
+    "(int)"
     yMax: Any
-    '(int)'
+    "(int)"
     yMin: Any
-    '(int)'
+    "(int)"
     yPels: Any
-    '(int)'
+    "(int)"
 
 class fgTrueTypePoint:
     """TrueType Point representation
 
-Constructors:
-  fgTrueTypePoint() - default
-  fgTrueTypePoint(fgTrueTypePoint) - copy
-  fgTrueTypePoint(fgPoint)
-  fgTrueTypePoint(bool on, int x, int y)
+    Constructors:
+      fgTrueTypePoint() - default
+      fgTrueTypePoint(fgTrueTypePoint) - copy
+      fgTrueTypePoint(fgPoint)
+      fgTrueTypePoint(bool on, int x, int y)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgTrueTypePoint, object
+    Captured native MRO: fgTrueTypePoint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -5966,22 +5982,22 @@ Create and return a new object.  See help(type) for accurate signature."""
         """bool yShort()  or yShort(bool value)"""
         ...
     flag: Any
-    '(int)'
+    "(int)"
     x: Any
-    '(int)'
+    "(int)"
     y: Any
-    '(int)'
+    "(int)"
 
 class fgTrueTypePoints:
     """list of fgTrueTypePoint objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgTrueTypePoints, object
+    Captured native MRO: fgTrueTypePoints, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6002,7 +6018,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6012,13 +6028,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgValuesDict:
     """float values dictionary
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgValuesDict, object
+    Captured native MRO: fgValuesDict, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6031,7 +6047,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, *args: Any, **kwargs: Any) -> Any:
         """Native fontgate.fgValuesDict.del; argument details are not documented.
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def has_key(self, *args: Any, **kwargs: Any) -> Any:
@@ -6049,13 +6065,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVdmxRecord:
     """fgVdmxRecord representation
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVdmxRecord, object
+    Captured native MRO: fgVdmxRecord, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6075,13 +6091,13 @@ Create and return a new object.  See help(type) for accurate signature."""
 class fgVdmxRecords:
     """list of fgVdmxRecord objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVdmxRecords, object
+    Captured native MRO: fgVdmxRecords, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6102,7 +6118,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6112,19 +6128,19 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVector:
     """Vector representation
 
-Constructors:
-  fgVector() - default
-  fgVector(fgVector) - copy
-  fgVector(fgPoint q0[, fgPoint q1]) - from one or two points
-  fgVector(fgPoint, float l, float a)
+    Constructors:
+      fgVector() - default
+      fgVector(fgVector) - copy
+      fgVector(fgPoint q0[, fgPoint q1]) - from one or two points
+      fgVector(fgPoint, float l, float a)
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVector, object
+    Captured native MRO: fgVector, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6190,20 +6206,20 @@ Create and return a new object.  See help(type) for accurate signature."""
         """float time(fgPoint)"""
         ...
     q0: Any
-    '(fgPoint)'
+    "(fgPoint)"
     q1: Any
-    '(fgPoint)'
+    "(fgPoint)"
 
 class fgVectorBool:
     """[char] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorBool, object
+    Captured native MRO: fgVectorBool, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6224,7 +6240,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6234,13 +6250,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorChar:
     """[char] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorChar, object
+    Captured native MRO: fgVectorChar, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6261,7 +6277,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6271,13 +6287,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorDouble:
     """[double] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorDouble, object
+    Captured native MRO: fgVectorDouble, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6298,7 +6314,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6308,13 +6324,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorInt:
     """[int] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorInt, object
+    Captured native MRO: fgVectorInt, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6335,7 +6351,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6345,13 +6361,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorPoint:
     """[fgPoint] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorPoint, object
+    Captured native MRO: fgVectorPoint, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6372,7 +6388,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6382,13 +6398,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorUInt16:
     """[uint16_t] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorUInt16, object
+    Captured native MRO: fgVectorUInt16, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6409,7 +6425,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6419,13 +6435,13 @@ Native spelling: del; access it through getattr on the native object."""
 class fgVectorUInt32:
     """[uint32t] vector
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgVectorUInt32, object
+    Captured native MRO: fgVectorUInt32, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6446,7 +6462,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6456,22 +6472,22 @@ Native spelling: del; access it through getattr on the native object."""
 class fgZone:
     """Zone representation
 
-Constructors:
-  fgZone() - default
-  fgZone(fgZone) - copy
+    Constructors:
+      fgZone() - default
+      fgZone(fgZone) - copy
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgZone, object
+    Captured native MRO: fgZone, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature.
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature.
 
-Supplemental documentation:
-A zone described by a string `name`, float `position` and `width`, a bool `top` and a `program` dict of int to int. The captured declaration exposes `clear`, `getIntValues`, `v0` and `v1`. It is created as `fgZone()` or as a copy `fgZone(fgZone)`.
+    Supplemental documentation:
+    A zone described by a string `name`, float `position` and `width`, a bool `top` and a `program` dict of int to int. The captured declaration exposes `clear`, `getIntValues`, `v0` and `v1`. It is created as `fgZone()` or as a copy `fgZone(fgZone)`.
 
-Source: generated/fontgate.py: fgZone captured declaration"""
+    Source: generated/fontgate.py: fgZone captured declaration"""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6493,26 +6509,26 @@ Source: generated/fontgate.py: fgZone captured declaration"""
         """float v1()"""
         ...
     name: Any
-    '(string)'
+    "(string)"
     position: Any
-    '(float)'
+    "(float)"
     program: Any
-    '( dict(int:int) )'
+    "( dict(int:int) )"
     top: Any
-    '(bool)'
+    "(bool)"
     width: Any
-    '(float)'
+    "(float)"
 
 class fgZones:
     """list of fgZone objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: fgZones, object
+    Captured native MRO: fgZones, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
@@ -6533,7 +6549,7 @@ Create and return a new object.  See help(type) for accurate signature."""
     def del_(self, index: Any) -> Any:
         """del(index) - delete item by index
 
-Native spelling: del; access it through getattr on the native object."""
+        Native spelling: del; access it through getattr on the native object."""
         ...
 
     def insert(self, position: Any, item: Any) -> Any:
@@ -6543,17 +6559,18 @@ Native spelling: del; access it through getattr on the native object."""
 class pyfgDataOwnerData:
     """pyfgDataOwnerData objects
 
-Native bases: object
+    Native bases: object
 
-Captured native MRO: pyfgDataOwnerData, object
+    Captured native MRO: pyfgDataOwnerData, object
 
-Native __new__ allocation evidence (not an __init__ overload):
-(*args, **kwargs)
-Create and return a new object.  See help(type) for accurate signature."""
+    Native __new__ allocation evidence (not an __init__ overload):
+    (*args, **kwargs)
+    Create and return a new object.  See help(type) for accurate signature."""
 
     def __init__(self, /, *args: Any, **kwargs: Any) -> None:
         """Initialize self.  See help(type(self)) for accurate signature."""
         ...
+
 fgCURVE: int
 "Integer node type constant named fgCURVE. The fgNode constructor names the matching node kind 'Curve'.\n\nSource: src/fontlab_echopy/fontgate.pyi: fgNode constructor docstring and capture-9813 fontgate attribute names"
 fgLINE: int
@@ -6563,5 +6580,132 @@ fgMOVE: int
 fgOFFCURVE: int
 "Integer node type constant named fgOFFCURVE. The fgNode constructor names the matching node kind 'Off'.\n\nSource: src/fontlab_echopy/fontgate.pyi: fgNode constructor docstring and capture-9813 fontgate attribute names"
 options: fgOptions
-'Module-level fgOptions instance holding FontGate options.\n\nSource: capture-9813 fontgate attribute options (type fgOptions); fgOptions docstring'
-__all__ = ['fgAnchor', 'fgAnchors', 'fgAxes', 'fgAxis', 'fgBitmap', 'fgBitmaps', 'fgBitmapsData', 'fgBrush', 'fgCMaps', 'fgCURVE', 'fgCapParams', 'fgCaret', 'fgCarets', 'fgCmapRecord', 'fgCoding', 'fgColor', 'fgComponent', 'fgComponents', 'fgContour', 'fgContours', 'fgCurve', 'fgCuspPoint', 'fgCuspPoints', 'fgDesignPosition', 'fgDeviceRecord', 'fgDeviceRecords', 'fgExtMapIntTofgShape', 'fgExtMapUCharToUChar', 'fgExtMapUIntToString', 'fgExtMapUShortToShort', 'fgFlagsDict', 'fgFont', 'fgFontGateData', 'fgFontHinting', 'fgFontInfo', 'fgFontInfoDict', 'fgGaspRecord', 'fgGaspRecords', 'fgGlyph', 'fgGlyphData', 'fgGlyphDict', 'fgGlyphIDsSet', 'fgGlyphs', 'fgGlyphsR', 'fgGroup', 'fgGroups', 'fgGuide', 'fgGuides', 'fgHint', 'fgHintCommand', 'fgHintCommands', 'fgHints', 'fgIntDict', 'fgKerning', 'fgKerningGroups', 'fgKerningObject', 'fgKerningObjectPair', 'fgLINE', 'fgLayer', 'fgLayers', 'fgLib', 'fgMOVE', 'fgMapBytes', 'fgMaster', 'fgMasters', 'fgMatrix', 'fgMaxP', 'fgMetricsClass', 'fgMetricsClasses', 'fgNametable', 'fgNode', 'fgNodes', 'fgOFFCURVE', 'fgOTLayout', 'fgOpt_AutoMetrics', 'fgOpt_EOTExport', 'fgOpt_ExpandKerning', 'fgOpt_Font', 'fgOpt_KerningOptions', 'fgOpt_OTExport', 'fgOpt_OTExportFeaFile', 'fgOpt_OTImport', 'fgOpt_Optimize', 'fgOpt_T1Autohint', 'fgOpt_T1Export', 'fgOpt_T1Import', 'fgOpt_TTAutohint', 'fgOpt_TTFAutohint', 'fgOpt_UfoFontExport', 'fgOpt_UfoFontImport', 'fgOpt_VfbExport', 'fgOpt_VfbImport', 'fgOpt_WOFFExport', 'fgOptions', 'fgOtInfo', 'fgOtValue', 'fgPackages', 'fgPen', 'fgPoint', 'fgPointU', 'fgRect', 'fgRendered', 'fgShape', 'fgShapes', 'fgStem', 'fgStems', 'fgStringDict', 'fgTTInterpreter', 'fgTrueTypeData', 'fgTrueTypePoint', 'fgTrueTypePoints', 'fgValuesDict', 'fgVdmxRecord', 'fgVdmxRecords', 'fgVector', 'fgVectorBool', 'fgVectorChar', 'fgVectorDouble', 'fgVectorInt', 'fgVectorPoint', 'fgVectorUInt16', 'fgVectorUInt32', 'fgZone', 'fgZones', 'options', 'pyfgDataOwnerData']
+"Module-level fgOptions instance holding FontGate options.\n\nSource: capture-9813 fontgate attribute options (type fgOptions); fgOptions docstring"
+__all__ = [
+    "fgAnchor",
+    "fgAnchors",
+    "fgAxes",
+    "fgAxis",
+    "fgBitmap",
+    "fgBitmaps",
+    "fgBitmapsData",
+    "fgBrush",
+    "fgCMaps",
+    "fgCURVE",
+    "fgCapParams",
+    "fgCaret",
+    "fgCarets",
+    "fgCmapRecord",
+    "fgCoding",
+    "fgColor",
+    "fgComponent",
+    "fgComponents",
+    "fgContour",
+    "fgContours",
+    "fgCurve",
+    "fgCuspPoint",
+    "fgCuspPoints",
+    "fgDesignPosition",
+    "fgDeviceRecord",
+    "fgDeviceRecords",
+    "fgExtMapIntTofgShape",
+    "fgExtMapUCharToUChar",
+    "fgExtMapUIntToString",
+    "fgExtMapUShortToShort",
+    "fgFlagsDict",
+    "fgFont",
+    "fgFontGateData",
+    "fgFontHinting",
+    "fgFontInfo",
+    "fgFontInfoDict",
+    "fgGaspRecord",
+    "fgGaspRecords",
+    "fgGlyph",
+    "fgGlyphData",
+    "fgGlyphDict",
+    "fgGlyphIDsSet",
+    "fgGlyphs",
+    "fgGlyphsR",
+    "fgGroup",
+    "fgGroups",
+    "fgGuide",
+    "fgGuides",
+    "fgHint",
+    "fgHintCommand",
+    "fgHintCommands",
+    "fgHints",
+    "fgIntDict",
+    "fgKerning",
+    "fgKerningGroups",
+    "fgKerningObject",
+    "fgKerningObjectPair",
+    "fgLINE",
+    "fgLayer",
+    "fgLayers",
+    "fgLib",
+    "fgMOVE",
+    "fgMapBytes",
+    "fgMaster",
+    "fgMasters",
+    "fgMatrix",
+    "fgMaxP",
+    "fgMetricsClass",
+    "fgMetricsClasses",
+    "fgNametable",
+    "fgNode",
+    "fgNodes",
+    "fgOFFCURVE",
+    "fgOTLayout",
+    "fgOpt_AutoMetrics",
+    "fgOpt_EOTExport",
+    "fgOpt_ExpandKerning",
+    "fgOpt_Font",
+    "fgOpt_KerningOptions",
+    "fgOpt_OTExport",
+    "fgOpt_OTExportFeaFile",
+    "fgOpt_OTImport",
+    "fgOpt_Optimize",
+    "fgOpt_T1Autohint",
+    "fgOpt_T1Export",
+    "fgOpt_T1Import",
+    "fgOpt_TTAutohint",
+    "fgOpt_TTFAutohint",
+    "fgOpt_UfoFontExport",
+    "fgOpt_UfoFontImport",
+    "fgOpt_VfbExport",
+    "fgOpt_VfbImport",
+    "fgOpt_WOFFExport",
+    "fgOptions",
+    "fgOtInfo",
+    "fgOtValue",
+    "fgPackages",
+    "fgPen",
+    "fgPoint",
+    "fgPointU",
+    "fgRect",
+    "fgRendered",
+    "fgShape",
+    "fgShapes",
+    "fgStem",
+    "fgStems",
+    "fgStringDict",
+    "fgTTInterpreter",
+    "fgTrueTypeData",
+    "fgTrueTypePoint",
+    "fgTrueTypePoints",
+    "fgValuesDict",
+    "fgVdmxRecord",
+    "fgVdmxRecords",
+    "fgVector",
+    "fgVectorBool",
+    "fgVectorChar",
+    "fgVectorDouble",
+    "fgVectorInt",
+    "fgVectorPoint",
+    "fgVectorUInt16",
+    "fgVectorUInt32",
+    "fgZone",
+    "fgZones",
+    "options",
+    "pyfgDataOwnerData",
+]

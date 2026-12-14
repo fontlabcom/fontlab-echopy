@@ -37,7 +37,9 @@ def retain_scopes(package: Path, tops: list[str]) -> dict[str, Any]:
     provenance = json.loads((package / "_provenance.json").read_text())
     shipped = json.loads((package / MANIFEST).read_text())
     previous = provenance.get("retained_scopes", {})
-    if shipped["capture_sha256"] != provenance.get("capture_identity", {}).get("sha256"):
+    if shipped["capture_sha256"] != provenance.get("capture_identity", {}).get(
+        "sha256"
+    ):
         raise ValueError(f"{MANIFEST} does not match the recorded capture identity")
     kept = {
         "scopes": {k: v for k, v in shipped["scopes"].items() if _top(k) in tops},
@@ -73,7 +75,9 @@ def _retained(package: Path, retained: dict[str, Any]) -> dict[str, Any]:
         if info.get("manifest_sha256") != digest:
             raise ValueError(f"{RETAINED} does not match the hash recorded for {top}")
     kept = json.loads(data)
-    stray = {_top(k) for k in [*kept["scopes"], *kept["native_spellings"]]} - set(retained)
+    stray = {_top(k) for k in [*kept["scopes"], *kept["native_spellings"]]} - set(
+        retained
+    )
     if stray or set(retained) - {_top(k) for k in kept["scopes"]}:
         raise ValueError(f"{RETAINED} rows do not match the retained modules")
     return kept
@@ -92,7 +96,14 @@ def _class_members(cls: dict[str, Any]) -> list[str]:
     if cls.get("names"):
         return sorted(cls["names"])
     keys = ("methods", "attributes", "constants")
-    return sorted({m["name"] for key in keys for m in cls.get(key, []) if not m["name"].startswith("__")})
+    return sorted(
+        {
+            m["name"]
+            for key in keys
+            for m in cls.get(key, [])
+            if not m["name"].startswith("__")
+        }
+    )
 
 
 def _extensions(package: Path) -> list[str]:
@@ -117,9 +128,7 @@ def derive_identities(capture: Path | bytes, package: Path) -> dict[str, Any]:
     provenance = json.loads((package / "_provenance.json").read_text())
     built_from = provenance.get("capture_identity", {}).get("sha256")
     if built_from != digest:
-        raise ValueError(
-            f"capture {digest} is not the generation input {built_from}"
-        )
+        raise ValueError(f"capture {digest} is not the generation input {built_from}")
     modules = json.loads(data)["modules"]
     retained = provenance.get("retained_scopes", {})
     kept = _retained(package, retained)

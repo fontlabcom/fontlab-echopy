@@ -50,7 +50,11 @@ def tool(monkeypatch):
             return SimpleNamespace(value=scope["result"])
 
     fake = types.ModuleType("fontlab_remopy")
-    fake.FontLab, fake.NativeExecutionError, fake.ResultTransportError = FontLab, NativeExecutionError, ResultTransportError
+    fake.FontLab, fake.NativeExecutionError, fake.ResultTransportError = (
+        FontLab,
+        NativeExecutionError,
+        ResultTransportError,
+    )
     monkeypatch.setitem(sys.modules, "fontlab_remopy", fake)
     spec = importlib.util.spec_from_file_location("capture_fl_tool", TOOL)
     module = importlib.util.module_from_spec(spec)
@@ -71,14 +75,20 @@ def test_main_when_run_then_writes_capture_and_prints_summary(tool, tmp_path, ca
 
 def test_main_when_base_given_then_other_modules_kept(tool, tmp_path):
     base = tmp_path / "base.json"
-    base.write_text(json.dumps({"schema": 1, "modules": {"fontlab": {"available": True, "namespace": {}}}}))
+    base.write_text(
+        json.dumps(
+            {"schema": 1, "modules": {"fontlab": {"available": True, "namespace": {}}}}
+        )
+    )
     out = tmp_path / "merged.json"
     tool.main(["--output", str(out), "--base", str(base)])
     assert set(json.loads(out.read_text())["modules"]) == {"fontlab", "FL"}
 
 
 @pytest.mark.parametrize("content", [None, "{not json", "[]", '{"modules": []}'])
-def test_main_when_base_missing_or_bad_then_usage_error_before_host_use(tool, tmp_path, content, capsys):
+def test_main_when_base_missing_or_bad_then_usage_error_before_host_use(
+    tool, tmp_path, content, capsys
+):
     base = tmp_path / "base.json"
     if content is not None:
         base.write_text(content)
@@ -91,7 +101,9 @@ def test_main_when_base_missing_or_bad_then_usage_error_before_host_use(tool, tm
     assert not (tmp_path / "o.json").exists()
 
 
-def test_main_when_every_call_hits_code_limit_then_names_recorded_as_errors(tool, tmp_path):
+def test_main_when_every_call_hits_code_limit_then_names_recorded_as_errors(
+    tool, tmp_path
+):
     out = tmp_path / "o.json"
     with pytest.raises(ValueError):
         tool.FontLab.failing_with = ValueError

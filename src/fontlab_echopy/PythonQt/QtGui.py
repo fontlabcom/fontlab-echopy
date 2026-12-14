@@ -1,5 +1,7 @@
 # this_file: src/fontlab_echopy/PythonQt/QtGui.py
 # Generated from native metadata and independent enrichment inputs.
-'Native PythonQt.QtGui; complete annotated documentation is in the adjacent .pyi source.'
+"Native PythonQt.QtGui; complete annotated documentation is in the adjacent .pyi source."
+
 from fontlab_echopy._runtime import populate as _populate
-_populate(globals(), 'PythonQt.QtGui', {})
+
+_populate(globals(), "PythonQt.QtGui", {})

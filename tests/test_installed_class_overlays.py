@@ -116,18 +116,28 @@ def test_installed_package_when_built_and_installed_then_six_overlays_ship(
 
 
 def test_sdist_when_built_then_required_source_test_inputs_ship(artifacts):
-    inputs = [*sorted((ROOT / "generated").rglob("*.py")),
-              ROOT / "generated/coverage.json", ROOT / "tools/capture_fl.py"]
-    assert len(inputs) == 19, "review the complete shipped-test input list when it changes"
+    inputs = [
+        *sorted((ROOT / "generated").rglob("*.py")),
+        ROOT / "generated/coverage.json",
+        ROOT / "tools/capture_fl.py",
+    ]
+    assert len(inputs) == 19, (
+        "review the complete shipped-test input list when it changes"
+    )
     with tarfile.open(artifacts["sdist"]) as archive:
         prefix = archive.getnames()[0].split("/")[0]
         for source in inputs:
-            member = archive.getmember(prefix + "/" + source.relative_to(ROOT).as_posix())
+            member = archive.getmember(
+                prefix + "/" + source.relative_to(ROOT).as_posix()
+            )
             assert member.isfile(), source
             assert archive.extractfile(member).read() == source.read_bytes(), source
             assert member.mode == stat.S_IMODE(source.stat().st_mode), source
         installer = archive.getmember(prefix + "/install.vfpy")
-        assert archive.extractfile(installer).read() == (ROOT / "install.vfpy").read_bytes()
+        assert (
+            archive.extractfile(installer).read()
+            == (ROOT / "install.vfpy").read_bytes()
+        )
         assert installer.mode == stat.S_IMODE((ROOT / "install.vfpy").stat().st_mode)
 
 

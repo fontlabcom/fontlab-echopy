@@ -180,8 +180,12 @@ def test_manual_class_guidance_merges_without_changing_native_declarations(
     patch = json.loads((ROOT / "patches/manual.json").read_text())[target]
     raw = ast.parse((ROOT / "generated" / f"{module}.py").read_text())
     merged = ast.parse((merged_docs / f"{module}.pyi").read_text())
-    original = next(n for n in raw.body if isinstance(n, ast.ClassDef) and n.name == name)
-    enriched = next(n for n in merged.body if isinstance(n, ast.ClassDef) and n.name == name)
+    original = next(
+        n for n in raw.body if isinstance(n, ast.ClassDef) and n.name == name
+    )
+    enriched = next(
+        n for n in merged.body if isinstance(n, ast.ClassDef) and n.name == name
+    )
     doc = ast.get_docstring(enriched)
     assert ast.get_docstring(original) in doc
     assert patch["doc"] in doc
@@ -227,7 +231,9 @@ def captured_type_text(module, name, member):
     for index, node in enumerate(cls.body):
         if isinstance(node, ast.AnnAssign) and node.target.id == member:
             following = cls.body[index + 1] if index + 1 < len(cls.body) else None
-            if isinstance(following, ast.Expr) and isinstance(following.value, ast.Constant):
+            if isinstance(following, ast.Expr) and isinstance(
+                following.value, ast.Constant
+            ):
                 return str(following.value.value)
             return ""
         if isinstance(node, ast.FunctionDef) and node.name == member:
@@ -274,9 +280,7 @@ def test_class_docstrings_when_merged_then_maintained_count_never_drops(
 ):
     tree = ast.parse((merged_docs / f"{module}.pyi").read_text())
     docs = [
-        ast.get_docstring(n) or ""
-        for n in tree.body
-        if isinstance(n, ast.ClassDef)
+        ast.get_docstring(n) or "" for n in tree.body if isinstance(n, ast.ClassDef)
     ]
     maintained = sum(MAINTAINED_MARK in d for d in docs)
     assert len(docs) == TOTAL[module], "captured class count changed; update TOTAL"
@@ -315,22 +319,33 @@ def test_shipped_provenance_when_compared_to_shipped_files_then_hashes_and_count
 
 def test_names_outside_capture_when_class_name_backticked_then_allowed():
     members = {"glyph", "compare"}
-    assert names_outside_capture("`fgSymbol()` offers `glyph`.", "fgSymbol", members) == set()
+    assert (
+        names_outside_capture("`fgSymbol()` offers `glyph`.", "fgSymbol", members)
+        == set()
+    )
     assert names_outside_capture("The `fgSymbol` class.", "fgSymbol", members) == set()
 
 
 def test_names_outside_capture_when_other_name_backticked_then_rejected():
     members = {"glyph", "compare"}
-    assert names_outside_capture("`fgSymbol()` offers `invented`.", "fgSymbol", members) == {"invented"}
-    assert names_outside_capture("See `otherClass`.", "fgSymbol", members) == {"otherClass"}
-    assert names_outside_capture("`fgSymbolList`", "fgSymbol", members) == {"fgSymbolList"}
+    assert names_outside_capture(
+        "`fgSymbol()` offers `invented`.", "fgSymbol", members
+    ) == {"invented"}
+    assert names_outside_capture("See `otherClass`.", "fgSymbol", members) == {
+        "otherClass"
+    }
+    assert names_outside_capture("`fgSymbolList`", "fgSymbol", members) == {
+        "fgSymbolList"
+    }
 
 
 def test_class_guidance_requires_at_least_one_backticked_member():
     assert backticked_names("No identifiers here.") == []
 
 
-def test_merge_when_raw_lacks_capture_identity_then_identity_and_identities_kept(tmp_path):
+def test_merge_when_raw_lacks_capture_identity_then_identity_and_identities_kept(
+    tmp_path,
+):
     """Re-merging the committed raw tree keeps the recorded capture and its identities."""
     raw = tmp_path / "raw"
     shutil.copytree(ROOT / "generated", raw)
@@ -349,7 +364,9 @@ def test_merge_when_raw_lacks_capture_identity_then_identity_and_identities_kept
     kept = {"kept": True, "maintained_extensions": registry}
     (out / "_identities.json").write_text(json.dumps(kept) + "\n")
     merge(raw, out, [ROOT / "patches/manual.json"])
-    assert json.loads(provenance_path.read_text())["capture_identity"] == {"sha256": "old"}
+    assert json.loads(provenance_path.read_text())["capture_identity"] == {
+        "sha256": "old"
+    }
     assert json.loads((out / "_identities.json").read_text()) == kept
 
 
@@ -391,7 +408,9 @@ def test_merge_when_raw_carries_capture_identity_then_provenance_records_it(tmp_
 
 def test_batch_11_guidance_when_member_invented_then_rejected():
     """Mutant: a batch 11 doc naming a member the capture lacks must be flagged."""
-    patch = json.loads((ROOT / "patches/manual.json").read_text())["fontgate.fgGlyphIDsSet"]
+    patch = json.loads((ROOT / "patches/manual.json").read_text())[
+        "fontgate.fgGlyphIDsSet"
+    ]
     members = {"asList", "clean", "contains", "del_"}
     assert names_outside_capture(patch["doc"], "fgGlyphIDsSet", members) == set()
     mutant = patch["doc"].replace("`contains`", "`containsAll`")
@@ -407,8 +426,17 @@ def test_native_module_constants_when_generated_then_each_has_a_docstring(module
         if not isinstance(node, ast.AnnAssign):
             continue
         following = body[index + 1] if index + 1 < len(body) else None
-        text = following.value.value if isinstance(following, ast.Expr) and isinstance(following.value, ast.Constant) else ""
-        lines = [p for p in str(text).split("\n\n") if p and not p.startswith(("Keys:", "- ", "Source:"))]
+        text = (
+            following.value.value
+            if isinstance(following, ast.Expr)
+            and isinstance(following.value, ast.Constant)
+            else ""
+        )
+        lines = [
+            p
+            for p in str(text).split("\n\n")
+            if p and not p.startswith(("Keys:", "- ", "Source:"))
+        ]
         if not lines:
             missing.append(node.target.id)
     assert missing == [], f"{module} constants without a summary: {missing}"

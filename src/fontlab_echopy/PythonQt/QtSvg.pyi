@@ -1,65 +1,66 @@
 # this_file: src/fontlab_echopy/PythonQt/QtSvg.pyi
 # Generated from native metadata and independent enrichment inputs.
 """Native API for PythonQt.QtSvg."""
+
 from __future__ import annotations
 from typing import Any
 
 class QGraphicsSvgItem:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper
+    Native bases: PythonQtInstanceWrapper
 
-Supplemental documentation:
-Qt 5 reference:
+    Supplemental documentation:
+    Qt 5 reference:
 
-## Detailed Description
+    ## Detailed Description
 
-QGraphicsSvgItem provides a way of rendering SVG files onto
-[QGraphicsView](https://doc.qt.io/archives/qt-5.15/qgraphicsview.html). QGraphicsSvgItem
-can be created by passing the SVG file to be rendered to its constructor or by explicit
-setting a shared [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on
-it.
+    QGraphicsSvgItem provides a way of rendering SVG files onto
+    [QGraphicsView](https://doc.qt.io/archives/qt-5.15/qgraphicsview.html). QGraphicsSvgItem
+    can be created by passing the SVG file to be rendered to its constructor or by explicit
+    setting a shared [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on
+    it.
 
-Note that setting [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html)
-on a QGraphicsSvgItem doesn't make the item take ownership of the renderer, therefore if
-using
-[setSharedRenderer](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setSharedRenderer)()
-method one has to make sure that the lifetime of the
-[QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) object will be at
-least as long as that of the QGraphicsSvgItem.
+    Note that setting [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html)
+    on a QGraphicsSvgItem doesn't make the item take ownership of the renderer, therefore if
+    using
+    [setSharedRenderer](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setSharedRenderer)()
+    method one has to make sure that the lifetime of the
+    [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) object will be at
+    least as long as that of the QGraphicsSvgItem.
 
-QGraphicsSvgItem provides a way of rendering only parts of the SVG files via the
-[setElementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId).
-If
-[setElementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId)()
-method is called, only the SVG element (and its children) with the passed id will be
-renderer. This provides a convenient way of selectively rendering large SVG files that
-contain a number of discrete elements. For example the following code renders only
-jokers from a SVG file containing a whole card deck:
+    QGraphicsSvgItem provides a way of rendering only parts of the SVG files via the
+    [setElementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId).
+    If
+    [setElementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId)()
+    method is called, only the SVG element (and its children) with the passed id will be
+    renderer. This provides a convenient way of selectively rendering large SVG files that
+    contain a number of discrete elements. For example the following code renders only
+    jokers from a SVG file containing a whole card deck:
 
-```
-QSvgRenderer *renderer = new QSvgRenderer(QLatin1String("SvgCardDeck.svg"));
-QGraphicsSvgItem *black = new QGraphicsSvgItem();
-QGraphicsSvgItem *red   = new QGraphicsSvgItem();
+    ```
+    QSvgRenderer *renderer = new QSvgRenderer(QLatin1String("SvgCardDeck.svg"));
+    QGraphicsSvgItem *black = new QGraphicsSvgItem();
+    QGraphicsSvgItem *red   = new QGraphicsSvgItem();
 
-black->setSharedRenderer(renderer);
-black->setElementId(QLatin1String("black_joker"));
+    black->setSharedRenderer(renderer);
+    black->setElementId(QLatin1String("black_joker"));
 
-red->setSharedRenderer(renderer);
-red->setElementId(QLatin1String("red_joker"));
-```
+    red->setSharedRenderer(renderer);
+    red->setElementId(QLatin1String("red_joker"));
+    ```
 
-Size of the item can be set via direct manipulation of the items transformation matrix.
+    Size of the item can be set via direct manipulation of the items transformation matrix.
 
-By default the SVG rendering is cached using
-[QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
-mode to speedup the display of items. Caching can be disabled by passing
-[QGraphicsItem::NoCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
-to the
-[QGraphicsItem::setCacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#setCacheMode)()
-method.
+    By default the SVG rendering is cached using
+    [QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
+    mode to speedup the display of items. Caching can be disabled by passing
+    [QGraphicsItem::NoCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
+    to the
+    [QGraphicsItem::setCacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#setCacheMode)()
+    method.
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html"""
+    Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -96,24 +97,24 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html"""
     def boundingRect(self) -> Any:
         """X.boundingRect() -> PythonQt.QtCore.QRectF
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual]` [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) QGraphicsSvgItem::boundingRect() const
+        ### `[override virtual]` [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) QGraphicsSvgItem::boundingRect() const
 
-Reimplements:
-[QGraphicsItem::boundingRect](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#boundingRect)()
-const.
+        Reimplements:
+        [QGraphicsItem::boundingRect](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#boundingRect)()
+        const.
 
-Returns the bounding rectangle of this item.
+        Returns the bounding rectangle of this item.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-boundingRect(self) -> PySide2.QtCore.QRectF
-```
+        ```python
+        boundingRect(self) -> PySide2.QtCore.QRectF
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#boundingRect"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#boundingRect"""
         ...
 
     def boundingRegion(self, itemToDeviceTransform: Any) -> Any:
@@ -252,7 +253,9 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#boundingRect"""
         """Native PythonQt.QtSvg.QGraphicsSvgItem.enabledChanged; argument details are not documented."""
         ...
 
-    def ensureVisible(self, x: Any, y: Any, w: Any, h: Any, xmargin: Any, ymargin: Any) -> Any:
+    def ensureVisible(
+        self, x: Any, y: Any, w: Any, h: Any, xmargin: Any, ymargin: Any
+    ) -> Any:
         """X.ensureVisible(x, y, w, h, xmargin, ymargin)"""
         ...
 
@@ -399,13 +402,13 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#boundingRect"""
     def isCachingEnabled(self) -> bool:
         """X.isCachingEnabled() -> bool
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-isCachingEnabled(self) -> bool
-```
+        ```python
+        isCachingEnabled(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#isCachingEnabled"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#isCachingEnabled"""
         ...
 
     def isClipped(self) -> bool:
@@ -575,22 +578,22 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#isCachingEnable
     def paint(self, painter: Any, option: Any, widget: Any) -> None:
         """X.paint(painter, option, widget)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual]` void QGraphicsSvgItem::paint([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QStyleOptionGraphicsItem](https://doc.qt.io/archives/qt-5.15/qstyleoptiongraphicsitem.html) \\**option*, [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) \\**widget* \\= nullptr)
+        ### `[override virtual]` void QGraphicsSvgItem::paint([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QStyleOptionGraphicsItem](https://doc.qt.io/archives/qt-5.15/qstyleoptiongraphicsitem.html) \\**option*, [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) \\**widget* \\= nullptr)
 
-Reimplements:
-[QGraphicsItem::paint](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#paint)(QPainter
-\\*painter, const QStyleOptionGraphicsItem \\*option, QWidget \\*widget).
+        Reimplements:
+        [QGraphicsItem::paint](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#paint)(QPainter
+        \\*painter, const QStyleOptionGraphicsItem \\*option, QWidget \\*widget).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-paint(self, painter: PySide2.QtGui.QPainter, option: PySide2.QtWidgets.QStyleOptionGraphicsItem, widget: typing.Optional[PySide2.QtWidgets.QWidget]=...) -> None
-```
+        ```python
+        paint(self, painter: PySide2.QtGui.QPainter, option: PySide2.QtWidgets.QStyleOptionGraphicsItem, widget: typing.Optional[PySide2.QtWidgets.QWidget]=...) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#paint"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#paint"""
         ...
 
     def panel(self) -> Any:
@@ -640,21 +643,21 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#paint"""
     def renderer(self) -> Any:
         """X.renderer() -> PythonQt.QtSvg.QSvgRenderer
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\*QGraphicsSvgItem::renderer() const
+        ### [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\*QGraphicsSvgItem::renderer() const
 
-Returns the currently use
-[QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html).
+        Returns the currently use
+        [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-renderer(self) -> PySide2.QtSvg.QSvgRenderer
-```
+        ```python
+        renderer(self) -> PySide2.QtSvg.QSvgRenderer
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#renderer"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#renderer"""
         ...
 
     def resetTransform(self) -> Any:
@@ -736,13 +739,13 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#renderer"""
     def setCachingEnabled(self, arg__1: bool) -> None:
         """X.setCachingEnabled(arg__1)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setCachingEnabled(self, arg__1: bool) -> None
-```
+        ```python
+        setCachingEnabled(self, arg__1: bool) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setCachingEnabled"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setCachingEnabled"""
         ...
 
     def setCursor(self, cursor: Any) -> Any:
@@ -756,26 +759,26 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setCachingEnabl
     def setElementId(self, id: str) -> None:
         """X.setElementId(id)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QGraphicsSvgItem::setElementId(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*)
+        ### void QGraphicsSvgItem::setElementId(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*)
 
-Sets the XML ID of the element to *id*.
+        Sets the XML ID of the element to *id*.
 
-**Note:** Setter function for property
-[elementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#elementId).
+        **Note:** Setter function for property
+        [elementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#elementId).
 
-**See also**
-[elementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#elementId)().
+        **See also**
+        [elementId](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#elementId)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setElementId(self, id: str) -> None
-```
+        ```python
+        setElementId(self, id: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId"""
         ...
 
     def setEnabled(self, enabled: Any) -> Any:
@@ -825,38 +828,38 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setElementId"""
     def setMaximumCacheSize(self, size: Any) -> None:
         """X.setMaximumCacheSize(size)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QGraphicsSvgItem::setMaximumCacheSize(const [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) \\&*size*)
+        ### void QGraphicsSvgItem::setMaximumCacheSize(const [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) \\&*size*)
 
-Sets the maximum device coordinate cache size of the item to *size*. If the item is
-cached using
-[QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
-mode, caching is bypassed if the extension of the item in device coordinates is larger
-than *size*.
+        Sets the maximum device coordinate cache size of the item to *size*. If the item is
+        cached using
+        [QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)
+        mode, caching is bypassed if the extension of the item in device coordinates is larger
+        than *size*.
 
-The cache corresponds to the [QPixmap](https://doc.qt.io/archives/qt-5.15/qpixmap.html)
-which is used to cache the results of the rendering. Use
-[QPixmapCache::setCacheLimit](https://doc.qt.io/archives/qt-5.15/qpixmapcache.html#setCacheLimit)()
-to set limitations on the whole cache and use setMaximumCacheSize() when setting cache
-size for individual items.
+        The cache corresponds to the [QPixmap](https://doc.qt.io/archives/qt-5.15/qpixmap.html)
+        which is used to cache the results of the rendering. Use
+        [QPixmapCache::setCacheLimit](https://doc.qt.io/archives/qt-5.15/qpixmapcache.html#setCacheLimit)()
+        to set limitations on the whole cache and use setMaximumCacheSize() when setting cache
+        size for individual items.
 
-**Note:** Setter function for property
-[maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize).
+        **Note:** Setter function for property
+        [maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize).
 
-**See also**
-[maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize)()
-and
-[QGraphicsItem::cacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#cacheMode)().
+        **See also**
+        [maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize)()
+        and
+        [QGraphicsItem::cacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#cacheMode)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setMaximumCacheSize(self, size: PySide2.QtCore.QSize) -> None
-```
+        ```python
+        setMaximumCacheSize(self, size: PySide2.QtCore.QSize) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize"""
         ...
 
     def setObjectName(self, name: Any) -> Any:
@@ -902,26 +905,26 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCache
     def setSharedRenderer(self, renderer: Any) -> None:
         """X.setSharedRenderer(renderer)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### void QGraphicsSvgItem::setSharedRenderer([QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\**renderer*)
+        ### void QGraphicsSvgItem::setSharedRenderer([QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\**renderer*)
 
-Sets *renderer* to be a shared
-[QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on the item. By
-using this method one can share the same
-[QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on a number of
-items. This means that the SVG file will be parsed only once.
-[QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) passed to this
-method has to exist for as long as this item is used.
+        Sets *renderer* to be a shared
+        [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on the item. By
+        using this method one can share the same
+        [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) on a number of
+        items. This means that the SVG file will be parsed only once.
+        [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) passed to this
+        method has to exist for as long as this item is used.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setSharedRenderer(self, renderer: PySide2.QtSvg.QSvgRenderer) -> None
-```
+        ```python
+        setSharedRenderer(self, renderer: PySide2.QtSvg.QSvgRenderer) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setSharedRenderer"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setSharedRenderer"""
         ...
 
     def setToolTip(self, toolTip: Any) -> Any:
@@ -1019,22 +1022,22 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setSharedRender
     def type(self) -> int:
         """X.type() -> int
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual]` int QGraphicsSvgItem::type() const
+        ### `[override virtual]` int QGraphicsSvgItem::type() const
 
-Reimplements:
-[QGraphicsItem::type](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#type)()
-const.
+        Reimplements:
+        [QGraphicsItem::type](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#type)()
+        const.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-type(self) -> int
-```
+        ```python
+        type(self) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#type"""
+        Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#type"""
         ...
 
     def ungrabGesture(self, type: Any) -> Any:
@@ -1176,7 +1179,7 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#type"""
     "int([x]) -> integer\nint(x, base=10) -> integer\n\nConvert a number or string to an integer, or return 0 if no arguments\nare given.  If x is a number, return x.__int__().  For floating point\nnumbers, this truncates towards zero.\n\nIf x is not a number or if base is given, then x must be a string,\nbytes, or bytearray instance representing an integer literal in the\ngiven base.  The literal can be preceded by '+' or '-' and be surrounded\nby whitespace.  The base defaults to 10.  Valid bases are 0 and 2-36.\nBase 0 means to interpret the base from the string as an integer literal.\n>>> int('0b100', base=0)\n4"
     height: Any
     maximumCacheSize: QSize
-    'Qt 5 reference:\n\n### maximumCacheSize : [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html)\n\nThis property holds the maximum size of the device coordinate cache for this item.\n\nThis property was introduced in Qt 4.6.\n\n**Access functions:**\n\n| QSize | **[maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize)**() const |\n| --- | --- |\n| void | **[setMaximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize)**(const QSize \\&*size*) |\n\n### [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QGraphicsSvgItem::maximumCacheSize() const\n\nReturns the current maximum size of the device coordinate cache for this item. If the\nitem is cached using\n[QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)\nmode, caching is bypassed if the extension of the item in device coordinates is larger\nthan the maximum size.\n\nThe default maximum cache size is 1024x768.\n[QPixmapCache::cacheLimit](https://doc.qt.io/archives/qt-5.15/qpixmapcache.html#cacheLimit)()\ngives the cumulative bounds of the whole cache, whereas maximumCacheSize() refers to a\nmaximum cache size for this particular item.\n\n**Note:** Getter function for property maximumCacheSize.\n\n**See also**\n[setMaximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize)()\nand\n[QGraphicsItem::cacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#cacheMode)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize'
+    "Qt 5 reference:\n\n### maximumCacheSize : [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html)\n\nThis property holds the maximum size of the device coordinate cache for this item.\n\nThis property was introduced in Qt 4.6.\n\n**Access functions:**\n\n| QSize | **[maximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize)**() const |\n| --- | --- |\n| void | **[setMaximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize)**(const QSize \\&*size*) |\n\n### [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QGraphicsSvgItem::maximumCacheSize() const\n\nReturns the current maximum size of the device coordinate cache for this item. If the\nitem is cached using\n[QGraphicsItem::DeviceCoordinateCache](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#CacheMode-enum)\nmode, caching is bypassed if the extension of the item in device coordinates is larger\nthan the maximum size.\n\nThe default maximum cache size is 1024x768.\n[QPixmapCache::cacheLimit](https://doc.qt.io/archives/qt-5.15/qpixmapcache.html#cacheLimit)()\ngives the cumulative bounds of the whole cache, whereas maximumCacheSize() refers to a\nmaximum cache size for this particular item.\n\n**Note:** Getter function for property maximumCacheSize.\n\n**See also**\n[setMaximumCacheSize](https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#setMaximumCacheSize)()\nand\n[QGraphicsItem::cacheMode](https://doc.qt.io/archives/qt-5.15/qgraphicsitem.html#cacheMode)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#maximumCacheSize"
     objectName: Any
     opacity: Any
     parent: QGraphicsObject
@@ -1193,60 +1196,60 @@ Source: https://doc.qt.io/archives/qt-5.15/qgraphicssvgitem.html#type"""
 class QSvgGenerator:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper
+    Native bases: PythonQtInstanceWrapper
 
-Supplemental documentation:
-Qt 5 reference:
+    Supplemental documentation:
+    Qt 5 reference:
 
-## Detailed Description
+    ## Detailed Description
 
-This paint device represents a Scalable Vector Graphics (SVG) drawing. Like QPrinter, it
-is designed as a write-only device that generates output in a specific format.
+    This paint device represents a Scalable Vector Graphics (SVG) drawing. Like QPrinter, it
+    is designed as a write-only device that generates output in a specific format.
 
-To write an SVG file, you first need to configure the output by setting the
-[fileName](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName-prop) or
-[outputDevice](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice-prop)
-properties. It is usually necessary to specify the size of the drawing by setting the
-[size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop) property, and in
-some cases where the drawing will be included in another, the
-[viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox) property also
-needs to be set.
+    To write an SVG file, you first need to configure the output by setting the
+    [fileName](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName-prop) or
+    [outputDevice](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice-prop)
+    properties. It is usually necessary to specify the size of the drawing by setting the
+    [size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop) property, and in
+    some cases where the drawing will be included in another, the
+    [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox) property also
+    needs to be set.
 
-```
-    QSvgGenerator generator;
-    generator.setFileName(path);
-    generator.setSize(QSize(200, 200));
-    generator.setViewBox(QRect(0, 0, 200, 200));
-    generator.setTitle(tr("SVG Generator Example Drawing"));
-    generator.setDescription(tr("An SVG drawing created by the SVG Generator "
-                                "Example provided with Qt."));
-```
+    ```
+        QSvgGenerator generator;
+        generator.setFileName(path);
+        generator.setSize(QSize(200, 200));
+        generator.setViewBox(QRect(0, 0, 200, 200));
+        generator.setTitle(tr("SVG Generator Example Drawing"));
+        generator.setDescription(tr("An SVG drawing created by the SVG Generator "
+                                    "Example provided with Qt."));
+    ```
 
-Other meta-data can be specified by setting the *title*, *description* and *resolution*
-properties.
+    Other meta-data can be specified by setting the *title*, *description* and *resolution*
+    properties.
 
-As with other [QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html)
-subclasses, a [QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) object is
-used to paint onto an instance of this class:
+    As with other [QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html)
+    subclasses, a [QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) object is
+    used to paint onto an instance of this class:
 
-```
-    QPainter painter;
-    painter.begin(&generator);
-    ...
-    painter.end();
-```
+    ```
+        QPainter painter;
+        painter.begin(&generator);
+        ...
+        painter.end();
+    ```
 
-Painting is performed in the same way as for any other paint device. However, it is
-necessary to use the
-[QPainter::begin](https://doc.qt.io/archives/qt-5.15/qpainter.html#begin)() and
-[end()](https://doc.qt.io/archives/qt-5.15/qpainter.html#end) to explicitly begin and
-end painting on the device.
+    Painting is performed in the same way as for any other paint device. However, it is
+    necessary to use the
+    [QPainter::begin](https://doc.qt.io/archives/qt-5.15/qpainter.html#begin)() and
+    [end()](https://doc.qt.io/archives/qt-5.15/qpainter.html#end) to explicitly begin and
+    end painting on the device.
 
-The [SVG Generator
-Example](https://doc.qt.io/archives/qt-5.15/qtsvg-svggenerator-example.html) shows how
-the same painting commands can be used for painting a widget and writing an SVG file.
+    The [SVG Generator
+    Example](https://doc.qt.io/archives/qt-5.15/qtsvg-svggenerator-example.html) shows how
+    the same painting commands can be used for painting a widget and writing an SVG file.
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html"""
+    Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -1271,30 +1274,30 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html"""
     def description(self) -> str:
         """X.description() -> str
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### description : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
+        ### description : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
 
-This property holds the description of the generated SVG drawing
+        This property holds the description of the generated SVG drawing
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QString | **description**() const |
-| --- | --- |
-| void | **setDescription**(const QString \\&*description*) |
+        | QString | **description**() const |
+        | --- | --- |
+        | void | **setDescription**(const QString \\&*description*) |
 
-**See also** [title](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#title-prop).
+        **See also** [title](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#title-prop).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-description(self) -> str
-```
+        ```python
+        description(self) -> str
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#description"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#description"""
         ...
 
     def devType(self) -> int:
@@ -1316,31 +1319,31 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#description"""
     def fileName(self) -> str:
         """X.fileName() -> str
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### fileName : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
+        ### fileName : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
 
-This property holds the target filename for the generated SVG drawing
+        This property holds the target filename for the generated SVG drawing
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QString | **fileName**() const |
-| --- | --- |
-| void | **setFileName**(const QString \\&*fileName*) |
+        | QString | **fileName**() const |
+        | --- | --- |
+        | void | **setFileName**(const QString \\&*fileName*) |
 
-**See also**
-[outputDevice](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice-prop).
+        **See also**
+        [outputDevice](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice-prop).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-fileName(self) -> str
-```
+        ```python
+        fileName(self) -> str
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName"""
         ...
 
     def height(self) -> int:
@@ -1374,79 +1377,79 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName"""
     def metric(self, metric: Any) -> int:
         """X.metric(metric) -> int
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual protected]` int QSvgGenerator::metric([QPaintDevice::PaintDeviceMetric](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#PaintDeviceMetric-enum) *metric*) const
+        ### `[override virtual protected]` int QSvgGenerator::metric([QPaintDevice::PaintDeviceMetric](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#PaintDeviceMetric-enum) *metric*) const
 
-Reimplements:
-[QPaintDevice::metric](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#metric)(QPaintDevice::PaintDeviceMetric
-metric) const.
+        Reimplements:
+        [QPaintDevice::metric](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#metric)(QPaintDevice::PaintDeviceMetric
+        metric) const.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-metric(self, metric: PySide2.QtGui.QPaintDevice.PaintDeviceMetric) -> int
-```
+        ```python
+        metric(self, metric: PySide2.QtGui.QPaintDevice.PaintDeviceMetric) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#metric"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#metric"""
         ...
 
     def outputDevice(self) -> Any:
         """X.outputDevice() -> PythonQt.QtCore.QIODevice
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### outputDevice : [QIODevice](https://doc.qt.io/archives/qt-5.15/qiodevice.html)\\*
+        ### outputDevice : [QIODevice](https://doc.qt.io/archives/qt-5.15/qiodevice.html)\\*
 
-This property holds the output device for the generated SVG drawing
+        This property holds the output device for the generated SVG drawing
 
-If both output device and file name are specified, the output device will have
-precedence.
+        If both output device and file name are specified, the output device will have
+        precedence.
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QIODevice \\* | **outputDevice**() const |
-| --- | --- |
-| void | **setOutputDevice**(QIODevice \\**outputDevice*) |
+        | QIODevice \\* | **outputDevice**() const |
+        | --- | --- |
+        | void | **setOutputDevice**(QIODevice \\**outputDevice*) |
 
-**See also**
-[fileName](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName-prop).
+        **See also**
+        [fileName](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#fileName-prop).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-outputDevice(self) -> PySide2.QtCore.QIODevice
-```
+        ```python
+        outputDevice(self) -> PySide2.QtCore.QIODevice
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#outputDevice"""
         ...
 
     def paintEngine(self) -> Any:
         """X.paintEngine() -> PythonQt.QtGui.QPaintEngine
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual protected]` [QPaintEngine](https://doc.qt.io/archives/qt-5.15/qpaintengine.html) \\*QSvgGenerator::paintEngine() const
+        ### `[override virtual protected]` [QPaintEngine](https://doc.qt.io/archives/qt-5.15/qpaintengine.html) \\*QSvgGenerator::paintEngine() const
 
-Reimplements:
-[QPaintDevice::paintEngine](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#paintEngine)()
-const.
+        Reimplements:
+        [QPaintDevice::paintEngine](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html#paintEngine)()
+        const.
 
-Returns the paint engine used to render graphics to be converted to SVG format
-information.
+        Returns the paint engine used to render graphics to be converted to SVG format
+        information.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-paintEngine(self) -> PySide2.QtGui.QPaintEngine
-```
+        ```python
+        paintEngine(self) -> PySide2.QtGui.QPaintEngine
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#paintEngine"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#paintEngine"""
         ...
 
     def paintingActive(self) -> bool:
@@ -1468,119 +1471,119 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#paintEngine"""
     def resolution(self) -> int:
         """X.resolution() -> int
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### resolution : int
+        ### resolution : int
 
-This property holds the resolution of the generated output
+        This property holds the resolution of the generated output
 
-The resolution is specified in dots per inch, and is used to calculate the physical size
-of an SVG drawing.
+        The resolution is specified in dots per inch, and is used to calculate the physical size
+        of an SVG drawing.
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| int | **resolution**() const |
-| --- | --- |
-| void | **setResolution**(int *dpi*) |
+        | int | **resolution**() const |
+        | --- | --- |
+        | void | **setResolution**(int *dpi*) |
 
-**See also** [size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop) and
-[viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox).
+        **See also** [size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop) and
+        [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-resolution(self) -> int
-```
+        ```python
+        resolution(self) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution"""
         ...
 
     def setDescription(self, description: str) -> None:
         """X.setDescription(description)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setDescription(self, description: str) -> None
-```
+        ```python
+        setDescription(self, description: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setDescription"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setDescription"""
         ...
 
     def setFileName(self, fileName: str) -> None:
         """X.setFileName(fileName)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setFileName(self, fileName: str) -> None
-```
+        ```python
+        setFileName(self, fileName: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setFileName"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setFileName"""
         ...
 
     def setOutputDevice(self, outputDevice: Any) -> None:
         """X.setOutputDevice(outputDevice)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setOutputDevice(self, outputDevice: PySide2.QtCore.QIODevice) -> None
-```
+        ```python
+        setOutputDevice(self, outputDevice: PySide2.QtCore.QIODevice) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setOutputDevice"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setOutputDevice"""
         ...
 
     def setResolution(self, dpi: int) -> None:
         """X.setResolution(dpi)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setResolution(self, dpi: int) -> None
-```
+        ```python
+        setResolution(self, dpi: int) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setResolution"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setResolution"""
         ...
 
     def setSize(self, size: Any) -> None:
         """X.setSize(size)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setSize(self, size: PySide2.QtCore.QSize) -> None
-```
+        ```python
+        setSize(self, size: PySide2.QtCore.QSize) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setSize"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setSize"""
         ...
 
     def setTitle(self, title: str) -> None:
         """X.setTitle(title)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setTitle(self, title: str) -> None
-```
+        ```python
+        setTitle(self, title: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setTitle"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setTitle"""
         ...
 
     def setViewBox(self, viewBox: Any) -> None:
         """X.setViewBox(viewBox)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setViewBox(self, viewBox: PySide2.QtCore.QRect) -> None
-setViewBox(self, viewBox: PySide2.QtCore.QRectF) -> None
-```
+        ```python
+        setViewBox(self, viewBox: PySide2.QtCore.QRect) -> None
+        setViewBox(self, viewBox: PySide2.QtCore.QRectF) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setViewBox"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setViewBox"""
         ...
 
     def sharedPainter(self) -> Any:
@@ -1590,128 +1593,128 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#setViewBox"""
     def size(self) -> Any:
         """X.size() -> PythonQt.QtCore.QSize
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### size : [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html)
+        ### size : [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html)
 
-This property holds the size of the generated SVG drawing
+        This property holds the size of the generated SVG drawing
 
-By default this property is set to `QSize(-1, -1)`, which indicates that the generator
-should not output the width and height attributes of the `<svg>` element.
+        By default this property is set to `QSize(-1, -1)`, which indicates that the generator
+        should not output the width and height attributes of the `<svg>` element.
 
-**Note:** It is not possible to change this property while a
-[QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) is active on the generator.
+        **Note:** It is not possible to change this property while a
+        [QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) is active on the generator.
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QSize | **size**() const |
-| --- | --- |
-| void | **setSize**(const QSize \\&*size*) |
+        | QSize | **size**() const |
+        | --- | --- |
+        | void | **setSize**(const QSize \\&*size*) |
 
-**See also** [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox)
-and [resolution](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution-prop).
+        **See also** [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox)
+        and [resolution](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution-prop).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-size(self) -> PySide2.QtCore.QSize
-```
+        ```python
+        size(self) -> PySide2.QtCore.QSize
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size"""
         ...
 
     def title(self) -> str:
         """X.title() -> str
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### title : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
+        ### title : [QString](https://doc.qt.io/archives/qt-5.15/qstring.html)
 
-This property holds the title of the generated SVG drawing
+        This property holds the title of the generated SVG drawing
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QString | **title**() const |
-| --- | --- |
-| void | **setTitle**(const QString \\&*title*) |
+        | QString | **title**() const |
+        | --- | --- |
+        | void | **setTitle**(const QString \\&*title*) |
 
-**See also**
-[description](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#description-prop).
+        **See also**
+        [description](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#description-prop).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-title(self) -> str
-```
+        ```python
+        title(self) -> str
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#title"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#title"""
         ...
 
     def viewBox(self) -> Any:
         """X.viewBox() -> PythonQt.QtCore.QRect
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### viewBox : [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html)
+        ### viewBox : [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html)
 
-This property holds the viewBox of the generated SVG drawing
+        This property holds the viewBox of the generated SVG drawing
 
-By default this property is set to `QRect(0, 0, -1, -1)`, which indicates that the
-generator should not output the viewBox attribute of the `<svg>` element.
+        By default this property is set to `QRect(0, 0, -1, -1)`, which indicates that the
+        generator should not output the viewBox attribute of the `<svg>` element.
 
-**Note:** It is not possible to change this property while a
-[QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) is active on the generator.
+        **Note:** It is not possible to change this property while a
+        [QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) is active on the generator.
 
-This property was introduced in Qt 4.5.
+        This property was introduced in Qt 4.5.
 
-**Access functions:**
+        **Access functions:**
 
-| QRectF | **viewBoxF**() const |
-| --- | --- |
-| void | **setViewBox**(const QRect \\&*viewBox*) |
-| void | **setViewBox**(const QRectF \\&*viewBox*) |
+        | QRectF | **viewBoxF**() const |
+        | --- | --- |
+        | void | **setViewBox**(const QRect \\&*viewBox*) |
+        | void | **setViewBox**(const QRectF \\&*viewBox*) |
 
-**See also** [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox)(),
-[size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop), and
-[resolution](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution-prop).
+        **See also** [viewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox)(),
+        [size](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#size-prop), and
+        [resolution](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#resolution-prop).
 
-### [QRect](https://doc.qt.io/archives/qt-5.15/qrect.html) QSvgGenerator::viewBox() const
+        ### [QRect](https://doc.qt.io/archives/qt-5.15/qrect.html) QSvgGenerator::viewBox() const
 
-Returns
-[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)().toRect().
+        Returns
+        [viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)().toRect().
 
-This function was introduced in Qt 4.5.
+        This function was introduced in Qt 4.5.
 
-**See also**
-[setViewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)() and
-[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)().
+        **See also**
+        [setViewBox](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)() and
+        [viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox-prop)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-viewBox(self) -> PySide2.QtCore.QRect
-```
+        ```python
+        viewBox(self) -> PySide2.QtCore.QRect
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBox"""
         ...
 
     def viewBoxF(self) -> Any:
         """X.viewBoxF() -> PythonQt.QtCore.QRectF
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-viewBoxF(self) -> PySide2.QtCore.QRectF
-```
+        ```python
+        viewBoxF(self) -> PySide2.QtCore.QRectF
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBoxF"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBoxF"""
         ...
 
     def width(self) -> int:
@@ -1739,54 +1742,54 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvggenerator.html#viewBoxF"""
 class QSvgRenderer:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper
+    Native bases: PythonQtInstanceWrapper
 
-Supplemental documentation:
-Qt 5 reference:
+    Supplemental documentation:
+    Qt 5 reference:
 
-## Detailed Description
+    ## Detailed Description
 
-Using QSvgRenderer, Scalable Vector Graphics (SVG) can be rendered onto any
-[QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html) subclass, including
-[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html),
-[QImage](https://doc.qt.io/archives/qt-5.15/qimage.html), and QGLWidget.
+    Using QSvgRenderer, Scalable Vector Graphics (SVG) can be rendered onto any
+    [QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html) subclass, including
+    [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html),
+    [QImage](https://doc.qt.io/archives/qt-5.15/qimage.html), and QGLWidget.
 
-QSvgRenderer provides an API that supports basic features of SVG rendering, such as
-loading and rendering of static drawings, and more interactive features like animation.
-Since the rendering is performed using
-[QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html), SVG drawings can be
-rendered on any subclass of
-[QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html).
+    QSvgRenderer provides an API that supports basic features of SVG rendering, such as
+    loading and rendering of static drawings, and more interactive features like animation.
+    Since the rendering is performed using
+    [QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html), SVG drawings can be
+    rendered on any subclass of
+    [QPaintDevice](https://doc.qt.io/archives/qt-5.15/qpaintdevice.html).
 
-SVG drawings are either loaded when an QSvgRenderer is constructed, or loaded later
-using the [load](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#load)() functions.
-Data is either supplied directly as serialized XML, or indirectly using a file name. If
-a valid file has been loaded, either when the renderer is constructed or at some later
-time, [isValid](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#isValid)() returns
-true; otherwise it returns false. QSvgRenderer provides the
-[render](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#render)() slot to render
-the current document, or the current frame of an animated document, using a given
-painter.
+    SVG drawings are either loaded when an QSvgRenderer is constructed, or loaded later
+    using the [load](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#load)() functions.
+    Data is either supplied directly as serialized XML, or indirectly using a file name. If
+    a valid file has been loaded, either when the renderer is constructed or at some later
+    time, [isValid](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#isValid)() returns
+    true; otherwise it returns false. QSvgRenderer provides the
+    [render](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#render)() slot to render
+    the current document, or the current frame of an animated document, using a given
+    painter.
 
-The [defaultSize](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#defaultSize)()
-function provides information about the amount of space that is required to render the
-currently loaded SVG file. This is useful for paint devices, such as
-[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html), that often need to supply a
-size hint to their parent layout. The default size of a drawing may differ from its
-visible area, found using the
-[viewBox](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox) property.
+    The [defaultSize](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#defaultSize)()
+    function provides information about the amount of space that is required to render the
+    currently loaded SVG file. This is useful for paint devices, such as
+    [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html), that often need to supply a
+    size hint to their parent layout. The default size of a drawing may differ from its
+    visible area, found using the
+    [viewBox](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox) property.
 
-Animated SVG drawings are supported, and can be controlled with a simple collection of
-functions and properties:
+    Animated SVG drawings are supported, and can be controlled with a simple collection of
+    functions and properties:
 
-- The [animated](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated)() function indicates whether a drawing contains animation information.
-- The [framesPerSecond](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond-prop) property contains the rate at which the animation plays.
+    - The [animated](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated)() function indicates whether a drawing contains animation information.
+    - The [framesPerSecond](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond-prop) property contains the rate at which the animation plays.
 
-Finally, the QSvgRenderer class provides the
-[repaintNeeded](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#repaintNeeded)()
-signal which is emitted whenever the rendering of the document needs to be updated.
+    Finally, the QSvgRenderer class provides the
+    [repaintNeeded](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#repaintNeeded)()
+    signal which is emitted whenever the rendering of the document needs to be updated.
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html"""
+    Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -1795,36 +1798,36 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html"""
     def animated(self) -> bool:
         """X.animated() -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QSvgRenderer::animated() const
+        ### bool QSvgRenderer::animated() const
 
-Returns true if the current document contains animated elements; otherwise returns
-false.
+        Returns true if the current document contains animated elements; otherwise returns
+        false.
 
-**See also**
-[framesPerSecond](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond-prop)().
+        **See also**
+        [framesPerSecond](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond-prop)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-animated(self) -> bool
-```
+        ```python
+        animated(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated"""
         ...
 
     def animationDuration(self) -> int:
         """X.animationDuration() -> int
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-animationDuration(self) -> int
-```
+        ```python
+        animationDuration(self) -> int
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animationDuration"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animationDuration"""
         ...
 
     def blockSignals(self, b: Any) -> bool:
@@ -1834,26 +1837,26 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animationDuration""
     def boundsOnElement(self, id: str) -> Any:
         """X.boundsOnElement(id) -> PythonQt.QtCore.QRectF
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) QSvgRenderer::boundsOnElement(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*) const
+        ### [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) QSvgRenderer::boundsOnElement(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*) const
 
-Returns bounding rectangle of the item with the given *id*. The transformation matrix of
-parent elements is not affecting the bounds of the element.
+        Returns bounding rectangle of the item with the given *id*. The transformation matrix of
+        parent elements is not affecting the bounds of the element.
 
-This function was introduced in Qt 4.2.
+        This function was introduced in Qt 4.2.
 
-**See also**
-[transformForElement](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#transformForElement)().
+        **See also**
+        [transformForElement](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#transformForElement)().
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-boundsOnElement(self, id: str) -> PySide2.QtCore.QRectF
-```
+        ```python
+        boundsOnElement(self, id: str) -> PySide2.QtCore.QRectF
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#boundsOnElement"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#boundsOnElement"""
         ...
 
     def childEvent(self, event: Any) -> Any:
@@ -1879,20 +1882,20 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#boundsOnElement"""
     def defaultSize(self) -> Any:
         """X.defaultSize() -> PythonQt.QtCore.QSize
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QSvgRenderer::defaultSize() const
+        ### [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QSvgRenderer::defaultSize() const
 
-Returns the default size of the document contents.
+        Returns the default size of the document contents.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-defaultSize(self) -> PySide2.QtCore.QSize
-```
+        ```python
+        defaultSize(self) -> PySide2.QtCore.QSize
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#defaultSize"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#defaultSize"""
         ...
 
     def delete(self, *args: Any, **kwargs: Any) -> Any:
@@ -1926,27 +1929,27 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#defaultSize"""
     def elementExists(self, id: str) -> bool:
         """X.elementExists(id) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QSvgRenderer::elementExists(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*) const
+        ### bool QSvgRenderer::elementExists(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*id*) const
 
-Returns true if the element with the given *id* exists in the currently parsed SVG file
-and is a renderable element.
+        Returns true if the element with the given *id* exists in the currently parsed SVG file
+        and is a renderable element.
 
-Note: this method returns true only for elements that can be rendered. Which implies
-that elements that are considered part of the fill/stroke style properties, e.g.
-radialGradients even tough marked with "id" attributes will not be found by this method.
+        Note: this method returns true only for elements that can be rendered. Which implies
+        that elements that are considered part of the fill/stroke style properties, e.g.
+        radialGradients even tough marked with "id" attributes will not be found by this method.
 
-This function was introduced in Qt 4.2.
+        This function was introduced in Qt 4.2.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-elementExists(self, id: str) -> bool
-```
+        ```python
+        elementExists(self, id: str) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#elementExists"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#elementExists"""
         ...
 
     def event(self, event: Any) -> bool:
@@ -1984,20 +1987,20 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#elementExists"""
     def isValid(self) -> bool:
         """X.isValid() -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### bool QSvgRenderer::isValid() const
+        ### bool QSvgRenderer::isValid() const
 
-Returns true if there is a valid current document; otherwise returns false.
+        Returns true if there is a valid current document; otherwise returns false.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-isValid(self) -> bool
-```
+        ```python
+        isValid(self) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#isValid"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#isValid"""
         ...
 
     def isWidgetType(self) -> bool:
@@ -2015,50 +2018,50 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#isValid"""
     def load(self, filename: Any) -> bool:
         """X.load(filename) -> bool
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[slot]` bool QSvgRenderer::load([QXmlStreamReader](https://doc.qt.io/archives/qt-5.15/qxmlstreamreader.html) \\**contents*)
+        ### `[slot]` bool QSvgRenderer::load([QXmlStreamReader](https://doc.qt.io/archives/qt-5.15/qxmlstreamreader.html) \\**contents*)
 
-Loads the specified SVG in *contents*, returning true if the content was successfully
-parsed; otherwise returns false.
+        Loads the specified SVG in *contents*, returning true if the content was successfully
+        parsed; otherwise returns false.
 
-The reader will be used from where it currently is positioned. If *contents* is `null`,
-behavior is undefined.
+        The reader will be used from where it currently is positioned. If *contents* is `null`,
+        behavior is undefined.
 
-This function was introduced in Qt 4.5.
+        This function was introduced in Qt 4.5.
 
-### `[slot]` bool QSvgRenderer::load(const [QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) \\&*contents*)
+        ### `[slot]` bool QSvgRenderer::load(const [QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) \\&*contents*)
 
-Loads the specified SVG format *contents*, returning true if the content was
-successfully parsed; otherwise returns false.
+        Loads the specified SVG format *contents*, returning true if the content was
+        successfully parsed; otherwise returns false.
 
-### `[slot]` bool QSvgRenderer::load(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*filename*)
+        ### `[slot]` bool QSvgRenderer::load(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*filename*)
 
-Loads the SVG file specified by *filename*, returning true if the content was
-successfully parsed; otherwise returns false.
+        Loads the SVG file specified by *filename*, returning true if the content was
+        successfully parsed; otherwise returns false.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-load(self, contents: PySide2.QtCore.QByteArray) -> bool
-load(self, contents: PySide2.QtCore.QXmlStreamReader) -> bool
-load(self, filename: str) -> bool
-```
+        ```python
+        load(self, contents: PySide2.QtCore.QByteArray) -> bool
+        load(self, contents: PySide2.QtCore.QXmlStreamReader) -> bool
+        load(self, filename: str) -> bool
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#load"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#load"""
         ...
 
     def matrixForElement(self, id: str) -> Any:
         """X.matrixForElement(id) -> PythonQt.QtGui.QMatrix
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-matrixForElement(self, id: str) -> PySide2.QtGui.QMatrix
-```
+        ```python
+        matrixForElement(self, id: str) -> PySide2.QtGui.QMatrix
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#matrixForElement"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#matrixForElement"""
         ...
 
     def metaObject(self) -> Any:
@@ -2088,49 +2091,49 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#matrixForElement"""
     def render(self, p: Any, elementId: Any, bounds: Any) -> None:
         """X.render(p, elementId, bounds)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*elementId*, const [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) \\&*bounds* \\= QRectF())
+        ### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*elementId*, const [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) \\&*bounds* \\= QRectF())
 
-Renders the given element with *elementId* using the given *painter* on the specified
-*bounds*. If the bounding rectangle is not specified the SVG element is mapped to the
-whole paint device.
+        Renders the given element with *elementId* using the given *painter* on the specified
+        *bounds*. If the bounding rectangle is not specified the SVG element is mapped to the
+        whole paint device.
 
-### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) \\&*bounds*)
+        ### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*, const [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html) \\&*bounds*)
 
-Renders the current document, or the current frame of an animated document, using the
-given *painter* on the specified *bounds* within the painter. If *bounds* is not empty,
-the output will be scaled to fill it, ignoring any aspect ratio implied by the SVG.
+        Renders the current document, or the current frame of an animated document, using the
+        given *painter* on the specified *bounds* within the painter. If *bounds* is not empty,
+        the output will be scaled to fill it, ignoring any aspect ratio implied by the SVG.
 
-### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*)
+        ### `[slot]` void QSvgRenderer::render([QPainter](https://doc.qt.io/archives/qt-5.15/qpainter.html) \\**painter*)
 
-Renders the current document, or the current frame of an animated document, using the
-given *painter*.
+        Renders the current document, or the current frame of an animated document, using the
+        given *painter*.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-render(self, p: PySide2.QtGui.QPainter) -> None
-render(self, p: PySide2.QtGui.QPainter, bounds: PySide2.QtCore.QRectF) -> None
-render(self, p: PySide2.QtGui.QPainter, elementId: str, bounds: PySide2.QtCore.QRectF=...) -> None
-```
+        ```python
+        render(self, p: PySide2.QtGui.QPainter) -> None
+        render(self, p: PySide2.QtGui.QPainter, bounds: PySide2.QtCore.QRectF) -> None
+        render(self, p: PySide2.QtGui.QPainter, elementId: str, bounds: PySide2.QtCore.QRectF=...) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#render"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#render"""
         ...
 
     def repaintNeeded(self, *args: Any, **kwargs: Any) -> Any:
         """Native PythonQt.QtSvg.QSvgRenderer.repaintNeeded; argument details are not documented.
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[signal]` void QSvgRenderer::repaintNeeded()
+        ### `[signal]` void QSvgRenderer::repaintNeeded()
 
-This signal is emitted whenever the rendering of the document needs to be updated,
-usually for the purposes of animation.
+        This signal is emitted whenever the rendering of the document needs to be updated,
+        usually for the purposes of animation.
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#repaintNeeded"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#repaintNeeded"""
         ...
 
     def sender(self) -> Any:
@@ -2144,25 +2147,25 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#repaintNeeded"""
     def setCurrentFrame(self, arg__1: int) -> None:
         """X.setCurrentFrame(arg__1)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setCurrentFrame(self, arg__1: int) -> None
-```
+        ```python
+        setCurrentFrame(self, arg__1: int) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setCurrentFrame"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setCurrentFrame"""
         ...
 
     def setFramesPerSecond(self, num: int) -> None:
         """X.setFramesPerSecond(num)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setFramesPerSecond(self, num: int) -> None
-```
+        ```python
+        setFramesPerSecond(self, num: int) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setFramesPerSecond"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setFramesPerSecond"""
         ...
 
     def setObjectName(self, name: Any) -> Any:
@@ -2180,14 +2183,14 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setFramesPerSecond"
     def setViewBox(self, viewbox: Any) -> None:
         """X.setViewBox(viewbox)
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-setViewBox(self, viewbox: PySide2.QtCore.QRect) -> None
-setViewBox(self, viewbox: PySide2.QtCore.QRectF) -> None
-```
+        ```python
+        setViewBox(self, viewbox: PySide2.QtCore.QRect) -> None
+        setViewBox(self, viewbox: PySide2.QtCore.QRectF) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setViewBox"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setViewBox"""
         ...
 
     def signalsBlocked(self) -> bool:
@@ -2213,61 +2216,61 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#setViewBox"""
     def viewBoxF(self) -> Any:
         """X.viewBoxF() -> PythonQt.QtCore.QRectF
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-viewBoxF(self) -> PySide2.QtCore.QRectF
-```
+        ```python
+        viewBoxF(self) -> PySide2.QtCore.QRectF
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBoxF"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBoxF"""
         ...
     aspectRatioMode: Any
-    'Qt 5 reference:\n\n### aspectRatioMode : [Qt::AspectRatioMode](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum)\n\nhow rendering adheres to the SVG view box aspect ratio\n\nThe accepted modes are:\n\n- [Qt::IgnoreAspectRatio](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum) (the default): the aspect ratio is ignored and the rendering is stretched to the target bounds.\n- [Qt::KeepAspectRatio](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum): rendering is centered and scaled as large as possible within the target bounds while preserving aspect ratio.\n\nThis property was introduced in Qt 5.15.\n\n**Access functions:**\n\n| Qt::AspectRatioMode | **aspectRatioMode**() const |\n| --- | --- |\n| void | **setAspectRatioMode**(Qt::AspectRatioMode *mode*) |\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#aspectRatioMode'
+    "Qt 5 reference:\n\n### aspectRatioMode : [Qt::AspectRatioMode](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum)\n\nhow rendering adheres to the SVG view box aspect ratio\n\nThe accepted modes are:\n\n- [Qt::IgnoreAspectRatio](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum) (the default): the aspect ratio is ignored and the rendering is stretched to the target bounds.\n- [Qt::KeepAspectRatio](https://doc.qt.io/archives/qt-5.15/qt.html#AspectRatioMode-enum): rendering is centered and scaled as large as possible within the target bounds while preserving aspect ratio.\n\nThis property was introduced in Qt 5.15.\n\n**Access functions:**\n\n| Qt::AspectRatioMode | **aspectRatioMode**() const |\n| --- | --- |\n| void | **setAspectRatioMode**(Qt::AspectRatioMode *mode*) |\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#aspectRatioMode"
     currentFrame: int
     framesPerSecond: int
-    'Qt 5 reference:\n\n### framesPerSecond : int\n\nThis property holds the number of frames per second to be shown\n\nThe number of frames per second is 0 if the current document is not animated.\n\n**Access functions:**\n\n| int | **framesPerSecond**() const |\n| --- | --- |\n| void | **setFramesPerSecond**(int *num*) |\n\n**See also**\n[animated](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond'
+    "Qt 5 reference:\n\n### framesPerSecond : int\n\nThis property holds the number of frames per second to be shown\n\nThe number of frames per second is 0 if the current document is not animated.\n\n**Access functions:**\n\n| int | **framesPerSecond**() const |\n| --- | --- |\n| void | **setFramesPerSecond**(int *num*) |\n\n**See also**\n[animated](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#animated)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#framesPerSecond"
     objectName: Any
     viewBox: QRectF
-    'Qt 5 reference:\n\n### viewBox : [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html)\n\nThis property holds the rectangle specifying the visible area of the document in logical\ncoordinates\n\nThis property was introduced in Qt 4.2.\n\n**Access functions:**\n\n| QRectF | **viewBoxF**() const |\n| --- | --- |\n| void | **setViewBox**(const QRect \\&*viewbox*) |\n| void | **setViewBox**(const QRectF \\&*viewbox*) |\n\n### [QRect](https://doc.qt.io/archives/qt-5.15/qrect.html) QSvgRenderer::viewBox() const\n\nReturns\n[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)().toRect().\n\n**See also**\n[setViewBox](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)() and\n[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox'
+    "Qt 5 reference:\n\n### viewBox : [QRectF](https://doc.qt.io/archives/qt-5.15/qrectf.html)\n\nThis property holds the rectangle specifying the visible area of the document in logical\ncoordinates\n\nThis property was introduced in Qt 4.2.\n\n**Access functions:**\n\n| QRectF | **viewBoxF**() const |\n| --- | --- |\n| void | **setViewBox**(const QRect \\&*viewbox*) |\n| void | **setViewBox**(const QRectF \\&*viewbox*) |\n\n### [QRect](https://doc.qt.io/archives/qt-5.15/qrect.html) QSvgRenderer::viewBox() const\n\nReturns\n[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)().toRect().\n\n**See also**\n[setViewBox](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)() and\n[viewBoxF](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox-prop)().\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html#viewBox"
 
 class QSvgWidget:
     """PythonQtInstanceWrapper object
 
-Native bases: PythonQtInstanceWrapper
+    Native bases: PythonQtInstanceWrapper
 
-Supplemental documentation:
-Qt 5 reference:
+    Supplemental documentation:
+    Qt 5 reference:
 
-## Detailed Description
+    ## Detailed Description
 
-This class enables developers to display SVG drawings alongside standard widgets, and is
-used in much the same way as [QLabel](https://doc.qt.io/archives/qt-5.15/qlabel.html) is
-used for displaying text and bitmap images.
+    This class enables developers to display SVG drawings alongside standard widgets, and is
+    used in much the same way as [QLabel](https://doc.qt.io/archives/qt-5.15/qlabel.html) is
+    used for displaying text and bitmap images.
 
-Since QSvgWidget is a subclass of
-[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html), SVG drawings are rendered
-using the properties of the display. More control can be exercised over the rendering
-process with the [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html)
-class, as this can be used to paint onto other paint devices, such as
-[QImage](https://doc.qt.io/archives/qt-5.15/qimage.html) and QGLWidget. The renderer
-used by the widget can be obtained with the
-[renderer](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer)() function.
+    Since QSvgWidget is a subclass of
+    [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html), SVG drawings are rendered
+    using the properties of the display. More control can be exercised over the rendering
+    process with the [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html)
+    class, as this can be used to paint onto other paint devices, such as
+    [QImage](https://doc.qt.io/archives/qt-5.15/qimage.html) and QGLWidget. The renderer
+    used by the widget can be obtained with the
+    [renderer](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer)() function.
 
-Each QSvgWidget can be constructed with the file name of a SVG file, or they can be
-constructed without a specific file to render and one can be supplied later. The
-[load](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#load)() functions provide two
-different ways to load an SVG file: they accept either the file name of an SVG file or a
-[QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) containing the
-serialized XML representation of an SVG file.
+    Each QSvgWidget can be constructed with the file name of a SVG file, or they can be
+    constructed without a specific file to render and one can be supplied later. The
+    [load](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#load)() functions provide two
+    different ways to load an SVG file: they accept either the file name of an SVG file or a
+    [QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) containing the
+    serialized XML representation of an SVG file.
 
-By default, the widget provides a size hint to reflect the size of the drawing that it
-displays. If no data has been loaded, the widget provides the default
-[QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) size hint. Subclass this
-class and reimplement
-[sizeHint](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#sizeHint)() if you need to
-customize this behavior.
+    By default, the widget provides a size hint to reflect the size of the drawing that it
+    displays. If no data has been loaded, the widget provides the default
+    [QWidget](https://doc.qt.io/archives/qt-5.15/qwidget.html) size hint. Subclass this
+    class and reimplement
+    [sizeHint](https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#sizeHint)() if you need to
+    customize this behavior.
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html"""
+    Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html"""
 
     def __init__(self, *args: Any, **kwargs: Any) -> None:
         """Native constructor; consult class documentation for supported overloads."""
@@ -2700,25 +2703,25 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html"""
     def load(self, file: Any) -> None:
         """X.load(file)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[slot]` void QSvgWidget::load(const [QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) \\&*contents*)
+        ### `[slot]` void QSvgWidget::load(const [QByteArray](https://doc.qt.io/archives/qt-5.15/qbytearray.html) \\&*contents*)
 
-Loads the specified SVG format *contents* and updates the widget.
+        Loads the specified SVG format *contents* and updates the widget.
 
-### `[slot]` void QSvgWidget::load(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*file*)
+        ### `[slot]` void QSvgWidget::load(const [QString](https://doc.qt.io/archives/qt-5.15/qstring.html) \\&*file*)
 
-Loads the contents of the specified SVG *file* and updates the widget.
+        Loads the contents of the specified SVG *file* and updates the widget.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-load(self, contents: PySide2.QtCore.QByteArray) -> None
-load(self, file: str) -> None
-```
+        ```python
+        load(self, contents: PySide2.QtCore.QByteArray) -> None
+        load(self, file: str) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#load"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#load"""
         ...
 
     def logicalDpiX(self) -> int:
@@ -2832,22 +2835,22 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#load"""
     def paintEvent(self, event: Any) -> None:
         """X.paintEvent(event)
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### `[override virtual protected]` void QSvgWidget::paintEvent([QPaintEvent](https://doc.qt.io/archives/qt-5.15/qpaintevent.html) \\**event*)
+        ### `[override virtual protected]` void QSvgWidget::paintEvent([QPaintEvent](https://doc.qt.io/archives/qt-5.15/qpaintevent.html) \\**event*)
 
-Reimplements:
-[QWidget::paintEvent](https://doc.qt.io/archives/qt-5.15/qwidget.html#paintEvent)(QPaintEvent
-\\*event).
+        Reimplements:
+        [QWidget::paintEvent](https://doc.qt.io/archives/qt-5.15/qwidget.html#paintEvent)(QPaintEvent
+        \\*event).
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-paintEvent(self, event: PySide2.QtGui.QPaintEvent) -> None
-```
+        ```python
+        paintEvent(self, event: PySide2.QtGui.QPaintEvent) -> None
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#paintEvent"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#paintEvent"""
         ...
 
     def paintingActive(self) -> bool:
@@ -2881,7 +2884,7 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#paintEvent"""
     def raise_(self) -> Any:
         """X.raise()
 
-Native spelling: raise; access it through getattr on the native object."""
+        Native spelling: raise; access it through getattr on the native object."""
         ...
 
     def redirected(self, offset: Any) -> Any:
@@ -2908,27 +2911,29 @@ Native spelling: raise; access it through getattr on the native object."""
         """X.removeEventFilter(obj)"""
         ...
 
-    def render(self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any) -> Any:
+    def render(
+        self, target: Any, targetOffset: Any, sourceRegion: Any, renderFlags: Any
+    ) -> Any:
         """X.render(target, targetOffset, sourceRegion, renderFlags)"""
         ...
 
     def renderer(self) -> Any:
         """X.renderer() -> PythonQt.QtSvg.QSvgRenderer
 
-Supplemental documentation:
-Qt 5 reference:
+        Supplemental documentation:
+        Qt 5 reference:
 
-### [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\*QSvgWidget::renderer() const
+        ### [QSvgRenderer](https://doc.qt.io/archives/qt-5.15/qsvgrenderer.html) \\*QSvgWidget::renderer() const
 
-Returns the renderer used to display the contents of the widget.
+        Returns the renderer used to display the contents of the widget.
 
-Upstream PySide2 reference signatures (binding differences may apply):
+        Upstream PySide2 reference signatures (binding differences may apply):
 
-```python
-renderer(self) -> PySide2.QtSvg.QSvgRenderer
-```
+        ```python
+        renderer(self) -> PySide2.QtSvg.QSvgRenderer
+        ```
 
-Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer"""
+        Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer"""
         ...
 
     def repaint(self, x: Any, y: Any, w: Any, h: Any) -> Any:
@@ -3415,7 +3420,7 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer"""
     rect: QRect
     size: QSize
     sizeHint: QSize
-    'Qt 5 reference:\n\n### `[override virtual]` [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QSvgWidget::sizeHint() const\n\nReimplements an access function for property:\n[QWidget::sizeHint](https://doc.qt.io/archives/qt-5.15/qwidget.html#sizeHint-prop).\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#sizeHint'
+    "Qt 5 reference:\n\n### `[override virtual]` [QSize](https://doc.qt.io/archives/qt-5.15/qsize.html) QSvgWidget::sizeHint() const\n\nReimplements an access function for property:\n[QWidget::sizeHint](https://doc.qt.io/archives/qt-5.15/qwidget.html#sizeHint-prop).\n\nSource: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#sizeHint"
     sizeIncrement: QSize
     sizePolicy: QSizePolicy
     statusTip: Any
@@ -3436,4 +3441,5 @@ Source: https://doc.qt.io/archives/qt-5.15/qsvgwidget.html#renderer"""
     windowTitle: Any
     x: Any
     y: Any
-__all__ = ['QGraphicsSvgItem', 'QSvgGenerator', 'QSvgRenderer', 'QSvgWidget']
+
+__all__ = ["QGraphicsSvgItem", "QSvgGenerator", "QSvgRenderer", "QSvgWidget"]

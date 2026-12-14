@@ -16,15 +16,33 @@ def test_moved_module_when_imported_then_import_error_names_new_home(name):
 
 
 @pytest.mark.parametrize("name", sorted(MOVED))
-@pytest.mark.parametrize("form", ["import fontlab_echopy.{n}", "from fontlab_echopy.{n} import x", "from fontlab_echopy.{n}.sub import y", "import fontlab_echopy.{n}.sub"])
-def test_moved_module_when_submodule_imported_then_import_error_names_new_home(name, form):
+@pytest.mark.parametrize(
+    "form",
+    [
+        "import fontlab_echopy.{n}",
+        "from fontlab_echopy.{n} import x",
+        "from fontlab_echopy.{n}.sub import y",
+        "import fontlab_echopy.{n}.sub",
+    ],
+)
+def test_moved_module_when_submodule_imported_then_import_error_names_new_home(
+    name, form
+):
     with pytest.raises(ImportError, match=MOVED[name]):
         exec(form.format(n=name), {})
 
 
 def test_moved_modules_when_listed_then_not_shipped_or_exported():
-    assert not set(MOVED) & set(fontlab_echopy.__all__), "moved names must not be exported"
-    assert {"GlyphsApp", "vanilla", "AppKit", "fontlabapp_shim", "aidus_code_tools"} <= set(MOVED)
+    assert not set(MOVED) & set(fontlab_echopy.__all__), (
+        "moved names must not be exported"
+    )
+    assert {
+        "GlyphsApp",
+        "vanilla",
+        "AppKit",
+        "fontlabapp_shim",
+        "aidus_code_tools",
+    } <= set(MOVED)
 
 
 def test_unknown_attribute_when_accessed_then_attribute_error():

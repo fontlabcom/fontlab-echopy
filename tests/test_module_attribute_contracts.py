@@ -38,18 +38,34 @@ def load_value(tmp_path, monkeypatch, name, stage, *, native=True):
 
 @pytest.mark.parametrize("stage", ["raw", "merged"])
 @pytest.mark.parametrize("route", ["native", "alias"])
-@pytest.mark.parametrize("name", [
-    "value", "value-with-dash", "_echopy_value", "_echopy-value",
-    "_echopy_value-with-dash", "_echopy_builtins",
-])
+@pytest.mark.parametrize(
+    "name",
+    [
+        "value",
+        "value-with-dash",
+        "_echopy_value",
+        "_echopy-value",
+        "_echopy_value-with-dash",
+        "_echopy_builtins",
+    ],
+)
 def test_allowed_module_value_when_written_then_all_routes_share_current_identity(
-    tmp_path, monkeypatch, name, route, stage,
+    tmp_path,
+    monkeypatch,
+    name,
+    route,
+    stage,
 ):
     facade, native = load_value(tmp_path, monkeypatch, name, stage)
     alias = source_name(name)
-    state = {key: facade.__dict__[key] for key in (
-        "_echopy_native", "_echopy_name", "_echopy_aliases",
-    )}
+    state = {
+        key: facade.__dict__[key]
+        for key in (
+            "_echopy_native",
+            "_echopy_name",
+            "_echopy_aliases",
+        )
+    }
     first = getattr(native, name)
     assert getattr(facade, name) is getattr(facade, alias) is first
     replacement = object()
@@ -71,10 +87,16 @@ def test_allowed_module_value_when_written_then_all_routes_share_current_identit
 
 @pytest.mark.parametrize("stage", ["raw", "merged"])
 def test_annotation_only_prefix_value_when_offline_then_it_stays_absent(
-    tmp_path, monkeypatch, stage,
+    tmp_path,
+    monkeypatch,
+    stage,
 ):
     facade, native = load_value(
-        tmp_path, monkeypatch, "_echopy-value", stage, native=False,
+        tmp_path,
+        monkeypatch,
+        "_echopy-value",
+        stage,
+        native=False,
     )
     assert native is None and "_echopy_value" in facade.__annotations__
     assert not hasattr(facade, "_echopy-value")
@@ -84,7 +106,10 @@ def test_annotation_only_prefix_value_when_offline_then_it_stays_absent(
 @pytest.mark.parametrize("stage", ["raw", "merged"])
 @pytest.mark.parametrize("route", ["native", "alias"])
 def test_native_write_rejection_when_aliased_then_error_and_original_value_survive(
-    tmp_path, monkeypatch, stage, route,
+    tmp_path,
+    monkeypatch,
+    stage,
+    route,
 ):
     name = "_echopy-value"
     facade, native = load_value(tmp_path, monkeypatch, name, stage)
@@ -109,7 +134,9 @@ def adjacent_doc(tree, name):
     for index, node in enumerate(tree.body):
         if isinstance(node, ast.AnnAssign) and node.target.id == name:
             following = tree.body[index + 1] if index + 1 < len(tree.body) else None
-            if isinstance(following, ast.Expr) and isinstance(following.value, ast.Constant):
+            if isinstance(following, ast.Expr) and isinstance(
+                following.value, ast.Constant
+            ):
                 return following.value.value
     return None
 
@@ -118,7 +145,11 @@ def adjacent_doc(tree, name):
 @pytest.mark.parametrize("name", ["value", "value-with-dash"])
 @pytest.mark.parametrize("captured_doc", [None, "Owned captured value documentation."])
 def test_module_annotation_when_enriched_then_doc_type_and_offline_absence_survive(
-    tmp_path, monkeypatch, collection, name, captured_doc,
+    tmp_path,
+    monkeypatch,
+    collection,
+    name,
+    captured_doc,
 ):
     info = {"name": name, "type": "int"}
     if captured_doc:
@@ -131,9 +162,17 @@ def test_module_annotation_when_enriched_then_doc_type_and_offline_absence_survi
     assert raw_doc == captured_doc, "Raw source must preserve captured attribute docs"
     overlay = tmp_path / "overlay.json"
     supplemental = "Owned maintained value documentation."
-    overlay.write_text(json.dumps({NATIVE + "." + alias: {
-        "doc": supplemental, "returns": "str", "source": "owned-source",
-    }}))
+    overlay.write_text(
+        json.dumps(
+            {
+                NATIVE + "." + alias: {
+                    "doc": supplemental,
+                    "returns": "str",
+                    "source": "owned-source",
+                }
+            }
+        )
+    )
     assert merge(raw, merged, [overlay]) == {"applied": 1, "unmatched": []}
     stub = merged / (NATIVE + ".pyi")
     tree = ast.parse(stub.read_text())
@@ -157,23 +196,41 @@ def test_module_annotation_when_enriched_then_doc_type_and_offline_absence_survi
     assert not hasattr(facade, name), "Documentation must not invent native values"
 
 
-def test_value_overlay_when_multiple_inputs_then_maintained_precedence_is_retained(tmp_path):
+def test_value_overlay_when_multiple_inputs_then_maintained_precedence_is_retained(
+    tmp_path,
+):
     raw, merged = tmp_path / "raw", tmp_path / "merged"
-    generate({"modules": {NATIVE: {"namespace": {
-        "attributes": [{"name": "value", "type": "int", "doc": "Native value."}],
-    }}}}, raw)
+    generate(
+        {
+            "modules": {
+                NATIVE: {
+                    "namespace": {
+                        "attributes": [
+                            {"name": "value", "type": "int", "doc": "Native value."}
+                        ],
+                    }
+                }
+            }
+        },
+        raw,
+    )
     overlays = []
-    for index, patch in enumerate([
-        {"doc": "First overlay.", "returns": "float", "source": "first"},
-        {"doc": "Final overlay.", "source": "second"},
-    ]):
+    for index, patch in enumerate(
+        [
+            {"doc": "First overlay.", "returns": "float", "source": "first"},
+            {"doc": "Final overlay.", "source": "second"},
+        ]
+    ):
         path = tmp_path / f"overlay-{index}.json"
         path.write_text(json.dumps({NATIVE + ".value": patch}))
         overlays.append(path)
     assert merge(raw, merged, overlays) == {"applied": 1, "unmatched": []}
     tree = ast.parse((merged / (NATIVE + ".pyi")).read_text())
     doc = adjacent_doc(tree, "value")
-    assert doc == "Native value.\n\nSupplemental documentation:\nFinal overlay.\n\nSource: second"
+    assert (
+        doc
+        == "Native value.\n\nSupplemental documentation:\nFinal overlay.\n\nSource: second"
+    )
     node = next(item for item in tree.body if isinstance(item, ast.AnnAssign))
     assert ast.unparse(node.annotation) == "float"
 

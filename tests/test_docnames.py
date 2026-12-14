@@ -92,8 +92,13 @@ def test_docnames_when_package_carries_shim_marker_then_exported(tmp_path):
     (source / "unmarked/__init__.pyi").write_text("class Helper: ...\n")
     report = export_docnames(tmp_path / "out", source=source)
     assert report["modules"]["dynamic_api"]["declared_names"] == ["ActionPath", "Menu"]
-    assert "unmarked" not in report["modules"], "only marked shims are documentation namespaces"
-    assert "fontlab_echopy.dynamic_api import" in (tmp_path / "out/dynamic_api/__init__.py").read_text()
+    assert "unmarked" not in report["modules"], (
+        "only marked shims are documentation namespaces"
+    )
+    assert (
+        "fontlab_echopy.dynamic_api import"
+        in (tmp_path / "out/dynamic_api/__init__.py").read_text()
+    )
 
 
 def test_docnames_when_shim_reexports_then_alias_resolves_through_griffe(tmp_path):
@@ -115,8 +120,12 @@ def test_docnames_when_shim_reexports_then_alias_resolves_through_griffe(tmp_pat
     out = tmp_path / "out"
     report = export_docnames(out, source=source)
     assert report["modules"]["dynamic_ui"]["declared_names"] == ["Button"]
-    assert "Any" not in report["modules"]["dynamic_ui"]["declared_names"], "typing imports are not exports"
-    loader = griffe.GriffeLoader(search_paths=[out, tmp_path / "src"], allow_inspection=False)
+    assert "Any" not in report["modules"]["dynamic_ui"]["declared_names"], (
+        "typing imports are not exports"
+    )
+    loader = griffe.GriffeLoader(
+        search_paths=[out, tmp_path / "src"], allow_inspection=False
+    )
     dynamic_ui = loader.load("dynamic_ui")
     loader.load("pkg")
     loader.resolve_aliases(implicit=True, external=True)

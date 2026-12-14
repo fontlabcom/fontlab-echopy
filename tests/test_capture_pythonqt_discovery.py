@@ -46,7 +46,9 @@ def test_capture_when_root_and_registry_disagree_then_root_object_has_precedence
     assert result()["subpackages"]["QtOwned"]["namespace"]["names"] == ["root"]
 
 
-def test_capture_when_seed_requires_import_then_captures_imported_child(owned, monkeypatch):
+def test_capture_when_seed_requires_import_then_captures_imported_child(
+    owned, monkeypatch
+):
     monkeypatch.setattr(tool, "QT_SEEDS", ("QtOwned",))
     imported, calls = child("QtOwned", "imported"), []
     original = tool.resolve
@@ -67,7 +69,9 @@ def test_capture_when_seed_requires_import_then_captures_imported_child(owned, m
 def test_capture_when_only_nested_child_registered_then_discovers_immediate_parent(
     owned, monkeypatch
 ):
-    monkeypatch.setitem(sys.modules, "PythonQt.QtOwned.Deep", child("QtOwned.Deep", "deep"))
+    monkeypatch.setitem(
+        sys.modules, "PythonQt.QtOwned.Deep", child("QtOwned.Deep", "deep")
+    )
     monkeypatch.setattr(tool, "resolve", lambda name: owned)
     calls = []
 
@@ -81,7 +85,9 @@ def test_capture_when_only_nested_child_registered_then_discovers_immediate_pare
     assert calls == ["PythonQt.QtOwned"]
 
 
-def test_capture_when_root_child_is_scalar_then_never_imports_a_shadow(owned, monkeypatch):
+def test_capture_when_root_child_is_scalar_then_never_imports_a_shadow(
+    owned, monkeypatch
+):
     owned.QtOwned = 7
     monkeypatch.setattr(tool, "resolve", lambda name: owned)
     monkeypatch.setattr(
@@ -111,7 +117,9 @@ def test_capture_when_child_import_missing_then_distinguishes_absence_from_depen
     assert data["namespace"]["errors"] == expected
 
 
-def test_capture_when_root_child_read_fails_then_records_once_and_continues(monkeypatch, owned):
+def test_capture_when_root_child_read_fails_then_records_once_and_continues(
+    monkeypatch, owned
+):
     calls = []
 
     class Broken(ModuleType):
@@ -130,7 +138,9 @@ def test_capture_when_root_child_read_fails_then_records_once_and_continues(monk
     data = result()
     assert list(data["subpackages"]) == ["QtGood"]
     assert data["namespace"]["errors"] == [{"name": "QtBad", "error": "ValueError"}]
-    assert calls == ["QtBad"], "Failed API getters must not be retried by child discovery"
+    assert calls == ["QtBad"], (
+        "Failed API getters must not be retried by child discovery"
+    )
 
 
 @pytest.mark.parametrize("error", [ImportError, RuntimeError])
@@ -157,7 +167,9 @@ def test_capture_when_registry_changes_during_import_then_finishes_original_snap
     monkeypatch.setattr(tool, "resolve", lambda name: owned)
 
     def load(name):
-        monkeypatch.setitem(sys.modules, "PythonQt.AddedLater", child("AddedLater", "later"))
+        monkeypatch.setitem(
+            sys.modules, "PythonQt.AddedLater", child("AddedLater", "later")
+        )
         return child("QtOwned", "original")
 
     monkeypatch.setattr("importlib.import_module", load)

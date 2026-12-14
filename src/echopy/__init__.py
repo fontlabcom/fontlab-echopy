@@ -1,5 +1,6 @@
 # this_file: src/echopy/__init__.py
 """Lazy compatibility aliases sharing canonical fontlab_echopy modules."""
+
 from importlib import import_module, util
 from importlib.abc import Loader, MetaPathFinder
 from importlib.machinery import ModuleSpec
@@ -8,9 +9,17 @@ from pathlib import Path
 from types import ModuleType
 
 __all__ = ["fontlab", "fontgate", "fontpr", "PythonQt"]
-_canonical = util.find_spec("fontlab_echopy")  # Locates the package without importing it.
-if _canonical is not None and _canonical.origin and Path(_canonical.origin).with_name("FL.py").exists():
-    __all__.insert(3, "FL")  # Listed once the FL shim has been generated from a capture.
+_canonical = util.find_spec(
+    "fontlab_echopy"
+)  # Locates the package without importing it.
+if (
+    _canonical is not None
+    and _canonical.origin
+    and Path(_canonical.origin).with_name("FL.py").exists()
+):
+    __all__.insert(
+        3, "FL"
+    )  # Listed once the FL shim has been generated from a capture.
 
 
 class _AliasLoader(Loader):
@@ -30,16 +39,26 @@ class _AliasLoader(Loader):
 
 class _AliasFinder(MetaPathFinder):
     """Resolve only echopy's namespace, without eagerly importing Qt sources."""
+
     _echopy_alias = True
 
-    def find_spec(self, fullname: str, path: list[str] | None = None, target: ModuleType | None = None) -> ModuleSpec | None:
+    def find_spec(
+        self,
+        fullname: str,
+        path: list[str] | None = None,
+        target: ModuleType | None = None,
+    ) -> ModuleSpec | None:
         if not fullname.startswith("echopy."):
             return None
         canonical = "fontlab_echopy." + fullname.removeprefix("echopy.")
         original = util.find_spec(canonical)
         if original is None:
             return None
-        return util.spec_from_loader(fullname, _AliasLoader(canonical), is_package=original.submodule_search_locations is not None)
+        return util.spec_from_loader(
+            fullname,
+            _AliasLoader(canonical),
+            is_package=original.submodule_search_locations is not None,
+        )
 
 
 if not any(getattr(finder, "_echopy_alias", False) for finder in sys.meta_path):

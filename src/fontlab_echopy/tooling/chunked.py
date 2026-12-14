@@ -5,6 +5,7 @@ Each remopy ``run`` has a 5 s deadline, 32 KiB of code and 64 KiB of output, so
 one module is surveyed first and then captured in small name groups. Everything
 is read-only: names, classes and signatures only, never property values.
 """
+
 from __future__ import annotations
 
 from collections.abc import Callable
@@ -16,7 +17,9 @@ from .capture import finish_module
 
 BUDGET = 120  # Members per host call; each call is split further when it fails.
 _RESOLVE = "from fontlab_echopy._runtime import resolve"
-_STUB = "def resolve(name):\n    import importlib\n    return importlib.import_module(name)"
+_STUB = (
+    "def resolve(name):\n    import importlib\n    return importlib.import_module(name)"
+)
 
 SURVEY = """
 import importlib, inspect
@@ -68,14 +71,23 @@ def plan_chunks(sizes: dict[str, int], budget: int = BUDGET) -> list[list[str]]:
     return chunks
 
 
-def capture_module(run: Callable[..., Any], module: str, failures: tuple[type[Exception], ...]) -> dict[str, Any]:
+def capture_module(
+    run: Callable[..., Any], module: str, failures: tuple[type[Exception], ...]
+) -> dict[str, Any]:
     """``run(code, **vars)`` must return an object with ``.value``; returns a capture item."""
     survey = run(remote_source(SURVEY), MODULE=module).value
     if not survey["available"]:
         return {"available": False, "reason": "native module absent", "namespace": {}}
     code = remote_source(CHUNK)
-    scope: dict[str, Any] = {"name": module, "doc": survey["doc"], "names": survey["names"],
-                             "classes": [], "functions": [], "attributes": [], "errors": []}
+    scope: dict[str, Any] = {
+        "name": module,
+        "doc": survey["doc"],
+        "names": survey["names"],
+        "classes": [],
+        "functions": [],
+        "attributes": [],
+        "errors": [],
+    }
 
     def fetch(names: list[str]) -> None:
         try:
@@ -88,11 +100,21 @@ def capture_module(run: Callable[..., Any], module: str, failures: tuple[type[Ex
                 return
             # One name that cannot be captured is a recorded gap, as in a direct capture.
             scope["errors"].append({"name": names[0], "error": type(error).__name__})
-            scope["attributes"].append({"name": names[0], "type": "Any", "doc": "Native member could not be inspected."})
+            scope["attributes"].append(
+                {
+                    "name": names[0],
+                    "type": "Any",
+                    "doc": "Native member could not be inspected.",
+                }
+            )
             return
         for key in ("classes", "functions", "attributes", "errors", "instance_classes"):
             scope.setdefault(key, []).extend(part.get(key, []))
 
     for names in plan_chunks(survey["sizes"]):
         fetch(names)
-    return {"available": True, "namespace": finish_module(scope, survey["exports"]), "subpackages": {}}
+    return {
+        "available": True,
+        "namespace": finish_module(scope, survey["exports"]),
+        "subpackages": {},
+    }

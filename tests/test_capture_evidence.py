@@ -22,7 +22,9 @@ class NativeCallable:
 
 
 @pytest.mark.parametrize("error", [TypeError, ValueError])
-def test_text_signature_when_inspection_fails_then_literal_evidence_is_used(monkeypatch, error):
+def test_text_signature_when_inspection_fails_then_literal_evidence_is_used(
+    monkeypatch, error
+):
     value = NativeCallable()
     value.__text_signature__ = "(value, /, *, label='a,b', enabled=True)"
 
@@ -36,8 +38,21 @@ def test_text_signature_when_inspection_fails_then_literal_evidence_is_used(monk
     assert info["signature_source"] == "__text_signature__"
 
 
-@pytest.mark.parametrize("text", ["($module, value=<unknown>)", "(value=unsafe())", "(value=owned.attr)", "(value", "(value)\npass\ndef other()", "(value, value)", "(value):\n pass\nresult = 1 #"])
-def test_text_signature_when_malformed_or_nonliteral_then_keeps_unresolved_evidence(text):
+@pytest.mark.parametrize(
+    "text",
+    [
+        "($module, value=<unknown>)",
+        "(value=unsafe())",
+        "(value=owned.attr)",
+        "(value",
+        "(value)\npass\ndef other()",
+        "(value, value)",
+        "(value):\n pass\nresult = 1 #",
+    ],
+)
+def test_text_signature_when_malformed_or_nonliteral_then_keeps_unresolved_evidence(
+    text,
+):
     value = NativeCallable()
     value.__text_signature__ = text
     info = capture.callable_info("native", value)
@@ -111,12 +126,22 @@ def test_class_when_allocator_inherited_then_keeps_init_allocation_and_mro_separ
 def test_required_seeds_when_present_missing_or_root_absent_then_reported(monkeypatch):
     root = SimpleNamespace(QtCore=SimpleNamespace())
     monkeypatch.setattr(capture, "resolve", lambda name: root)
-    monkeypatch.setattr(capture, "_pythonqt_child", lambda root, child, errors: getattr(root, child, None))
+    monkeypatch.setattr(
+        capture,
+        "_pythonqt_child",
+        lambda root, child, errors: getattr(root, child, None),
+    )
     item = capture.capture(["PythonQt"])["modules"]["PythonQt"]
-    assert item["required_seeds"] == {"discovered": ["QtCore"], "missing": sorted(set(capture.QT_SEEDS) - {"QtCore"})}
+    assert item["required_seeds"] == {
+        "discovered": ["QtCore"],
+        "missing": sorted(set(capture.QT_SEEDS) - {"QtCore"}),
+    }
     monkeypatch.setattr(capture, "resolve", lambda name: None)
     item = capture.capture(["PythonQt"])["modules"]["PythonQt"]
-    assert item["required_seeds"] == {"discovered": [], "missing": sorted(capture.QT_SEEDS)}
+    assert item["required_seeds"] == {
+        "discovered": [],
+        "missing": sorted(capture.QT_SEEDS),
+    }
 
 
 def test_required_seeds_when_getter_fails_then_missing_and_not_retried(monkeypatch):
@@ -140,7 +165,9 @@ def test_required_seeds_when_getter_fails_then_missing_and_not_retried(monkeypat
     assert calls == ["QtCore"]
 
 
-def test_chunked_when_metadata_roundtrips_then_generation_merge_preserve_evidence(monkeypatch, tmp_path):
+def test_chunked_when_metadata_roundtrips_then_generation_merge_preserve_evidence(
+    monkeypatch, tmp_path
+):
     module = ModuleType("owned_absent_native")
     module.native = NativeCallable()
     module.native.__text_signature__ = "(value, /, *, label=None)"
@@ -159,27 +186,50 @@ def test_chunked_when_metadata_roundtrips_then_generation_merge_preserve_evidenc
         return SimpleNamespace(value=json.loads(json.dumps(scope["result"])))
 
     item = chunked.capture_module(run, module.__name__, (ValueError,))
-    assert item["namespace"] == capture.capture([module.__name__])["modules"][module.__name__]["namespace"]
+    assert (
+        item["namespace"]
+        == capture.capture([module.__name__])["modules"][module.__name__]["namespace"]
+    )
     before = copy.deepcopy(item)
     raw, merged = tmp_path / "raw", tmp_path / "merged"
     generate({"modules": {module.__name__: item}}, raw, {"sha256": "owned-capture"})
     merge(raw, merged, [])
     source = (merged / f"{module.__name__}.pyi").read_text()
-    assert "Allocation provenance." in source and "Captured native MRO: Point, object" in source
-    native = next(n for n in ast.parse(source).body if isinstance(n, ast.FunctionDef) and n.name == "native")
+    assert (
+        "Allocation provenance." in source
+        and "Captured native MRO: Point, object" in source
+    )
+    native = next(
+        n
+        for n in ast.parse(source).body
+        if isinstance(n, ast.FunctionDef) and n.name == "native"
+    )
     assert [a.arg for a in native.args.posonlyargs] == ["value"]
     assert [a.arg for a in native.args.kwonlyargs] == ["label"]
     assert item == before
-    assert json.loads((merged / "_provenance.json").read_text())["capture_identity"] == {"sha256": "owned-capture"}
+    assert json.loads((merged / "_provenance.json").read_text())[
+        "capture_identity"
+    ] == {"sha256": "owned-capture"}
 
 
-def test_capture_cli_when_owned_qt_present_then_persists_required_seed_diagnostics(monkeypatch, tmp_path):
+def test_capture_cli_when_owned_qt_present_then_persists_required_seed_diagnostics(
+    monkeypatch, tmp_path
+):
     from fontlab_echopy.tooling.cli import main
 
     root = SimpleNamespace(QtCore=SimpleNamespace())
-    monkeypatch.setattr(capture, "resolve", lambda name: root if name == "PythonQt" else None)
-    monkeypatch.setattr(capture, "_pythonqt_child", lambda root, child, errors: getattr(root, child, None))
+    monkeypatch.setattr(
+        capture, "resolve", lambda name: root if name == "PythonQt" else None
+    )
+    monkeypatch.setattr(
+        capture,
+        "_pythonqt_child",
+        lambda root, child, errors: getattr(root, child, None),
+    )
     output = tmp_path / "capture.json"
     main(["capture", str(output)])
     item = json.loads(output.read_text())["modules"]["PythonQt"]
-    assert item["required_seeds"] == {"discovered": ["QtCore"], "missing": sorted(set(capture.QT_SEEDS) - {"QtCore"})}
+    assert item["required_seeds"] == {
+        "discovered": ["QtCore"],
+        "missing": sorted(set(capture.QT_SEEDS) - {"QtCore"}),
+    }

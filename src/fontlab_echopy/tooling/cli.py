@@ -31,8 +31,18 @@ def main(argv: list[str] | None = None) -> None:
         "--max-classes", type=int, default=0, help="0 = every matching class"
     )
     for command, flag, default, text in (
-        ("proteus-docs", "--api-docs", "vendor/api-docs", "Build the Proteus API overlay"),
-        ("mcp-docs", "--mcp-json", "vendor/mcp/fontlab-mcp.json", "Build the fontpr MCP overlay"),
+        (
+            "proteus-docs",
+            "--api-docs",
+            "vendor/api-docs",
+            "Build the Proteus API overlay",
+        ),
+        (
+            "mcp-docs",
+            "--mcp-json",
+            "vendor/mcp/fontlab-mcp.json",
+            "Build the fontpr MCP overlay",
+        ),
     ):
         ref = sub.add_parser(command, help=text)
         ref.add_argument(flag, type=Path, default=Path(default))
@@ -52,7 +62,10 @@ def main(argv: list[str] | None = None) -> None:
     docs.add_argument("output", type=Path)
     for command, text in (
         ("identities", "Write the capture identity manifest into a merged package"),
-        ("verify-identities", "Fail unless the shipped manifest matches the raw capture"),
+        (
+            "verify-identities",
+            "Fail unless the shipped manifest matches the raw capture",
+        ),
     ):
         ids = sub.add_parser(command, help=text)
         ids.add_argument("capture", type=Path)
@@ -117,7 +130,11 @@ def main(argv: list[str] | None = None) -> None:
     elif args.command in {"identities", "verify-identities"}:
         from .identities import verify_identities, write_identities
 
-        check = verify_identities if args.command == "verify-identities" else write_identities
+        check = (
+            verify_identities
+            if args.command == "verify-identities"
+            else write_identities
+        )
         manifest = check(args.capture, args.package)
         result = {
             "capture_sha256": manifest["capture_sha256"],
@@ -126,7 +143,10 @@ def main(argv: list[str] | None = None) -> None:
         }
     elif args.command == "generate":
         data = args.capture.read_bytes()
-        identity = {"sha256": hashlib.sha256(data).hexdigest(), "encoding": "original-utf8-file"}
+        identity = {
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "encoding": "original-utf8-file",
+        }
         result = generate(json.loads(data), args.output, identity)
     elif args.command == "proteus-docs":
         from .proteus import write as write_proteus
@@ -177,10 +197,14 @@ def main(argv: list[str] | None = None) -> None:
                 for name, entry in old["modules"].items()
                 if name.partition(".")[0] in args.retain
             }
-            data = dict(data, modules={
-                name: entry for name, entry in data["modules"].items()
-                if name not in args.retain
-            })
+            data = dict(
+                data,
+                modules={
+                    name: entry
+                    for name, entry in data["modules"].items()
+                    if name not in args.retain
+                },
+            )
         identity = {
             "sha256": hashlib.sha256(capture_bytes).hexdigest(),
             "encoding": "original-utf8-file" if args.capture else "canonical-json",

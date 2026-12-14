@@ -4,13 +4,32 @@
 C++ type mappings retain the legacy generator's conventions. Native source text
 is kept in docstrings so conversion never erases the original evidence.
 """
+
 from __future__ import annotations
 
 import ast
 import keyword
 import re
 
-TYPES = {"void": "None", "bool": "bool", "int": "int", "uint": "int", "long": "int", "unsigned int": "int", "qint64": "int", "quint64": "int", "float": "float", "double": "float", "qreal": "float", "QString": "str", "QByteArray": "bytes", "QStringList": "list[str]", "QVariant": "Any", "QVariantList": "list[Any]", "QVariantMap": "dict[str, Any]"}
+TYPES = {
+    "void": "None",
+    "bool": "bool",
+    "int": "int",
+    "uint": "int",
+    "long": "int",
+    "unsigned int": "int",
+    "qint64": "int",
+    "quint64": "int",
+    "float": "float",
+    "double": "float",
+    "qreal": "float",
+    "QString": "str",
+    "QByteArray": "bytes",
+    "QStringList": "list[str]",
+    "QVariant": "Any",
+    "QVariantList": "list[Any]",
+    "QVariantMap": "dict[str, Any]",
+}
 
 
 _QUOTED = re.compile(r"\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*'", re.DOTALL)
@@ -42,10 +61,22 @@ def annotation(text: str) -> str:
         return TYPES[text]
     template = re.fullmatch(r"(QList|QVector|QSet|QMap|QHash)<(.*)>", text)
     if template:
-        container = {"QSet": "set", "QMap": "dict", "QHash": "dict"}.get(template[1], "list")
-        return container + "[" + ", ".join(annotation(p) for p in split_params(template[2])) + "]"
+        container = {"QSet": "set", "QMap": "dict", "QHash": "dict"}.get(
+            template[1], "list"
+        )
+        return (
+            container
+            + "["
+            + ", ".join(annotation(p) for p in split_params(template[2]))
+            + "]"
+        )
     if re.fullmatch(r"[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*", text):
-        return text if text in {"str", "bytes", "list", "dict", "tuple", "type", "Any", "None"} or text.startswith(("Q", "fl", "fg")) else "Any"
+        return (
+            text
+            if text in {"str", "bytes", "list", "dict", "tuple", "type", "Any", "None"}
+            or text.startswith(("Q", "fl", "fg"))
+            else "Any"
+        )
     return "Any"
 
 
@@ -56,10 +87,17 @@ def python_signature(text: str, method: bool) -> tuple[str, str] | None:
     except SyntaxError:
         return None
     args = node.args
-    for arg in args.posonlyargs + args.args + args.kwonlyargs + [a for a in (args.vararg, args.kwarg) if a]:
+    for arg in (
+        args.posonlyargs
+        + args.args
+        + args.kwonlyargs
+        + [a for a in (args.vararg, args.kwarg) if a]
+    ):
         if arg.arg not in {"self", "cls"} and arg.annotation is None:
             arg.annotation = ast.Name(id="Any", ctx=ast.Load())
-    if method and not any(a.arg in {"self", "cls"} for a in args.posonlyargs + args.args):
+    if method and not any(
+        a.arg in {"self", "cls"} for a in args.posonlyargs + args.args
+    ):
         receiver_group = args.posonlyargs if args.posonlyargs else args.args
         receiver_group.insert(0, ast.arg(arg="self"))
     # Native defaults sometimes contain addresses or expressions; only literal
@@ -87,7 +125,9 @@ def signature(text: str, name: str, method: bool = False) -> tuple[str, str]:
         return fallback
     if text.startswith("("):
         return python_signature(text, method) or fallback
-    match = re.fullmatch(r"(?:(.+?)\s+)?" + re.escape(name) + r"\((.*)\)(?:\s*->\s*(.+))?", text)
+    match = re.fullmatch(
+        r"(?:(.+?)\s+)?" + re.escape(name) + r"\((.*)\)(?:\s*->\s*(.+))?", text
+    )
     if not match:
         return fallback
     result = annotation(match[3] or (match[1] or "").removeprefix("static "))
@@ -103,7 +143,12 @@ def signature(text: str, name: str, method: bool = False) -> tuple[str, str]:
             typ, arg = annotation(arg), f"arg{index}"
         param = arg + ": " + typ
         if sep:
-            default = {"false": "False", "true": "True", "NULL": "None", "nullptr": "None"}.get(default.strip(), default.strip())
+            default = {
+                "false": "False",
+                "true": "True",
+                "NULL": "None",
+                "nullptr": "None",
+            }.get(default.strip(), default.strip())
             try:
                 ast.literal_eval(default)
             except (ValueError, SyntaxError):
