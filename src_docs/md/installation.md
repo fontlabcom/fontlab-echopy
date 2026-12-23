@@ -4,8 +4,9 @@ this_file: src_docs/md/installation.md
 
 # Installation
 
-For FontLab 9, open `install.vfpy` from the checkout in FontLab. For a manual
-wheel install, use the host's Python version and module path. The recorded
+For FontLab 9, open `install.vfpy` from the checkout in FontLab. The installer
+requires Instamix 1.0.21 or later. For a manual wheel install, use the host's
+Python version and module path. The recorded
 macOS host used arm64 Python 3.11. The site build uses a separate Python 3.13
 environment.
 

@@ -25,7 +25,7 @@ remain explicit in capture and generation reports; an absent optional child is
 distinguished from a missing dependency. Failed root getters are not retried,
 and execution deadlines/interrupts propagate. This tooling repair does not
 refresh the retained captures or establish native completeness. Existing native
-capture and publication holds remain applicable.
+capture holds remain applicable.
 
 First run `examples/capture_in_fontlab.py` inside FontLab. It writes an API-only
 capture to your user cache, with no member limits and no method calls. Captures
@@ -166,6 +166,6 @@ introspector is held separately from this checkout and its distributions.
 
 ## Qualification boundary
 
-The site build uses checked-in source. Native execution, capture and installed
-artifacts require separate checks. Private Pages configuration and publication
-remain owner-held.
+The [published site](https://code.fontlab.com/fontlab-echopy/) builds from
+checked-in source. Native execution, capture and installed artifacts require
+separate checks.

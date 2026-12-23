@@ -4,7 +4,7 @@ this_file: DEPENDENCIES.md
 
 ## Conditional installer requirements
 
-The `install.vfpy` bootstrap uses the standard library and delegates project installation to fontlab-instamix. Echopy declares no package runtime dependencies.
+The `install.vfpy` bootstrap uses the standard library and requires Instamix 1.0.21 or later for project installation. Echopy declares no package runtime dependencies.
 
 # Dependencies
 

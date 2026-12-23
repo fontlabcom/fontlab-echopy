@@ -8,8 +8,8 @@ Updated release notes, installation and regeneration guidance, and the
 remaining acceptance work. The branch records 791 passing Python 3.11 source
 tests with `FONTLAB_API_JSON` set and a byte-for-byte repeat of the four-overlay
 merge. Seven site checks and `git diff --check` passed for the documentation
-update. The next checks are the release artifacts, live FontLab, Windows,
-the light-theme browser pass and publication within the existing holds.
+update. The next checks are CI at the release SHA, the GitHub release and
+PyPI downloads, live FontLab, Windows and the light theme on the published site.
 
 ## 2026-12-23 — T04 review round 1
 

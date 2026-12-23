@@ -18,16 +18,18 @@ Issue 230 reconciliation remains current. Reconcile the isolated Issue 207 candi
 
 Choose the exact producer and consumer source versions before generating anything. Issue 201 removed the old `shims` command and its `--source` argument. Qualify a maintained producer or recover the corresponding historical tool and inputs before refreshing the 13 source-derived targets. The separately generated App shim needs its own qualified generator and real capture when the App API changes. The current Echopy `docnames` command exports documentation aliases. For offline native metadata generation, pass an approved `--capture FILE`, `--raw DIR` and `--output DIR` to `pipeline` as documented in README.
 
-The dated producer receipts in CHANGELOG describe distinct versions. For each remaining cohort listed in TODO, verify the matching committed wheel and complete sdist, reproduce the wheel from the sdist, and run the applicable ordinary installed provider/consumer and authored examples. Check origins, catalogue and source hashes, declarations, overlays and archive preservation. Keep current-font/file observers, default and private resources, Foundation/CF/CG/CT ABI, original workflows, native fidelity and publication under their respective admissions.
+The dated producer receipts in CHANGELOG describe distinct versions. For each remaining cohort listed in TODO, verify the matching committed wheel and complete sdist, reproduce the wheel from the sdist, and run the applicable ordinary installed provider/consumer and authored examples. Check origins, catalogue and source hashes, declarations, overlays and archive preservation. Keep the existing admissions for current-font/file observers, default and private resources, Foundation/CF/CG/CT ABI, original workflows and native fidelity. Verify publication separately.
 
 ## Installer, packaging and delivery
 
 Qualify the current Issue 271 installer and its consumers against the matching Instamix template. Finish the outstanding graph, independent cohort review, full delivery gates, exact-SHA CI, released archive/download and recovery checks. Preserve the tested sdist inputs, package-specific dependencies, shared installer bytes and owner files. Qualify the root installer with the applicable provider/consumer and Script/Extension workflows on macOS and Windows through their admitted lanes.
 
+For 1.1.25, verify CI at the release SHA and check the GitHub release and PyPI downloads. PyPI publication uses GitHub Trusted Publishing through `.github/workflows/release.yml`.
+
 Complete the Issue 250 Q5 per-file licence audit. Keep the inherited Ruff review separate from generated declarations. Revisit the historical documentation diff with index refresh disabled and compare complete output bytes and modes. The current theme has its own source-epoch reproducibility tests.
 
 Use focused implementation checks, then run the repository gates for the integrated milestone. Run `uv sync --extra test --extra enrich` and `./test.sh`; packaging and release changes also require `uv run --extra test python -m pytest -q tests_artifacts/test_sdist.py`. Build with `uv build`. Keep the unchanged 80% changed-production-module gate and independent review. Verify the remote head and CI separately. Before retiring branches or files, check fresh worktree attachments, prove integration and preserve unique work.
 
-## Downstream and private documentation
+## Downstream and public documentation
 
-Update fontlab-python-docs and its source lock for the modules' current homes. Verify the rebuilt reference, routes, archives, browser and accessibility checks on the reconciled sources. For this repository's site, verify the main Actions build, immutable source/output lineage at the actual source epoch, and the light theme in a browser. Private Pages operations remain owner-held. Keep publication, native acceptance and owner installation as separate decisions.
+Update fontlab-python-docs and its source lock for the modules' current homes. Verify the rebuilt reference, routes, archives, browser and accessibility checks on the reconciled sources. Verify the main Actions build, source/output lineage at the actual source epoch, and the light theme on the [published Echopy site](https://code.fontlab.com/fontlab-echopy/).

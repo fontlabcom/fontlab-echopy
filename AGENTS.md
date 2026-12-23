@@ -122,9 +122,9 @@ Qualified integration targets `main`. Refresh actual remote refs first.
 Keep the installed pre-push gate active. Stage only reviewed guide bytes after
 preimage checks, then run graph change analysis before committing.
 
-## Private source/build-only documentation
+## Public documentation
 
-Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Configure `fly-january-remote` and its FontLab chrome in `src_docs/mkdocs.yml`. The docs lock selects fly-january 0.4.0. Regenerate `docs` through the build script. The main workflow qualifies direct source/output lineage and generated site byte parity. Twelve private P/L operations remain owner-held; no Pages request or permission belongs here. Preserve runtime sources and native boundaries.
+Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Configure `fly-january-remote` and its FontLab chrome in `src_docs/mkdocs.yml`. The docs lock selects fly-january 0.4.0. Regenerate `docs` through the build script. The main workflow checks source/output lineage and generated site byte parity. Verify the [published site](https://code.fontlab.com/fontlab-echopy/). Preserve runtime sources and native boundaries.
 
 ## Integration rounds
 

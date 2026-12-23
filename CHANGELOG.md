@@ -10,6 +10,8 @@ this_file: CHANGELOG.md
 
 - Rebuilt the documentation site with remote Fly theme assets and local MaterialX assets (`832f3f6`).
 
+- `install.vfpy` now updates Instamix to 1.0.21 or later, which never deletes the user’s own links or folders.
+
 ## Unreleased notes retained from v1.1.24
 
 - Documentation uses fly-january 0.4.0 or later (remote theme assets) and keeps MaterialX assets local.

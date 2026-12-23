@@ -26,11 +26,12 @@ this_file: TODO.md
 - [ ] Qualify production Info in the exact archives and authored-doc consumer tuple. Qualify both the global Unicode shim and combined Unicode index in native/generated workflows and their original workflows.
 - [ ] Verify the chosen complete sdist reproduces its wheel; compare installed origins, catalogue/source hashes and protected declaration, manual, enrichment and retained archive bytes.
 - [ ] Complete Issue 271 installer graph qualification, independent cohort review and full repository/hook gates; verify exact-SHA CI, matching archives and release/downloads. Include the retained `llms.txt` sdist input and package-specific contracts in the review.
+- [ ] Verify CI at the 1.1.25 release SHA and check the GitHub release and PyPI downloads.
 - [ ] Qualify the installed root-installer provider/consumer identities, owner recovery, and admitted macOS/Windows Script/Extension/native workflows.
 - [ ] Verify Apache-2.0 for FontLab-authored files in `src/`, `tools/`, `enrichment/` and `tests/` and add the corresponding SPDX headers (Issue 250 Q5). Match PySide2-derived files to NOTICE and retained LGPL/GFDL terms. Preserve the third-party Qt commercial licence.
 - [ ] Diagnose the historical filename-only documentation diff with Git index refresh disabled, retaining the historical byte/mode comparison. Review the inherited 7,374 Ruff 0.14.10 diagnostics without rewriting generated declarations to silence them.
 - [ ] Refresh fontlab-python-docs pages and `api-sources.lock.json` for removed `fontlabpr` and moved shim files. Verify Glyport, App and Aidus render from their current homes.
-- [ ] Run the downstream short rebuild, source-lock and generated-reference checks, routes/archive, browser/accessibility and publication qualification after producer integration and applicable admission.
-- [ ] Verify this site's reviewed source through main Actions and exact source/output commit lineage at the source epoch. Check the light theme in a browser and preserve the private Pages hold.
+- [ ] After producer integration, verify the downstream rebuild, source lock, generated reference, routes, archives, browser behavior, accessibility and published site.
+- [ ] Verify the main Actions build and exact source/output commit lineage at the source epoch. Check the light theme on the [published site](https://code.fontlab.com/fontlab-echopy/).
 - [ ] For each admitted milestone, reconcile current upstream and consumers, obtain independent review, run the required checks and verify delivery against the actual remote head.
 - [ ] After qualified integration, inventory obsolete branches/files, check fresh owner/worktree attachments and preserve recoverable unique work before any removal.

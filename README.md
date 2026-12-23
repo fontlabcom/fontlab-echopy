@@ -6,8 +6,8 @@ this_file: README.md
 
 To install into FontLab 9, open `install.vfpy` from a checkout in FontLab
 (double-click it or drop it onto FontLab), then restart FontLab. The file is a
-stub that reuses a compatible copy of fontlab-instamix or bootstraps one from
-local sources, local wheels or PyPI. Instamix installs into FontLab's
+stub that requires Instamix 1.0.21 or later and can bootstrap it from local
+sources, local wheels or PyPI. Instamix installs into FontLab's
 `site-packages` and records the install under the extension id
 `com.fontlab.echopy`. [Instamix source](https://github.com/fontlabcom/fontlab-python-instamix)
 
@@ -21,6 +21,8 @@ installed-release checks are pending.
 `src/` contains runtime routing and tooling; `generated/` contains raw declarations. `patches/`, `enrichment/` and `reports/` hold maintained overlays, inputs and reports. `tests/` checks source contracts.
 
 Run `uv sync --extra test --extra enrich`, then `./test.sh`. The wrapper runs `uv run --extra test python -m pytest -q`. Build artifacts with `uv build`; capture requires a separate owned-host session.
+
+The pre-push gate runs the repository tests and a lint check.
 
 The default source suite includes a fast real-sdist input payload check using the shared build fixture. From a checkout, packaging changes and releases additionally require `uv run --extra test python -m pytest -q tests_artifacts/test_sdist.py`; this separate gate builds an sdist and runs every shipped source test from its extracted inputs. Run both commands. The full artifact gate stays outside default test discovery to keep routine source tests quick.
 
@@ -42,7 +44,7 @@ sh src_docs/build.sh
 python -m unittest discover -s tests_docs -v
 ```
 
-The main-branch documentation workflow checks source/output lineage and rebuilt site byte parity. Private Pages configuration and publication remain owner-held.
+The [source repository](https://github.com/fontlabcom/fontlab-echopy) and [documentation site](https://code.fontlab.com/fontlab-echopy/) are public. The main-branch documentation workflow checks source/output lineage and rebuilt site byte parity.
 
 # FontLab Echopy
 
@@ -168,7 +170,7 @@ remain explicit in capture and generation reports; an absent optional child is
 distinguished from a missing dependency. Failed root getters are not retried,
 and execution deadlines/interrupts propagate. This tooling repair does not
 refresh the retained captures or establish native completeness. Existing native
-capture and publication holds remain applicable.
+capture holds remain applicable.
 
 First run `examples/capture_in_fontlab.py` inside FontLab. It writes an API-only
 capture to your user cache, with no member limits and no method calls. Captures
