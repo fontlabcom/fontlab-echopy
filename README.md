@@ -6,19 +6,15 @@ this_file: README.md
 
 To install into FontLab 9, open `install.vfpy` from a checkout in FontLab
 (double-click it or drop it onto FontLab), then restart FontLab. The file is a
-short stub that hands the work to
-[fontlab-instamix](https://github.com/fontlabcom/fontlab-python-instamix); if
-instamix is not installed yet, the stub installs it from PyPI first. Instamix
-installs the package into FontLab's own `site-packages` and records the install
-under the extension id `com.fontlab.echopy`.
+stub that reuses a compatible copy of fontlab-instamix or bootstraps one from
+local sources, local wheels or PyPI. Instamix installs into FontLab's
+`site-packages` and records the install under the extension id
+`com.fontlab.echopy`. [Instamix source](https://github.com/fontlabcom/fontlab-python-instamix)
 
-## Development status — 2026-11-05
+## Development status — 2026-12-23
 
-Native members compared with the 9.2.9835 source on 2026-12-23.
-
-Reconcile the Issue 207 enriched candidate and its five catalogues with current producers before a reviewed regeneration.
-
-Qualify exact captures, aliases, docstrings, identities/provenance and ordinary installed consumers; document absent native APIs without inventing support.
+Checked native member names against FontLab 9.2.9835 source. Live FontLab and
+installed-release checks are pending.
 
 ## Repository and development
 
@@ -32,11 +28,11 @@ Keep runtime, ordinary installed artifacts, native workflows and published docum
 
 ## Publishing to PyPI
 
-Run `./publish.sh` for a release. Its first step, `./release.sh`, can commit pending changes, including untracked files. It pushes the branch and tag and builds the release. The publish script then dispatches `release.yml` for that tag. GitHub Actions builds the tagged source, attaches the archives to the GitHub release and uploads them to PyPI using Trusted Publishing in the `pypi` environment.
+Run `./publish.sh` with an authenticated GitHub CLI and a configured PyPI trusted publisher. Its first step, `./release.sh`, can commit pending changes, including untracked files. It pushes the branch and tag and builds the release. The publish script then dispatches `release.yml` for that tag. GitHub Actions builds the tagged source, attaches the archives to the GitHub release and uploads them to PyPI using Trusted Publishing in the `pypi` environment.
 
 ## Documentation source and build
 
-The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). It uses fly-january 0.4.0 or later (remote theme assets) with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
+The product guide starts at [src_docs/md/index.md](src_docs/md/index.md). The build locks fly-january to 0.4.0 and uses its remote theme assets with the FontLab menu and footer. Build and test it in the separate Python 3.13 docs environment.
 
 ```sh
 uv venv --python 3.13 .docs-venv
@@ -46,7 +42,7 @@ sh src_docs/build.sh
 python -m unittest discover -s tests_docs -v
 ```
 
-Every main commit qualifies source/output identity and byte parity. Private Pages configuration and publication remain owner-held.
+The main-branch documentation workflow checks source/output lineage and rebuilt site byte parity. Private Pages configuration and publication remain owner-held.
 
 # FontLab Echopy
 
@@ -59,10 +55,12 @@ node = fl.flNode(12, 34)  # Inside FontLab: the original native flNode.
 ```
 
 Install the wheel into a Python directory on FontLab's interpreter path. Python
-3.11 or newer is required. No PySide2 runtime is installed into FontLab.
+3.11 or newer is required. Set `FONTLAB_SITE_PACKAGES` to the host's
+`python/<version>/site-packages` directory under its FontLab data folder.
+Set `ECHOPY_WHEEL` to the built wheel file. PySide2 is used only for reference.
 
 ```sh
-uv pip install dist/fontlab_echopy-*.whl
+uv pip install --target "$FONTLAB_SITE_PACKAGES" "$ECHOPY_WHEEL"
 # From this checkout, including generation/enrichment dependencies:
 uv sync --extra test --extra enrich
 ```
@@ -139,6 +137,16 @@ Config, Debug, private and BoolResult, even when the child cannot be imported as
 a real Python module. C++ nested/template names have sanitized source aliases;
 original names remain available through `getattr`.
 
+The FontLab 9.2 declarations cover layer masks and bones, glyph order, file
+tags, preferences and the two `fontpr` layer geometry tools. Assign a new
+`flLayerBones` value to save edits to a layer's bones. For
+`fontpr.set_layer_geometry`, supply a mask, bones, or both. An empty elements
+list clears that collection. Use `dry_run=True` to validate without editing.
+
+Use a `QByteArray` with `getObjectsFromJsonData` in FontLab 9.1.9812.
+Passing `bytes` crashed that build. Starting with 9.1.9813, the converter
+also accepts `bytes`, `bytearray` and `str`.
+
 ## Regeneration
 
 The inputs and outputs are independent:
@@ -146,10 +154,10 @@ The inputs and outputs are independent:
 - `generated/`: raw source generated from native metadata.
 - `patches/manual.json`: maintained docs, typing, and explicit extensions.
 - `enrichment/qt5.json`: fetched and parsed upstream documentation/signatures.
-- `src/fontlab_echopy/`: merged, installable output and supporting runtime/tools.
+- `enrichment/fontlab-proteus.json` and `enrichment/fontpr-mcp.json`: reference overlays.
+- `src/fontlab_echopy/`: merged declarations, runtime support and tools.
+- `src/echopy/`: import alias package.
 - `reports/`: native coverage and upstream URLs, hashes and coverage gaps.
-- `legacy/`: verbatim migration archive, including generators, overlays and RST
-  documentation. It is excluded from wheels and source distributions.
 
 Discovery unions advertised names with direct namespace dictionary keys, retaining
 public API names hidden by a custom `__dir__`. PythonQt child discovery also
@@ -167,30 +175,38 @@ capture to your user cache, with no member limits and no method calls. Captures
 are local inputs, not distribution contents. Then, from this checkout:
 
 ```sh
-fontlab-echopy generate ~/.cache/fontlab-echopy/native.json generated
-fontlab-echopy enrich ~/.cache/fontlab-echopy/native.json enrichment/qt5.json \
+uv run fontlab-echopy generate ~/.cache/fontlab-echopy/native.json generated
+uv run --extra enrich fontlab-echopy enrich ~/.cache/fontlab-echopy/native.json enrichment/qt5.json \
   --cache .cache/upstream
-fontlab-echopy merge generated src/fontlab_echopy --format \
+uv run fontlab-echopy merge generated src/fontlab_echopy --format \
   --overlay enrichment/qt5.json --overlay enrichment/fontlab-proteus.json \
   --overlay enrichment/fontpr-mcp.json --overlay patches/manual.json
 ```
 
-Use `--format` with `merge` or `pipeline` to run `ruff format` on generated files before recording their hashes. This requires `ruff` on PATH.
+With `--format`, `merge` and `pipeline` run `ruff format` on merged files before
+recording their hashes. Put `ruff` on PATH before using the option.
 
 `enrichment/fontlab-proteus.json` comes from FontLab's Proteus API articles and
 `enrichment/fontpr-mcp.json` from the FontLab MCP specification. Rebuild them
-when those sources change (`vendor/` holds local links to them; it is not
-committed):
+when those sources change. Supply local reference paths, for example under
+an untracked `vendor/` directory:
 
 ```sh
-fontlab-echopy proteus-docs --api-docs vendor/api-docs --output enrichment/fontlab-proteus.json
-fontlab-echopy mcp-docs --mcp-json vendor/mcp/fontlab-mcp.json --output enrichment/fontpr-mcp.json
-fontlab-echopy llms --output src_docs/md/llms.txt
+uv run fontlab-echopy proteus-docs --api-docs vendor/api-docs --output enrichment/fontlab-proteus.json
+uv run fontlab-echopy mcp-docs --mcp-json vendor/mcp/fontlab-mcp.json --output enrichment/fontpr-mcp.json
+```
+
+After merging the rebuilt overlays, refresh the index:
+
+```sh
+uv run fontlab-echopy llms --output src_docs/md/llms.txt
 ```
 
 Reference prose replaces placeholder class leads such as `flGlyph representation`; constructors, native bases, manual notes (under
 `Supplemental documentation:`) and `Source:` lines follow it. `fontpr` tool
-stubs get keyword-only signatures from the MCP input schemas.
+stubs get keyword-only signatures from the MCP input schemas. The MCP overlay
+writer also supplies reviewed fallback declarations for the two 9.2 geometry
+tools.
 `src_docs/md/llms.txt` is a compact index of the `fontlab`, `fontgate`, `fontpr`
 and `FL` classes and functions, published at the site root.
 
@@ -198,7 +214,7 @@ The repeatable one-command equivalent captures inside FontLab if `--capture`
 is omitted. Outside FontLab, supply a previously captured file:
 
 ```sh
-fontlab-echopy pipeline --capture ~/.cache/fontlab-echopy/native.json \
+uv run --extra enrich fontlab-echopy pipeline --capture ~/.cache/fontlab-echopy/native.json \
   --raw generated --output src/fontlab_echopy --qt-cache .cache/upstream \
   --qt-overlay enrichment/qt5.json --overlay enrichment/fontlab-proteus.json \
   --overlay enrichment/fontpr-mcp.json --overlay patches/manual.json --reports reports
@@ -210,14 +226,14 @@ native spelling of each sanitized identity (`QPainter::PixmapFragment` →
 `QPainter__PixmapFragment`, `QWidget.raise` → `QWidget.raise_`), maintained
 extensions, unmatched overlay targets and enrichment gaps. Documentation builds
 reconcile their coverage against it without the raw capture. A standalone
-`merge` keeps the file and `capture_identity` while its raw input records no
-new capture and the unmatched overlay targets are unchanged; otherwise it
-removes the file. To refresh or
-check it against a capture without regenerating sidecars:
+`merge` keeps `_identities.json` when the recorded capture identity, unmatched
+overlay targets and maintained extension keys are unchanged. Raw input without
+a capture identity leaves the recorded identity in place. To refresh or check
+the manifest without regenerating sidecars:
 
 ```sh
-fontlab-echopy identities path/to/native.json src/fontlab_echopy
-fontlab-echopy verify-identities path/to/native.json src/fontlab_echopy
+uv run fontlab-echopy identities path/to/native.json src/fontlab_echopy
+uv run fontlab-echopy verify-identities path/to/native.json src/fontlab_echopy
 ```
 
 Both refuse a capture other than the generation input recorded in
@@ -229,14 +245,18 @@ the earlier one. Its rows go to `_retained_identities.json`, and
 `_provenance.json` `retained_scopes` records their source capture and hash;
 `verify-identities` fails if that file changes. Use it when a capture is
 incomplete for one module, such as a fresh session that has not yet registered
-the `PythonQt.private` wrappers. Retained scopes are pinned
+the `PythonQt.private` wrappers. Omit `--qt-cache` and `--qt-overlay` with this
+option. Pass the existing Qt overlay as the first `--overlay` instead.
+Retained scopes are pinned
 by hash, and the hash sits in `_provenance.json` inside the package, so a
 coordinated edit of both files would pass; they cannot be re-derived from a
 capture until a full recapture replaces them.
 
-The pipeline never edits overlays. Regenerating raw output also leaves merged
-output untouched until merge. Manual overlays take precedence over upstream
-material. Unmatched overlay targets are reported instead of silently counted.
+With `--qt-cache`, the pipeline writes the Qt overlay to `--qt-overlay` or to
+`qt-overlay.json` inside the cache. It reads the overlays supplied through
+`--overlay` in order. Regenerating raw output leaves merged output untouched
+until merge. Put the manual overlay last to give it precedence. The merge
+reports unmatched overlay targets.
 The CLI accepts older `pseudopackages_api_docs.json` captures as well.
 Host execution deadlines propagate as errors. Large captures should run from
 FontLab’s scripting surface; MCP users must split introspection into bounded
@@ -258,8 +278,8 @@ Echopy shims only FontLab's native bindings: `fontlab`, `fontgate`, `fontpr`,
 compatibility, `from FL import *`) is shipped as `fontlab_echopy.FL` (136
 names, 30 classes, from a native FontLab 9 capture). To refresh it, run
 `tools/capture_fl.py` in a checkout with fontlab-remopy (read-only, several
-short host calls), then generate and merge. The raw capture JSON stays local,
-like the other captures.
+short host calls). Pass `--base` with the full capture and `--output` with a
+local capture path outside the checkout, then generate and merge that file.
 
 Packages that earlier releases generated here now belong to their producers:
 `GlyphsApp`, `vanilla`, `AppKit`, `Cocoa`, `Foundation`, `objc` to
@@ -267,12 +287,10 @@ fontlab-glyport, `fontlabapp_shim` to fontlab-fontlabapp and `aidus_code_tools`
 to fontlab-aidus-code. `fontlab_echopy.<name>` for those raises `ImportError`
 naming the new home.
 
-The Issue 123 branch's GlyphsApp manager, profile and provenance notes describe those moved shims; they now belong with fontlab-glyport.
-
 ## Extensions and immutable classes
 
 ```python
-from fontlab_echopy.extensions import layer_names, has_layer, install_extensions
+from fontlab_echopy.extensions import get_extension, install_extensions, layer_names
 names = layer_names(glyph)
 status = install_extensions()
 ```
@@ -298,7 +316,7 @@ uv build
 Versioning uses Git tags through hatch-vcs. `WORK.md` records local checks;
 `CHANGELOG.md` records delivered behavior. `MIGRATION.json` retains source
 revision/file hashes, including uncommitted source, and accounts for excluded
-build/cache artifacts. Source originals have not been removed.
+build/cache artifacts.
 
 Griffe (also used by mkdocstrings) resolves the canonical source and stub pairs:
 
@@ -314,13 +332,13 @@ stub support as above to retain the complete enriched documentation.
 ## Document the actual native names
 
 The enriched Python source is also the documentation authority for the live
-`fontlab`, `fontgate`, `fontpr` and `PythonQt.*` namespaces.
+`fontlab`, `fontgate`, `fontpr`, `FL` and `PythonQt.*` namespaces.
 Capture inside FontLab first, then generate/enrich/merge outside it. Qt HTML
 becomes structured Markdown docstrings: paragraphs, lists, links, tables and
 code examples remain readable in the generated Python sidecars.
 
 ```sh
-fontlab-echopy docnames /path/to/documentation/.build/native-names
+uv run fontlab-echopy docnames .build/native-names
 ```
 
 This exports explicit Python aliases, with source/output SHA-256 provenance,
@@ -331,7 +349,7 @@ that directory and Echopy's source/install directory in `paths`,
 Keep these aliases on the documentation loader path; the live runtime continues
 to use FontLab's original objects.
 
-Use the Griffe extension
+Install the `docs` extra in the documentation environment and use the Griffe extension
 `fontlab_echopy.tooling.griffe_native.NativeNamespaceExtension` in the handler's
 `options.extensions`. It preserves native classes such as `PythonQt.BoolResult`
 whose empty pseudo-namespace would otherwise shadow their class declaration.
@@ -345,23 +363,11 @@ archived only; it is not part of either installable distribution.
 
 ## Status
 
-Issue 101 migration is complete and released as verified v0.2.0 (RELEASE.md):
-source and licence provenance, capture of every native namespace and PythonQt child,
-the capture/generate/enrich/merge pipeline, native-identity facades with `.pyi`
-sidecars, PySide2/Qt 5 enrichment with coverage reports, deterministic
-regeneration, and installed-wheel checks in FontLab.
-
-v0.2.1 to v0.2.3 added generator-v3 static shims for Glyphs, Cocoa/vanilla, Aidus
-and Fontlabapp; issue 201 removed them again (see Scope). They also added
-structured Qt Markdown and separate overload source lines in
-enrichment; `docnames` aliases that let mkdocstrings render the native
-`fontlab`/`fontgate`/`fontpr`/`PythonQt` identities; and the BoolResult
-class/namespace collision handling, each proven by strict source-only rendering.
-No `fontlabpr` module exists in FontLab; the old capture recorded it as absent and Echopy no longer probes or shims it.
+The v0.2.0 release verified an installed wheel in FontLab. The FontLab 9.2
+declarations in this release were checked against binding source. Live FontLab
+and installed-release checks are pending.
 
 ## Archive preservation in this delivery
 
-This remote branch retains `legacy/README.md`, `legacy/source.tar.gz` and
-`licenses/aidus-legacy-LICENSE` byte-for-byte. A later canonical cleanup does
-not delete them here. The source/runtime/tooling matches that canonical checkpoint.
-No generation, native capture, package release or archive removal is part of this variant.
+`MIGRATION.json` records the historical inputs. The proprietary legacy
+introspector is held separately from this checkout and its distributions.

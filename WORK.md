@@ -2,6 +2,15 @@
 this_file: WORK.md
 ---
 
+## 2026-12-23 — 1.1.25 documentation
+
+Updated release notes, installation and regeneration guidance, and the
+remaining acceptance work. The branch records 791 passing Python 3.11 source
+tests with `FONTLAB_API_JSON` set and a byte-for-byte repeat of the four-overlay
+merge. Seven site checks and `git diff --check` passed for the documentation
+update. The next checks are the release artifacts, live FontLab, Windows,
+the light-theme browser pass and publication within the existing holds.
+
 ## 2026-12-23 — T04 review round 1
 
 All nine regression checks failed against 5f17fdb and passed after the fixes.

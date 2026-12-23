@@ -14,11 +14,11 @@ Record deferred checks and known limits plainly. Do not call untested native, in
 
 Choose the next substantial useful feature or shared fix and carry its affected providers and consumers together. Timebox supporting investigation; once focused checks establish a usable increment, continue functionality work. Queue detailed testing for a later pass with its concrete remaining checks instead of letting test infrastructure displace product delivery.
 
-## Current scope — 2026-11-05
+## Current scope — 2026-12-23
 
 Issue 230 documentation reconciliation is current. Issue 123 remains paused. The qualified Issue 207 isolated candidate is separate from canonical source, installed artifacts, native acceptance and publication. Reconcile that candidate with later work before integration. Issue 210 specifies future architecture; Issue 211 retains unfinished follow-up checks. Retained dated receipts describe their original source and acceptance surface only.
 
-Native members compared with the 9.2.9835 source on 2026-12-23.
+Native member names were compared with the 9.2.9835 binding source. The raw capture is unchanged. Live and installed-release acceptance remain open.
 
 Reconcile the Issue 207 enriched candidate and its five catalogues with current producers before a reviewed regeneration.
 
@@ -26,7 +26,7 @@ Qualify exact captures, aliases, docstrings, identities/provenance and ordinary 
 
 ## Organization and checks
 
-`src/` contains runtime routing and tooling; `generated/` contains raw declarations. `patches/`, `enrichment/` and `reports/` hold maintained overlays, inputs and reports. `tests/` checks source contracts.
+`src/fontlab_echopy/` contains the merged declarations, maintained runtime and tooling. `src/echopy/` contains the import alias. `generated/` contains raw declarations. `patches/` and `enrichment/` hold overlays. `reports/` holds generated coverage and pipeline reports. `tests/` checks source contracts.
 
 Run `uv sync --extra test --extra enrich`, then `./test.sh`. The wrapper runs `uv run --extra test python -m pytest -q`. Build artifacts with `uv build`; capture requires a separate owned-host session.
 
@@ -63,15 +63,15 @@ Source-readable facades (`.py` + `.pyi` sidecars) for FontLab's native modules, 
 
 ## Layout and ownership
 
-- `generated/`: raw output of `fontlab-echopy generate`. `src/fontlab_echopy/` (and `src/echopy/`): merged output. Never hand-edit either; change `patches/manual.json` or the tooling, then regenerate. Manual overlays beat upstream enrichment. Merge with the four overlays in README order (qt5, fontlab-proteus, fontpr-mcp, manual). A standalone merge keeps `capture_identity` and `_identities.json` while the raw input carries no new capture identity and `merge.unmatched` is unchanged; otherwise it removes `_identities.json`, and `pipeline` or `identities` must re-derive it. Rebuild the reference overlays with `proteus-docs`/`mcp-docs` from `vendor/` (local links, not committed) and `llms` after a merge.
+- `generated/` is the output of `fontlab-echopy generate`. Merge writes the generated facades and sidecars under `src/fontlab_echopy/`. Never hand-edit raw or merged generated declarations or their generated aliases. Change `patches/manual.json` or the tooling, then regenerate. Apply the four overlays in README order (qt5, fontlab-proteus, fontpr-mcp, manual). A standalone merge retains `_identities.json` when the capture identity, `merge.unmatched` and maintained extension keys are unchanged. Otherwise `pipeline` or `identities` must re-derive it. Rebuild reference overlays with `proteus-docs` and `mcp-docs` from local reference paths (for example untracked links under `vendor/`) and run `llms` after merge. Keep the reference inputs out of Git. The optional `--format` flag requires Ruff on PATH and formats merged outputs before hashing.
 - `enrichment/qt5.json`, `reports/`, `_provenance.json`, `_identities.json`: regenerated artifacts; keep them in step with the code that produced them.
-- `legacy/` and `MIGRATION.json` are hash-recorded archives. Leave unchanged.
+- `MIGRATION.json` and any retained `legacy/` archive are hash-recorded. Leave them unchanged.
 - Scope (issue 201): shim only the native bindings `fontlab`, `fontgate`, `fontpr`, `FL` (captured declarations; full pipeline provenance qualification remains separate) and `PythonQt.*`. Do not add emulations of other APIs here: Glyphs/Cocoa/vanilla belong to fontlab-glyport, `fontlabapp_shim` to fontlab-fontlabapp, `aidus_code_tools` to fontlab-aidus-code. `fontlab_echopy.MOVED` makes those names raise `ImportError` with the new home.
 
 ## Commands
 
 - Tests: `./test.sh` (= `uv run --extra test python -m pytest -q`). Generation deps: `uv sync --extra test --extra enrich`. Build: `uv build`.
-- Python 3.11, arm64 (`cpython-3.11-macos-aarch64-none`; check with `lipo -archs`).
+- Package Python floor: 3.11. The recorded macOS FontLab host uses arm64 Python 3.11. Check its architecture with `lipo -archs`. Documentation builds use the separate Python 3.13 hash-locked environment.
 
 ## Host rules that apply here
 
@@ -113,10 +113,10 @@ installing into its user folder or publishing a site.
 
 ## Archive preservation in this delivery
 
-This remote branch retains `legacy/README.md`, `legacy/source.tar.gz` and
-`licenses/aidus-legacy-LICENSE` byte-for-byte. A later canonical cleanup does
-not delete them here. The source/runtime/tooling matches that canonical checkpoint.
-No generation, native capture, package release or archive removal is part of this variant.
+This checkout retains `MIGRATION.json`. The historical archive variant retained
+`legacy/README.md`, `legacy/source.tar.gz` and `licenses/aidus-legacy-LICENSE`
+byte-for-byte. Preserve those files in any checkout that carries them.
+No generation, native capture, package release or archive removal is part of the archive variant or this documentation round.
 
 Qualified integration targets `main`. Refresh actual remote refs first.
 Keep the installed pre-push gate active. Stage only reviewed guide bytes after
@@ -124,7 +124,7 @@ preimage checks, then run graph change analysis before committing.
 
 ## Private source/build-only documentation
 
-Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Configure fly-january and its FontLab chrome in `src_docs/mkdocs.yml`. Regenerate `docs` through the build script. The main workflow qualifies direct source/output lineage and full ignored-output parity. Twelve private P/L operations remain owner-held; no Pages request or permission belongs here. Preserve runtime sources and native boundaries.
+Author pages under `src_docs/md` and use the separate hash-locked docs environment with `sh src_docs/build.sh`. Configure `fly-january-remote` and its FontLab chrome in `src_docs/mkdocs.yml`. The docs lock selects fly-january 0.4.0. Regenerate `docs` through the build script. The main workflow qualifies direct source/output lineage and generated site byte parity. Twelve private P/L operations remain owner-held; no Pages request or permission belongs here. Preserve runtime sources and native boundaries.
 
 ## Integration rounds
 

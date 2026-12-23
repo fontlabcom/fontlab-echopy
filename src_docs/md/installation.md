@@ -4,7 +4,10 @@ this_file: src_docs/md/installation.md
 
 # Installation
 
-Use arm64 Python 3.11 for the FontLab host; this documentation build uses Python 3.13. Host installation and native acceptance are separate gates.
+For FontLab 9, open `install.vfpy` from the checkout in FontLab. For a manual
+wheel install, use the host's Python version and module path. The recorded
+macOS host used arm64 Python 3.11. The site build uses a separate Python 3.13
+environment.
 
 ## Runtime contract
 
@@ -62,3 +65,13 @@ module, only `fontpr`. PythonQt includes every discovered child, including
 Config, Debug, private and BoolResult, even when the child cannot be imported as
 a real Python module. C++ nested/template names have sanitized source aliases;
 original names remain available through `getattr`.
+
+The FontLab 9.2 declarations cover layer masks and bones, glyph order, file
+tags, preferences and the two `fontpr` layer geometry tools. Assign a new
+`flLayerBones` value to save edits to a layer's bones. For
+`fontpr.set_layer_geometry`, supply a mask, bones, or both. An empty elements
+list clears that collection. Use `dry_run=True` to validate without editing.
+
+Use a `QByteArray` with `getObjectsFromJsonData` in FontLab 9.1.9812.
+Passing `bytes` crashed that build. Starting with 9.1.9813, the converter
+also accepts `bytes`, `bytearray` and `str`.

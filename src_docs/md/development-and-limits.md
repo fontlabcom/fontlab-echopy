@@ -11,10 +11,10 @@ The inputs and outputs are independent:
 - `generated/`: raw source generated from native metadata.
 - `patches/manual.json`: maintained docs, typing, and explicit extensions.
 - `enrichment/qt5.json`: fetched and parsed upstream documentation/signatures.
-- `src/fontlab_echopy/`: merged, installable output and supporting runtime/tools.
+- `enrichment/fontlab-proteus.json` and `enrichment/fontpr-mcp.json`: reference overlays.
+- `src/fontlab_echopy/`: merged declarations, runtime support and tools.
+- `src/echopy/`: import alias package.
 - `reports/`: native coverage and upstream URLs, hashes and coverage gaps.
-- `legacy/`: verbatim migration archive, including generators, overlays and RST
-  documentation. It is excluded from wheels and source distributions.
 
 Discovery unions advertised names with direct namespace dictionary keys, retaining
 public API names hidden by a custom `__dir__`. PythonQt child discovery also
@@ -32,28 +32,38 @@ capture to your user cache, with no member limits and no method calls. Captures
 are local inputs, not distribution contents. Then, from this checkout:
 
 ```sh
-fontlab-echopy generate ~/.cache/fontlab-echopy/native.json generated
-fontlab-echopy enrich ~/.cache/fontlab-echopy/native.json enrichment/qt5.json \
+uv run fontlab-echopy generate ~/.cache/fontlab-echopy/native.json generated
+uv run --extra enrich fontlab-echopy enrich ~/.cache/fontlab-echopy/native.json enrichment/qt5.json \
   --cache .cache/upstream
-fontlab-echopy merge generated src/fontlab_echopy \
+uv run fontlab-echopy merge generated src/fontlab_echopy --format \
   --overlay enrichment/qt5.json --overlay enrichment/fontlab-proteus.json \
   --overlay enrichment/fontpr-mcp.json --overlay patches/manual.json
 ```
 
+With `--format`, `merge` and `pipeline` run `ruff format` on merged files before
+recording their hashes. Put `ruff` on PATH before using the option.
+
 `enrichment/fontlab-proteus.json` comes from FontLab's Proteus API articles and
 `enrichment/fontpr-mcp.json` from the FontLab MCP specification. Rebuild them
-when those sources change (`vendor/` holds local links to them; it is not
-committed):
+when those sources change. Supply local reference paths, for example under
+an untracked `vendor/` directory:
 
 ```sh
-fontlab-echopy proteus-docs --api-docs vendor/api-docs --output enrichment/fontlab-proteus.json
-fontlab-echopy mcp-docs --mcp-json vendor/mcp/fontlab-mcp.json --output enrichment/fontpr-mcp.json
-fontlab-echopy llms --output src_docs/md/llms.txt
+uv run fontlab-echopy proteus-docs --api-docs vendor/api-docs --output enrichment/fontlab-proteus.json
+uv run fontlab-echopy mcp-docs --mcp-json vendor/mcp/fontlab-mcp.json --output enrichment/fontpr-mcp.json
+```
+
+After merging the rebuilt overlays, refresh the index:
+
+```sh
+uv run fontlab-echopy llms --output src_docs/md/llms.txt
 ```
 
 Reference prose replaces placeholder class leads such as `flGlyph representation`; constructors, native bases, manual notes (under
 `Supplemental documentation:`) and `Source:` lines follow it. `fontpr` tool
-stubs get keyword-only signatures from the MCP input schemas.
+stubs get keyword-only signatures from the MCP input schemas. The MCP overlay
+writer also supplies reviewed fallback declarations for the two 9.2 geometry
+tools.
 `src_docs/md/llms.txt` is a compact index of the `fontlab`, `fontgate`, `fontpr`
 and `FL` classes and functions, published at the site root.
 
@@ -61,7 +71,7 @@ The repeatable one-command equivalent captures inside FontLab if `--capture`
 is omitted. Outside FontLab, supply a previously captured file:
 
 ```sh
-fontlab-echopy pipeline --capture ~/.cache/fontlab-echopy/native.json \
+uv run --extra enrich fontlab-echopy pipeline --capture ~/.cache/fontlab-echopy/native.json \
   --raw generated --output src/fontlab_echopy --qt-cache .cache/upstream \
   --qt-overlay enrichment/qt5.json --overlay enrichment/fontlab-proteus.json \
   --overlay enrichment/fontpr-mcp.json --overlay patches/manual.json --reports reports
@@ -73,14 +83,14 @@ native spelling of each sanitized identity (`QPainter::PixmapFragment` →
 `QPainter__PixmapFragment`, `QWidget.raise` → `QWidget.raise_`), maintained
 extensions, unmatched overlay targets and enrichment gaps. Documentation builds
 reconcile their coverage against it without the raw capture. A standalone
-`merge` keeps the file and `capture_identity` while its raw input records no
-new capture and the unmatched overlay targets are unchanged; otherwise it
-removes the file. To refresh or
-check it against a capture without regenerating sidecars:
+`merge` keeps `_identities.json` when the recorded capture identity, unmatched
+overlay targets and maintained extension keys are unchanged. Raw input without
+a capture identity leaves the recorded identity in place. To refresh or check
+the manifest without regenerating sidecars:
 
 ```sh
-fontlab-echopy identities path/to/native.json src/fontlab_echopy
-fontlab-echopy verify-identities path/to/native.json src/fontlab_echopy
+uv run fontlab-echopy identities path/to/native.json src/fontlab_echopy
+uv run fontlab-echopy verify-identities path/to/native.json src/fontlab_echopy
 ```
 
 Both refuse a capture other than the generation input recorded in
@@ -92,14 +102,18 @@ the earlier one. Its rows go to `_retained_identities.json`, and
 `_provenance.json` `retained_scopes` records their source capture and hash;
 `verify-identities` fails if that file changes. Use it when a capture is
 incomplete for one module, such as a fresh session that has not yet registered
-the `PythonQt.private` wrappers. Retained scopes are pinned
+the `PythonQt.private` wrappers. Omit `--qt-cache` and `--qt-overlay` with this
+option. Pass the existing Qt overlay as the first `--overlay` instead.
+Retained scopes are pinned
 by hash, and the hash sits in `_provenance.json` inside the package, so a
 coordinated edit of both files would pass; they cannot be re-derived from a
 capture until a full recapture replaces them.
 
-The pipeline never edits overlays. Regenerating raw output also leaves merged
-output untouched until merge. Manual overlays take precedence over upstream
-material. Unmatched overlay targets are reported instead of silently counted.
+With `--qt-cache`, the pipeline writes the Qt overlay to `--qt-overlay` or to
+`qt-overlay.json` inside the cache. It reads the overlays supplied through
+`--overlay` in order. Regenerating raw output leaves merged output untouched
+until merge. Put the manual overlay last to give it precedence. The merge
+reports unmatched overlay targets.
 The CLI accepts older `pseudopackages_api_docs.json` captures as well.
 Host execution deadlines propagate as errors. Large captures should run from
 FontLab’s scripting surface; MCP users must split introspection into bounded
@@ -126,7 +140,7 @@ uv build
 Versioning uses Git tags through hatch-vcs. `WORK.md` records local checks;
 `CHANGELOG.md` records delivered behavior. `MIGRATION.json` retains source
 revision/file hashes, including uncommitted source, and accounts for excluded
-build/cache artifacts. Source originals have not been removed.
+build/cache artifacts.
 
 Griffe (also used by mkdocstrings) resolves the canonical source and stub pairs:
 
@@ -141,27 +155,17 @@ stub support as above to retain the complete enriched documentation.
 
 ## Status
 
-Issue 101 migration is complete and released as verified v0.2.0 (RELEASE.md):
-source and licence provenance, capture of every native namespace and PythonQt child,
-the capture/generate/enrich/merge pipeline, native-identity facades with `.pyi`
-sidecars, PySide2/Qt 5 enrichment with coverage reports, deterministic
-regeneration, and installed-wheel checks in FontLab.
-
-v0.2.1 to v0.2.3 added generator-v3 static shims for Glyphs, Cocoa/vanilla, Aidus
-and Fontlabapp; issue 201 removed them again (see Scope). They also added
-structured Qt Markdown and separate overload source lines in
-enrichment; `docnames` aliases that let mkdocstrings render the native
-`fontlab`/`fontgate`/`fontpr`/`PythonQt` identities; and the BoolResult
-class/namespace collision handling, each proven by strict source-only rendering.
-No `fontlabpr` module exists in FontLab; the old capture recorded it as absent and Echopy no longer probes or shims it.
+The v0.2.0 release verified an installed wheel in FontLab. The FontLab 9.2
+declarations in this release were checked against binding source. Live FontLab
+and installed-release checks are pending.
 
 ## Archive preservation in this delivery
 
-This remote branch retains `legacy/README.md`, `legacy/source.tar.gz` and
-`licenses/aidus-legacy-LICENSE` byte-for-byte. A later canonical cleanup does
-not delete them here. The source/runtime/tooling matches that canonical checkpoint.
-No generation, native capture, package release or archive removal is part of this variant.
+`MIGRATION.json` records the historical inputs. The proprietary legacy
+introspector is held separately from this checkout and its distributions.
 
 ## Qualification boundary
 
-The maintained acd615697 source and ordinary artifact milestone passed 437 tests. Dated README status below remains historical evidence. Native FontLab execution, current-provider capture and owner installation are separate; this site build performs none of those operations. Source capture, enrichment and generation commands above describe maintenance responsibilities, not actions performed by this build. Private Pages configuration and publication remain owner-held.
+The site build uses checked-in source. Native execution, capture and installed
+artifacts require separate checks. Private Pages configuration and publication
+remain owner-held.

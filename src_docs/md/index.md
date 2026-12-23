@@ -13,10 +13,12 @@ node = fl.flNode(12, 34)  # Inside FontLab: the original native flNode.
 ```
 
 Install the wheel into a Python directory on FontLab's interpreter path. Python
-3.11 or newer is required. No PySide2 runtime is installed into FontLab.
+3.11 or newer is required. Set `FONTLAB_SITE_PACKAGES` to the host's
+`python/<version>/site-packages` directory under its FontLab data folder.
+Set `ECHOPY_WHEEL` to the built wheel file. PySide2 is used only for reference.
 
 ```sh
-uv pip install dist/fontlab_echopy-*.whl
+uv pip install --target "$FONTLAB_SITE_PACKAGES" "$ECHOPY_WHEEL"
 # From this checkout, including generation/enrichment dependencies:
 uv sync --extra test --extra enrich
 ```

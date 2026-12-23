@@ -10,6 +10,7 @@ this_file: TODO.md
 - [ ] Exercise FontLab actions, recapture `PythonQt.private`, qualify completeness and regenerate PythonQt before removing `--retain PythonQt`.
 - [ ] Refresh `reports/qt-enrichment.json` and the `qt_enrichment` provenance record using a cached `--qt-cache` run.
 - [ ] Check pyfontgate sources for `fgBrush`, `fgCapParams` and `fgShape.makeStroke` signatures.
+- [ ] Verify the installed 1.1.25 wheel in live FontLab 9.2, including masks, bones, glyph order, file tags, preferences and both layer geometry tools. Confirm the post-9.1.9812 JSON input types in an admitted live check.
 - [ ] Live-verify the remaining 9.1 behaviors on the recorded build, including `penParameters` writes, `expandStroke`, `makeStroke`, `inktrap_len`, presentation overrides and refresh. Promote verified records into manual class guidance.
 - [ ] Verify the six C14 supplemental texts through installed-stub hover and completion. Resolve D46 separately for the seven native class overlays, by documentation-only closure or an admitted live recheck.
 - [ ] After D29/D30 admission, qualify native namespace discovery, completeness, errors and deadlines. Refresh generated outputs and check aliases, docstrings, identities, provenance and ordinary consumer behavior.
@@ -30,6 +31,6 @@ this_file: TODO.md
 - [ ] Diagnose the historical filename-only documentation diff with Git index refresh disabled, retaining the historical byte/mode comparison. Review the inherited 7,374 Ruff 0.14.10 diagnostics without rewriting generated declarations to silence them.
 - [ ] Refresh fontlab-python-docs pages and `api-sources.lock.json` for removed `fontlabpr` and moved shim files. Verify Glyport, App and Aidus render from their current homes.
 - [ ] Run the downstream short rebuild, source-lock and generated-reference checks, routes/archive, browser/accessibility and publication qualification after producer integration and applicable admission.
-- [ ] Verify this site's reviewed source through main Actions and exact source/output commit lineage at the source epoch; preserve the private Pages hold.
+- [ ] Verify this site's reviewed source through main Actions and exact source/output commit lineage at the source epoch. Check the light theme in a browser and preserve the private Pages hold.
 - [ ] For each admitted milestone, reconcile current upstream and consumers, obtain independent review, run the required checks and verify delivery against the actual remote head.
 - [ ] After qualified integration, inventory obsolete branches/files, check fresh owner/worktree attachments and preserve recoverable unique work before any removal.

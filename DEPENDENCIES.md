@@ -4,7 +4,7 @@ this_file: DEPENDENCIES.md
 
 ## Conditional installer requirements
 
-Only conditional installer requirements use `packaging==26.3` in an external uv-managed Python environment. FontLab itself imports only the standard library; no permanent project dependency was added. An unavailable helper fails before sibling execution.
+The `install.vfpy` bootstrap uses the standard library and delegates project installation to fontlab-instamix. Echopy declares no package runtime dependencies.
 
 # Dependencies
 
@@ -19,7 +19,7 @@ Pytest runs fixture, runtime-boundary, generation and annotation checks.
 Griffe verifies canonical source/stub resolution without runtime inspection;
 it is a test/documentation dependency, not a native runtime requirement.
 Documentation builds load `tooling/griffe_native.py`, so Griffe is declared
-in the `docs` extra (`pip install fontlab_echopy[docs]`) as well as `test` (R046).
+in the `docs` and `test` extras at version 2.3.2 or newer. Ruff is required on PATH only when running `merge --format` or `pipeline --format`.
 The optional source-only NativeNamespaceExtension uses Griffe's public visit
 and package hook APIs to preserve captured class/empty-namespace collisions.
 Hatchling builds wheel/sdist; hatch-vcs derives versions from tags.
@@ -37,4 +37,4 @@ Upstream wheel/page SHA256 hashes are in reports/qt-enrichment.json.
 
 ## Documentation build
 
-The Python 3.13 site build installs fly-january 0.4.0 or later (remote theme assets) from the hash lock in `src_docs/requirements.txt`, alongside ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8 and PyMdown Extensions 11.0.1. The Fly plugin supplies FontLab chrome, and the MaterialX search plugin indexes English pages.
+The Python 3.13 site build uses remote Fly theme assets and installs fly-january 0.4.0 from the hash lock in `src_docs/requirements.txt`, alongside ProperDocs 1.6.7, MkDocs 1.6.1, MaterialX 10.1.8 and PyMdown Extensions 11.0.1. The Fly plugin supplies FontLab chrome, and the MaterialX search plugin indexes English pages.
