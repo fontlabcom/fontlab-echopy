@@ -170,10 +170,12 @@ are local inputs, not distribution contents. Then, from this checkout:
 fontlab-echopy generate ~/.cache/fontlab-echopy/native.json generated
 fontlab-echopy enrich ~/.cache/fontlab-echopy/native.json enrichment/qt5.json \
   --cache .cache/upstream
-fontlab-echopy merge generated src/fontlab_echopy \
+fontlab-echopy merge generated src/fontlab_echopy --format \
   --overlay enrichment/qt5.json --overlay enrichment/fontlab-proteus.json \
   --overlay enrichment/fontpr-mcp.json --overlay patches/manual.json
 ```
+
+Use `--format` with `merge` or `pipeline` to run `ruff format` on generated files before recording their hashes. This requires `ruff` on PATH.
 
 `enrichment/fontlab-proteus.json` comes from FontLab's Proteus API articles and
 `enrichment/fontpr-mcp.json` from the FontLab MCP specification. Rebuild them

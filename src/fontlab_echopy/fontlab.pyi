@@ -16738,7 +16738,7 @@ class flLayer:
     wireframeColor: Any
     "QColor\n\nThe display color used when this layer is in wireframe mode.\n\nSource: FontLab Proteus API documentation"
     bones: flLayerBones
-    "Read or replace the skeleton shapes and their metadata.\n\nSource: FontLab 9.2 flLayer binding"
+    "Read a copy of the skeleton and assign a new flLayerBones value to save changes because edits to layer.bones.metadata[k] are lost. Mask layers, geometry views and instance layers silently ignore nonempty replacements.\n\nSource: FontLab 9.2 flLayer binding"
 
     def clearBones(self) -> None:
         """Remove all skeleton shapes and metadata.
@@ -16758,8 +16758,8 @@ class flLayer:
         Source: FontLab 9.2 flLayer binding"""
         ...
 
-    def getBonesLayer(self, create: bool) -> flLayer:
-        """Return the skeleton view, allowing an empty view if create is true. The returned layer can be null when the view is unavailable.
+    def getBonesLayer(self, create: bool) -> flLayer | None:
+        """Return the skeleton view, allowing an empty view when create=True. Return None on mask or instance layers or when create=False and there are no bones.
 
         Source: FontLab 9.2 flLayer binding"""
         ...
@@ -16799,7 +16799,7 @@ class flLayer:
         Source: FontLab 9.2 flLayer binding"""
         ...
     mask: list[flShape]
-    "Read or replace the mask shapes. Reading falls back to the legacy mask layer.\n\nSource: FontLab 9.2 flLayer binding"
+    "The mask list is a copy, with the legacy mask layer as fallback. Assign the edited list back to the outline layer since mask layers, geometry views and instance layers silently ignore writes.\n\nSource: FontLab 9.2 flLayer binding"
 
     @property
     def ownerLayer(self) -> flLayer:
@@ -33749,6 +33749,14 @@ class flLayerBones:
     """Skeleton geometry and metadata stored together on a layer.
 
     Source: FontLab 9.2 flLayerBones binding"""
+
+    def __init__(
+        self, shapes: list[flShape] = ..., metadata: dict[str, Any] = ...
+    ) -> None:
+        """Build a skeleton from optional shapes and metadata, passed by position or by name.
+
+        Source: FontLab 9.2 flLayerBones binding"""
+        ...
 
     def asDict(self) -> dict[str, list[flShape] | dict[str, Any]]:
         """Return a dictionary with shapes and metadata keys.

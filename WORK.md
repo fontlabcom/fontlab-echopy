@@ -2,6 +2,15 @@
 this_file: WORK.md
 ---
 
+## 2026-12-23 — T04 review round 1
+
+All nine regression checks failed against 5f17fdb and passed after the fixes.
+With the real `FONTLAB_API_JSON`, the Python 3.11 gate went from 782 to 791 passes.
+A synthetic capture included untyped layer geometry and glyph order. The merge
+kept the reviewed types and captured documentation. A second four-overlay
+`merge --format` reproduced all 35 files and the provenance manifest byte for byte
+with 26,137 applied keys and none unmatched. No live FontLab calls.
+
 ## 2026-12-23 — T04 FontLab 9.2 declarations
 
 Compared the merged names with the 9.2.9835 source. The clean Python 3.11 baseline

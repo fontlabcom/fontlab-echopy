@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import shutil
 from pathlib import Path
 
 from .capture import capture
@@ -95,7 +96,19 @@ def main(argv: list[str] | None = None) -> None:
         help="Keep this top-level module's raw files, coverage and identities "
         "from the earlier capture instead of regenerating it",
     )
+    for command in (mg, run):
+        command.add_argument(
+            "--format",
+            action="store_true",
+            help="Run Ruff on merged outputs before recording their hashes",
+        )
     args = parser.parse_args(argv)
+    if (
+        args.command in {"merge", "pipeline"}
+        and args.format
+        and not shutil.which("ruff")
+    ):
+        parser.error("--format requires ruff on PATH")
     if args.command == "pipeline" and args.qt_overlay and not args.qt_cache:
         parser.error("--qt-overlay requires --qt-cache")
     if args.command == "pipeline" and "PythonQt" in args.retain and args.qt_cache:
@@ -161,7 +174,7 @@ def main(argv: list[str] | None = None) -> None:
 
         result = write_llms(args.package, args.output)
     elif args.command == "merge":
-        result = merge(args.raw, args.output, args.overlay)
+        result = merge(args.raw, args.output, args.overlay, format_output=args.format)
     elif args.command == "enrich":
         from .enrich import enrich
 
@@ -231,7 +244,9 @@ def main(argv: list[str] | None = None) -> None:
             upstream_report = enrich(data, args.qt_cache, qt_overlay)
             result["enrichment"] = upstream_report["coverage"]
             overlays.insert(0, qt_overlay)
-        result["merge"] = merge(args.raw, args.output, overlays)
+        result["merge"] = merge(
+            args.raw, args.output, overlays, format_output=args.format
+        )
         provenance_path = args.output / "_provenance.json"
         provenance = json.loads(provenance_path.read_text())
         provenance["capture_identity"] = result["capture_identity"]
@@ -242,7 +257,8 @@ def main(argv: list[str] | None = None) -> None:
         if upstream_report is not None:
             provenance["qt_enrichment"] = upstream_report
         provenance_path.write_text(
-            json.dumps(provenance, indent=2, sort_keys=True) + "\n"
+            json.dumps(provenance, indent="\t" if args.format else 2, sort_keys=True)
+            + "\n"
         )
         from .identities import write_identities
 

@@ -445,3 +445,34 @@ def test_mcp_param_type_when_count_or_position_number_then_int():
     for name in ("width", "italic_angle", "max_bottom", "t", "value"):
         assert mcp.param_type(name, number) == "float", name
     assert mcp.param_type("limit", {"type": "string"}) == "str"
+
+
+def test_merge_keeps_reviewed_types_when_capture_adds_geometry(tmp_path):
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    (raw / "fontlab.py").write_text(
+        "class flLayer:\n"
+        "    mask: Any\n"
+        "    def getBonesLayer(self, *args: Any) -> Any:\n"
+        "        'Captured method.'\n"
+        "class flPackage:\n"
+        "    glyphOrder: Any\n"
+        "    'Captured order.'\n"
+    )
+    out = tmp_path / "out"
+    merge(raw, out, [ROOT / "patches/manual.json"])
+    stub = (out / "fontlab.pyi").read_text()
+    assert "mask: list[flShape]" in stub
+    assert "def getBonesLayer(self, create: bool) -> flLayer | None:" in stub
+    assert stub.count("def getBonesLayer(") == 1
+    assert "Captured method." in stub
+    assert "def glyphOrder(self) -> list[str]:" in stub
+    assert "@glyphOrder.setter" in stub
+    assert '"""Captured order.' in stub
+
+
+def test_set_layer_geometry_documents_required_collection():
+    key = "fontpr.set_layer_geometry"
+    shipped = json.loads((ROOT / "enrichment/fontpr-mcp.json").read_text())
+    assert shipped[key] == mcp.GEOMETRY_PATCHES[key]
+    assert "at least one of" in shipped[key]["reference"].lower()

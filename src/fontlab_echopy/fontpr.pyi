@@ -2128,7 +2128,7 @@ def set_layer_geometry(
     bones: dict[str, Any] | None = None,
     dry_run: bool | None = None,
 ) -> dict[str, Any]:
-    """Replace the mask, bones or both from VFJ in one Undo step, leaving omitted collections intact. Pass an empty elements list to clear a collection or dry_run=True to validate and return element counts without editing.
+    """Supply at least one of `mask` or `bones` as VFJ to replace the supplied collections in one Undo step. Pass an empty elements list to clear a collection or dry_run=True to validate and return element counts without editing.
 
     Source: FontLab 9.2 MCP tools"""
     ...

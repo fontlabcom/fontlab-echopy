@@ -117,7 +117,7 @@ _NEW = (
     Change(
         "fontlab.flModelProducer",
         "getObjectsFromJsonData",
-        "getObjectsFromJsonData(data: QByteArray) -> list | None",
+        "getObjectsFromJsonData(data: QByteArray | bytes | bytearray | str) -> list | None",
         "pygate/pyflmodelproducer.cpp:76-94",
         "Since 9.1.9813 accepts QByteArray, bytes, bytearray or str. Returns detached "
         "objects with fresh ids; malformed JSON returns None.",

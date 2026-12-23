@@ -12,7 +12,7 @@
 	},
 	"fontlab.flLayer.mask": {
 		"declaration": "mask: list[flShape]",
-		"doc": "Read or replace the mask shapes. Reading falls back to the legacy mask layer.",
+		"doc": "The mask list is a copy, with the legacy mask layer as fallback. Assign the edited list back to the outline layer since mask layers, geometry views and instance layers silently ignore writes.",
 		"source": "FontLab 9.2 flLayer binding"
 	},
 	"fontlab.flLayer.clearMask": {
@@ -47,7 +47,7 @@
 	},
 	"fontlab.flLayer.bones": {
 		"declaration": "bones: flLayerBones",
-		"doc": "Read or replace the skeleton shapes and their metadata.",
+		"doc": "Read a copy of the skeleton and assign a new flLayerBones value to save changes because edits to layer.bones.metadata[k] are lost. Mask layers, geometry views and instance layers silently ignore nonempty replacements.",
 		"source": "FontLab 9.2 flLayer binding"
 	},
 	"fontlab.flLayer.hasBones": {
@@ -66,13 +66,18 @@
 		"source": "FontLab 9.2 flLayer binding"
 	},
 	"fontlab.flLayer.getBonesLayer": {
-		"declaration": "def getBonesLayer(self, create: bool) -> flLayer: ...",
-		"doc": "Return the skeleton view, allowing an empty view if create is true. The returned layer can be null when the view is unavailable.",
+		"declaration": "def getBonesLayer(self, create: bool) -> flLayer | None: ...",
+		"doc": "Return the skeleton view, allowing an empty view when create=True. Return None on mask or instance layers or when create=False and there are no bones.",
 		"source": "FontLab 9.2 flLayer binding"
 	},
 	"fontlab.flLayerBones": {
 		"declaration": "class flLayerBones: ...",
 		"doc": "Skeleton geometry and metadata stored together on a layer.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flLayerBones.__init__": {
+		"declaration": "def __init__(self, shapes: list[flShape] = ..., metadata: dict[str, Any] = ...) -> None: ...",
+		"doc": "Build a skeleton from optional shapes and metadata, passed by position or by name.",
 		"source": "FontLab 9.2 flLayerBones binding"
 	},
 	"fontlab.flLayerBones.shapes": {

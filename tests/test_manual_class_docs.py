@@ -192,21 +192,28 @@ def test_manual_class_guidance_merges_without_changing_native_declarations(
     assert patch["doc"] in doc
     assert "Source: " + patch["source"] in doc
     extensions = patch.get("extensions", [])
-    prefix = enriched.body[: len(original.body)]
-    tail = enriched.body[len(original.body) :]
-    expected = []
-    for key, entry in sorted(patches.items()):
-        owner, _, member = key.rpartition(".")
-        if owner == target and "declaration" in entry:
-            expected.append(member)
-            if "setter" in entry:
-                expected.append(member)
-    additions = [n for n in tail if not isinstance(n, ast.Expr)]
-    assert [
-        n.target.id if isinstance(n, ast.AnnAssign) else n.name
-        for n in additions[: len(expected)]
-    ] == expected
-    tail = additions[len(expected) :]
+    reviewed = {
+        key.removeprefix(target + "."): 1 + ("setter" in entry)
+        for key, entry in patches.items()
+        if key.startswith(target + ".") and "declaration" in entry
+    }
+
+    def member(node):
+        return node.target.id if isinstance(node, ast.AnnAssign) else node.name
+
+    # A reviewed declaration may replace a captured member or add a new one.
+    def untouched(cls):
+        return [
+            n
+            for n in cls.body
+            if not isinstance(n, ast.Expr) and member(n) not in reviewed
+        ]
+
+    names = [member(n) for n in enriched.body if not isinstance(n, ast.Expr)]
+    assert {key: names.count(key) for key in reviewed} == reviewed
+    captured = untouched(original)
+    remaining = untouched(enriched)
+    prefix, tail = remaining[: len(captured)], remaining[len(captured) :]
     declared = [ast.parse(textwrap.dedent(src)).body[0] for src in extensions]
 
     def shape(node):
@@ -222,10 +229,8 @@ def test_manual_class_guidance_merges_without_changing_native_declarations(
     assert [shape(n) for n in tail] == [shape(n) for n in declared], (
         "Appended members must be exactly the declared extensions"
     )
-    assert [getattr(n, "name", None) for n in prefix] == [
-        getattr(n, "name", None) for n in original.body
-    ]
-    for before, after in zip(original.body, enriched.body):
+    assert [member(n) for n in prefix] == [member(n) for n in captured]
+    for before, after in zip(captured, prefix, strict=True):
         if isinstance(before, ast.FunctionDef):
             assert ast.dump(before.args) == ast.dump(after.args)
             assert ast.dump(before.returns) == ast.dump(after.returns)

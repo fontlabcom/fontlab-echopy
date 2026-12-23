@@ -178,3 +178,8 @@ def test_fgbrush_defaults_when_recorded_then_members_are_new_in_9_1():
     assert set(api91.FGBRUSH_DEFAULTS) <= members
     assert api91.JOIN_TYPES[api91.FGBRUSH_DEFAULTS["join_type"]] == "miter"
     assert api91.CAP_TYPES[api91.CAP_PARAMS_DEFAULTS["type"]] == "butt"
+
+
+def test_json_signature_lists_supported_inputs():
+    change = api91.NEW_IN_9_1["fontlab.flModelProducer.getObjectsFromJsonData"]
+    assert "data: QByteArray | bytes | bytearray | str" in change.signature

@@ -8,6 +8,7 @@ import copy
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -184,7 +185,9 @@ def enrich_node(node: ast.AST, patch: dict[str, Any]) -> None:
             node.body.append(extension)
 
 
-def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
+def merge(
+    raw: Path, output: Path, overlays: list[Path], *, format_output: bool = False
+) -> dict[str, Any]:
     """Merge overlays in order; raw inputs and overlays remain untouched."""
     raw, output = Path(raw), Path(output)
     if raw.resolve() == output.resolve():
@@ -233,10 +236,10 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
                             and isinstance(child.target, ast.Name)
                         }
                     )
-        # Parents sort before their members. A newer capture supplies its own declaration.
+        # Parents sort before their members. Keep reviewed types even after a new capture.
         for key in declarations:
             parent, _, name = key.rpartition(".")
-            if key in targets or parent not in targets:
+            if parent not in targets or isinstance(targets.get(key), ast.ClassDef):
                 continue
             owner = targets[parent]
             if not isinstance(owner, (ast.Module, ast.ClassDef)):
@@ -252,15 +255,30 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
                 raise ValueError(f"Declaration name mismatch: {key}")
             if isinstance(node, ast.ClassDef):
                 node.body = []
-            if owner is tree and exports is not None:
-                exports.append(ast.Constant(name))
-            owner.body.append(node)
+            captured = targets.get(key)
+            if captured is None:
+                if owner is tree and exports is not None:
+                    exports.append(ast.Constant(name))
+                index = len(owner.body)
+            else:
+                index = owner.body.index(captured)
+                owner.body.pop(index)
+                # A captured attribute's docstring follows it in the class body.
+                if isinstance(node, ast.FunctionDef):
+                    if isinstance(captured, ast.FunctionDef):
+                        node.body = captured.body
+                    else:
+                        match owner.body[index : index + 1]:
+                            case [ast.Expr(value=ast.Constant(value=str()))]:
+                                node.body.insert(0, owner.body.pop(index))
+            members = [node]
             if setter := patches[key].get("setter"):
-                owner.body.extend(
+                members.extend(
                     ast.parse(
                         f"@{name}.setter\ndef {name}(self, value: {setter}) -> None: ..."
                     ).body
                 )
+            owner.body[index:index] = members
             targets[key] = node
         for key in targets.keys() & patches.keys():
             enrich_node(targets[key], patches[key])
@@ -331,6 +349,12 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
     extension_path.write_text(extension_source)
     written.add(extension_path)
     remove_stale(output, written)
+    if format_output:
+        subprocess.run(
+            ["ruff", "format", "--", *sorted(written)],
+            check=True,
+            stdout=subprocess.DEVNULL,
+        )
     result = {"applied": len(applied), "unmatched": sorted(patches.keys() - applied)}
     provenance_path = output / "_provenance.json"
     provenance = (
@@ -372,5 +396,8 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
             for path in sorted(written)
         },
     )
-    provenance_path.write_text(json.dumps(provenance, indent=2, sort_keys=True) + "\n")
+    provenance_path.write_text(
+        json.dumps(provenance, indent="\t" if format_output else 2, sort_keys=True)
+        + "\n"
+    )
     return result
