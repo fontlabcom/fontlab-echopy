@@ -16737,6 +16737,76 @@ class flLayer:
     "object type"
     wireframeColor: Any
     "QColor\n\nThe display color used when this layer is in wireframe mode.\n\nSource: FontLab Proteus API documentation"
+    bones: flLayerBones
+    "Read or replace the skeleton shapes and their metadata.\n\nSource: FontLab 9.2 flLayer binding"
+
+    def clearBones(self) -> None:
+        """Remove all skeleton shapes and metadata.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    def clearMask(self) -> None:
+        """Remove the embedded mask or, if absent, the legacy mask layer.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    def createBones(self) -> bool:
+        """Recover a skeleton from the outline. Return False and preserve existing bones if recovery fails.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    def getBonesLayer(self, create: bool) -> flLayer:
+        """Return the skeleton view, allowing an empty view if create is true. The returned layer can be null when the view is unavailable.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    @property
+    def hasBones(self) -> bool:
+        """Whether the outline layer contains skeleton shapes.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    @property
+    def hasEmbeddedMask(self) -> bool:
+        """Whether the layer stores mask shapes locally.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    @property
+    def hasLegacyMask(self) -> bool:
+        """Whether a separate legacy mask layer exists.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    @property
+    def hasMask(self) -> bool:
+        """Whether the layer has an embedded or legacy mask.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+
+    @property
+    def isGeometryView(self) -> bool:
+        """Whether this layer is a view of mask or skeleton geometry.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
+    mask: list[flShape]
+    "Read or replace the mask shapes. Reading falls back to the legacy mask layer.\n\nSource: FontLab 9.2 flLayer binding"
+
+    @property
+    def ownerLayer(self) -> flLayer:
+        """Return the outline layer that owns this geometry.
+
+        Source: FontLab 9.2 flLayer binding"""
+        ...
 
 class flLayerAttributes:
     """Data wrapper
@@ -21959,6 +22029,31 @@ class flPackage:
     xHeight_value: Any
     'double\n\nThe x-height — the distance from baseline to the top of flat lowercase letters like "x".\n\nSource: FontLab Proteus API documentation'
 
+    @property
+    def fileTags(self) -> list[tuple[str, str]]:
+        """Read or replace ordered (name, color) string pairs. Names must be unique and nonempty and colors must be recognised tag colors.
+
+        Source: FontLab 9.2 flPackage binding"""
+        ...
+
+    @fileTags.setter
+    def fileTags(
+        self,
+        value: list[tuple[str, str]]
+        | list[list[str]]
+        | list[tuple[str, str] | list[str]]
+        | tuple[tuple[str, str] | list[str], ...],
+    ) -> None: ...
+    @property
+    def glyphOrder(self) -> list[str]:
+        """Read glyph names in order or assign a list or tuple of names, leaving unlisted glyphs last. Unknown or repeated names raise ValueError.
+
+        Source: FontLab 9.2 flPackage binding"""
+        ...
+
+    @glyphOrder.setter
+    def glyphOrder(self, value: list[str] | tuple[str, ...]) -> None: ...
+
 class flPaper:
     """Metrics view background layer.
 
@@ -24308,6 +24403,14 @@ class flPreferences:
     "int"
     zoomSize: Any
     "int"
+    editorAutoActivateInstance: bool
+    "Automatically activate the instance in the editor.\n\nSource: FontLab 9.2 flPreferences binding"
+    fontShowBones: bool
+    "Show skeleton geometry in the Font window.\n\nSource: FontLab 9.2 flPreferences binding"
+    openRestoreViewSettings: bool
+    "Restore saved view settings when opening a font.\n\nSource: FontLab 9.2 flPreferences binding"
+    tabCloseButtonLocation: int
+    "Select the position of the close button on tabs.\n\nSource: FontLab 9.2 flPreferences binding"
 
 class flProperty:
     """Base class for axis-aware attributes.
@@ -33639,4 +33742,26 @@ __all__ = [
     "flVisualItem",
     "flWorkspace",
     "flZone",
+    "flLayerBones",
 ]
+
+class flLayerBones:
+    """Skeleton geometry and metadata stored together on a layer.
+
+    Source: FontLab 9.2 flLayerBones binding"""
+
+    def asDict(self) -> dict[str, list[flShape] | dict[str, Any]]:
+        """Return a dictionary with shapes and metadata keys.
+
+        Source: FontLab 9.2 flLayerBones binding"""
+        ...
+
+    def asTuple(self) -> tuple[list[flShape], dict[str, Any]]:
+        """Return the shapes and metadata in field order.
+
+        Source: FontLab 9.2 flLayerBones binding"""
+        ...
+    metadata: dict[str, Any]
+    "Skeleton metadata keyed by name.\n\nSource: FontLab 9.2 flLayerBones binding"
+    shapes: list[flShape]
+    "Shapes that form the skeleton.\n\nSource: FontLab 9.2 flLayerBones binding"

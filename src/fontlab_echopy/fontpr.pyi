@@ -2102,4 +2102,33 @@ __all__ = [
     "set_notepad_content",
     "set_preferences",
     "write_aidus_file",
+    "get_layer_geometry",
+    "set_layer_geometry",
 ]
+
+def get_layer_geometry(
+    *,
+    glyph_name: str,
+    layer_name: str | None = None,
+    font_id: int | None = None,
+    font_name: str | None = None,
+) -> dict[str, Any]:
+    """Read an outline layer’s mask and bones as writable VFJ, including bones metadata. The result identifies the mask storage and names the legacy mask layer when present.
+
+    Source: FontLab 9.2 MCP tools"""
+    ...
+
+def set_layer_geometry(
+    *,
+    glyph_name: str,
+    layer_name: str | None = None,
+    font_id: int | None = None,
+    font_name: str | None = None,
+    mask: dict[str, Any] | None = None,
+    bones: dict[str, Any] | None = None,
+    dry_run: bool | None = None,
+) -> dict[str, Any]:
+    """Replace the mask, bones or both from VFJ in one Undo step, leaving omitted collections intact. Pass an empty elements list to clear a collection or dry_run=True to validate and return element counts without editing.
+
+    Source: FontLab 9.2 MCP tools"""
+    ...

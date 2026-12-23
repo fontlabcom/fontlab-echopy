@@ -193,6 +193,9 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
     for path in overlays:
         for key, value in json.loads(Path(path).read_text()).items():
             patches.setdefault(key, {}).update(value)
+    declarations = sorted(
+        key for key, patch in patches.items() if "declaration" in patch
+    )
     applied = set()
     written = set()
     extensions: list[tuple[str, ast.FunctionDef]] = []
@@ -201,7 +204,15 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
         module = ".".join(relative.with_suffix("").parts).removesuffix(".__init__")
         tree = ast.parse(path.read_text())
         targets = {module: tree}
+        exports = None
         for node in tree.body:
+            if (
+                isinstance(node, ast.Assign)
+                and isinstance(node.targets[0], ast.Name)
+                and node.targets[0].id == "__all__"
+                and isinstance(node.value, ast.List)
+            ):
+                exports = node.value.elts
             if isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
                 targets[module + "." + node.target.id] = node
             if isinstance(node, (ast.FunctionDef, ast.ClassDef)):
@@ -222,6 +233,35 @@ def merge(raw: Path, output: Path, overlays: list[Path]) -> dict[str, Any]:
                             and isinstance(child.target, ast.Name)
                         }
                     )
+        # Parents sort before their members. A newer capture supplies its own declaration.
+        for key in declarations:
+            parent, _, name = key.rpartition(".")
+            if key in targets or parent not in targets:
+                continue
+            owner = targets[parent]
+            if not isinstance(owner, (ast.Module, ast.ClassDef)):
+                raise TypeError(f"Invalid declaration owner: {parent}")
+            (node,) = ast.parse(patches[key]["declaration"]).body
+            if isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
+                declared = node.target.id
+            elif isinstance(node, (ast.ClassDef, ast.FunctionDef)):
+                declared = node.name
+            else:
+                raise TypeError(f"Invalid declaration: {key}")
+            if declared != name:
+                raise ValueError(f"Declaration name mismatch: {key}")
+            if isinstance(node, ast.ClassDef):
+                node.body = []
+            if owner is tree and exports is not None:
+                exports.append(ast.Constant(name))
+            owner.body.append(node)
+            if setter := patches[key].get("setter"):
+                owner.body.extend(
+                    ast.parse(
+                        f"@{name}.setter\ndef {name}(self, value: {setter}) -> None: ..."
+                    ).body
+                )
+            targets[key] = node
         for key in targets.keys() & patches.keys():
             enrich_node(targets[key], patches[key])
             applied.add(key)

@@ -47,7 +47,10 @@ def test_griffe_resolves_canonical_sidecars_without_runtime_inspection():
         # PythonQt.BoolResult is both a native class and a pseudo-namespace.
         # Griffe represents that public path as its child module (zero members).
         classes = [module.members[name] for name in class_names]
-        assert len(classes) == scope.get("classes", 0), name
+        # The 9.2 overlay adds one class beyond the archived native capture.
+        if name == "fontlab":
+            assert "flLayerBones" in class_names
+        assert len(classes) == scope.get("classes", 0) + (name == "fontlab"), name
         assert all(cls.is_class or cls.is_module for cls in classes), name
         members = sum(
             len(

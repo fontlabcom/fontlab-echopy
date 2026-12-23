@@ -4,45 +4,45 @@
 		"sha256": "432487810f3e4ba931591705c9d0edd4a5202af03c06cf882c5f3972bec039a7"
 	},
 	"merge": {
-		"applied": 26111,
+		"applied": 26136,
 		"unmatched": []
 	},
 	"merged_outputs": {
-		"FL.py": "c49764a49b40b62f2e6e883d6796c6a145ff5f095f0f9ec4c622d14f108c702a",
-		"FL.pyi": "4442e575397679364b72deb46e44aa868179b80909de32a3814a5fb85d4bbafd",
-		"PythonQt/BoolResult.py": "012ad997a44161056c843b197ee9616d67a0a6d357d3ffd8e4fdf334201fab5c",
-		"PythonQt/BoolResult.pyi": "825f6d678ce706bc66426f82e8e67ba09fff886b7a838ffaca095202285ff3fa",
-		"PythonQt/Config.py": "4cd0a6c15713f6ad7b1656ea70bf67478222c06ed8da67c2955748605fe0491c",
-		"PythonQt/Config.pyi": "623e6783fd2c59ce6777f629575003c819217a73a4f810f617aee7a0c6b2857c",
-		"PythonQt/Debug.py": "a5239e7036d90f0e1cb9279f61a69dd86f6be792f57dbff58ef53e648ddfe560",
-		"PythonQt/Debug.pyi": "7c33598a29eeb7cd385c1f3a417c4424d3295812fe262a6d1829b2c8984e5108",
-		"PythonQt/Qt.py": "d4c08b174ca430475545a0a24b345f1cd3b1e4bfc2bdeb13dd67a56252c4b64a",
-		"PythonQt/Qt.pyi": "18b8cce6335e5b7d9a6439e895656d23ac2fb1186f6f0e98f6b5ec9ae3d373da",
-		"PythonQt/QtCore.py": "e8b8164af42a51f4be821686f299069b66a38458183aa946823bc0eaf3c127fc",
-		"PythonQt/QtCore.pyi": "ba8fbacbc1230d168a713252c225dd059cef880057eb6ae8a11442a7342fecc4",
-		"PythonQt/QtGui.py": "65e58f04259582af89d7eddf9f432c7b983dae1eb7a3fe83819320800626e092",
-		"PythonQt/QtGui.pyi": "0106c6b67950e33a94cea612da5a5c394b37372a3af39cc9ab05180f08405543",
-		"PythonQt/QtNetwork.py": "9a2a73d8b1f1c035530afd584ea03f5a99567a8038ac99158c0d2b96685ed303",
-		"PythonQt/QtNetwork.pyi": "8fd8348401750bb03d13d732c4cc1a11368afec690e69ea7664f1f815c62bb85",
-		"PythonQt/QtOpenGL.py": "53bd0b6a310847a2903fae9b0153162c78da3c1a6d1a305e960786276c8aec2c",
-		"PythonQt/QtOpenGL.pyi": "0b5b811b2e06b4f4e5ccb201e800326f8d8a78ea79aaca5d69b5de32b79e8982",
-		"PythonQt/QtSvg.py": "7d612df27114c4de9b9d42a2fb5c08fbc72d99bbf3d035f5a88c81c80527ff2f",
-		"PythonQt/QtSvg.pyi": "4966419cea10acaa83f1f957a9c5adfa280aec95b04fd1900db2141eaa740fe0",
-		"PythonQt/QtUiTools.py": "f7954b73de207c774c7f7cec285de4b8cb99947c5e3dff5f392f01bb7dbe28ff",
-		"PythonQt/QtUiTools.pyi": "494c32c52c625f8e5cd00dfb3b50b37935f4438893e7addd98fa6e61953a2231",
-		"PythonQt/QtXmlPatterns.py": "d0d1b8e992d8fcfd45c6e4b8f9867e4fa6c93e85b5d443551355116baff12a47",
-		"PythonQt/QtXmlPatterns.pyi": "3bf51f9f14f9b3a0ce03618073a59bc04f4eb676d0c430726c78d954572208ca",
-		"PythonQt/__init__.py": "40e2079e9b421fc345b5c0f278b3c473f5882b8ac873ecd4da4b6cc8082c3cb0",
-		"PythonQt/__init__.pyi": "adcefabb4c3f52aaf3915888f3bd9037bcf046f3fcd537db874032b848ad33ce",
-		"PythonQt/private.py": "96eec01b4b9fd7da4a27875815ed9188b1e0730626a61b766b049477da131d61",
-		"PythonQt/private.pyi": "fa2e0552574dfcc70299958478588b20b19f3d04bc2eddd31b8626f9a7a59795",
-		"_patch_extensions.py": "907bb6ff1749b8511f43fccda767c9f6b81aacbe76389ad5c8df692dc1e85f5a",
-		"fontgate.py": "16796fe6044fe23dcc74f61e38e155c71e4de753a00754d88c6dea8d282f7326",
-		"fontgate.pyi": "118837e727239669d9ac21a2b25a8d37b4a1e055e69f15f4443cff0cbcea0754",
-		"fontlab.py": "bb9bd0abf17d4f1ec66f4e375f67a43f39ca5e39817fdbce538bb5ae58cf5498",
-		"fontlab.pyi": "6198af61e3bacbf35b51253bc757ec62ff32000350d0684a0d277a3140964150",
-		"fontpr.py": "8b8ac880f4deeff73082041c3a3d2cc9c65deeca08357b9f9d0b7a4f7a9ce6ab",
-		"fontpr.pyi": "3871344ff9dc9ba5898cafdce016542b2cdac73f4ed8dc85b421f0a57f317dce"
+		"FL.py": "611907df5fd3c72a93d76a6bb10d67cd7f3b77f8f519df12529295a64f1a87c0",
+		"FL.pyi": "a0a26d1a1b6820bef95497b59df49e4972082091efb1da384d02eb2d07b464cf",
+		"PythonQt/BoolResult.py": "826965cbc2c6db2a742763b51d14f448fa0b7bdb2ed1b2bca96f781ef239ae37",
+		"PythonQt/BoolResult.pyi": "5faaa0b9fd2710f595366b3c66ef9db48e956f9788b60ed7db54e73311499924",
+		"PythonQt/Config.py": "012b3cece466fe6289e81279a1a5e51bd6e14da8062165ed0f81a076e82f27f5",
+		"PythonQt/Config.pyi": "d746ffe1443642ad2db06ebac562dd841c3c39bf73b6696b8a00a421d5426489",
+		"PythonQt/Debug.py": "7c6e457f54becd7c5f64813e340f1aa5928bebfb28ef27229d088aea02bc017a",
+		"PythonQt/Debug.pyi": "6fdb2b8d75256863fe4e7ecf75e64bade7d6fbe615a0489aba3fd081bde5d00b",
+		"PythonQt/Qt.py": "d488cc1190e763f663f22f90fc395243acc2cb53611db25aaf028e7c4d202f80",
+		"PythonQt/Qt.pyi": "97e6ded77bef22f485d7469ee34da978fdf0c6cd2cccc4dc5fda98aa143d1859",
+		"PythonQt/QtCore.py": "d1566a8a2b2a92f99d6bd0075e2dfdbc28bc51dd44280be27bc8323f95cbc37d",
+		"PythonQt/QtCore.pyi": "5f078c870edcf19dbca408fd33b6c7fd5bc653ec9ab24ef5f1f2f957a87047f6",
+		"PythonQt/QtGui.py": "31281f98385a030bea912c0011d1f58d598dc970b56749b16f0a830dc723b320",
+		"PythonQt/QtGui.pyi": "02452f66d2d7e9521a3a54d2633d6317785440cbe906953cfba9aa51260bfb98",
+		"PythonQt/QtNetwork.py": "bee592af60ae3711a11a66399ddaef0cc91c8dfc180951763a105b7cd47eb49e",
+		"PythonQt/QtNetwork.pyi": "d4f8f414cfd42ce4109ff634ae87c410530da6b360dde5885f5704b2048ce853",
+		"PythonQt/QtOpenGL.py": "534f513a18af144bf02a317fade0edbb3cc5af26057cab9dbf0557b3859442ed",
+		"PythonQt/QtOpenGL.pyi": "aee77273fb1dc08d0fc1b55cfc0370db6f9080711068ea2079fa3b8624697d04",
+		"PythonQt/QtSvg.py": "ab8d6a1cc222d5bc62680941d15f562efe8fd775c07bf3fbe30662d48d902b06",
+		"PythonQt/QtSvg.pyi": "e926d6a6be89c239764a212c32c0a52ea3cf7557425d47164787b9d57a491fb4",
+		"PythonQt/QtUiTools.py": "f8df0b96befa82d7adb1fc3417980d6e12b0a911b22a89128ac2d2424605ec9f",
+		"PythonQt/QtUiTools.pyi": "833ba2f35fce9eab9c8223acb95e786fe48e0229d6917e14769b4eaa12312ac1",
+		"PythonQt/QtXmlPatterns.py": "1b0d2bb4dc9cbcafc86616adfbb52a912814bc7284e11ecb6ed1106098b36ac2",
+		"PythonQt/QtXmlPatterns.pyi": "fd06a03b5f26056f6227669c53d4a7e8a6ad111adbd575b5c53cb8a16c303c9b",
+		"PythonQt/__init__.py": "9fd4b36ab2e33efb2efc5d5e3674496360ff107d4ec4ac9b1f9cc5a8a58f8f81",
+		"PythonQt/__init__.pyi": "e9f7a60fed5294b8bead5d1fdb3dbeaf8d6f8f22b7f3b6b6daa991bdf16ed210",
+		"PythonQt/private.py": "69263007143626cff3c5a4b32f9809f05d0a2e54c6ef080852e1dd23b7997d65",
+		"PythonQt/private.pyi": "925b38ded86a30ebc39d6e6da4567be1ddc6c03c639d18cc1893db9a5d88db56",
+		"_patch_extensions.py": "635f07a73fffc2fe8e58d24a779f1bcb4d97518bd8191cfd84caeaf8e49ba963",
+		"fontgate.py": "6c714e28ebeb6a594edd28896d1adde346a7024767f98fdc92ae7ef1d661450f",
+		"fontgate.pyi": "752670e69b136d9771f344666962d7524df063a7a833ff0a92f6e60619341ec6",
+		"fontlab.py": "4e6fbdf8f1050c76c868542e54d5a309dc0255b306329de750fba51832932fe5",
+		"fontlab.pyi": "b11c677add95b07a7eff931f789897a3dbc8472c9ebaf591f49a82839d0da6bc",
+		"fontpr.py": "b5a31a48179afda3c107cd6d56ab979e78f5ce219f96e0953347c7b0ba230e07",
+		"fontpr.pyi": "96d0c65e6e82eaf6c6234848aa3f1424ed18bc9b0aebdc4cd11b56f3704ea646"
 	},
 	"native_coverage": {
 		"modules": {
@@ -269,15 +269,15 @@
 		},
 		{
 			"file": "fontlab-proteus.json",
-			"sha256": "92bc45349cdeebb3230e16879a816550b6377036304a5415685a8cc567f7aa84"
+			"sha256": "5c4503d8a78b0ff89547f9002c1d66ca936a87d346a86f80b6968e552b602f52"
 		},
 		{
 			"file": "fontpr-mcp.json",
-			"sha256": "8ddc006d86cd5e360c06ebc5bf2b66f9be8deb2393e08526a0fa885f52b2a43f"
+			"sha256": "ffc40e6919f4b3b96cff4c0e753e0fb2abd18ab0acffa0cb79a65f7ed27d4869"
 		},
 		{
 			"file": "manual.json",
-			"sha256": "706489c2079bbdbaca6625cba128f03d50575d11ffe1972796f905abf8508fa1"
+			"sha256": "aebb75e09f7c6311408824925ab157839a9d9a310f0d207000730c94338f5e17"
 		}
 	],
 	"qt_enrichment": {

@@ -7,7 +7,7 @@ is a module function that takes keyword arguments only. The specification
 result shape, notes and examples. This module turns those into ``reference``
 docstrings and keyword-only ``signature`` patches for tools that the captured
 ``generated/fontpr.py`` actually defines. Tools that exist on only one side are
-reported, never invented.
+reported separately. The writer also includes reviewed 9.2 binding declarations.
 """
 
 from __future__ import annotations
@@ -191,6 +191,25 @@ HELPER_PATCHES: dict[str, dict[str, str]] = {
 }
 
 
+# These 9.2 tools postdate the raw capture and the reference specification.
+GEOMETRY_PATCHES = {
+    "fontpr.get_layer_geometry": {
+        "declaration": "def get_layer_geometry(): ...",
+        "reference": "Read an outline layer’s mask and bones as writable VFJ, including bones metadata. The result identifies the mask storage and names the legacy mask layer when present.",
+        "reference_source": "FontLab 9.2 MCP tools",
+        "returns": "dict[str, Any]",
+        "signature": "*, glyph_name: str, layer_name: str | None = None, font_id: int | None = None, font_name: str | None = None",
+    },
+    "fontpr.set_layer_geometry": {
+        "declaration": "def set_layer_geometry(): ...",
+        "reference": "Replace the mask, bones or both from VFJ in one Undo step, leaving omitted collections intact. Pass an empty elements list to clear a collection or dry_run=True to validate and return element counts without editing.",
+        "reference_source": "FontLab 9.2 MCP tools",
+        "returns": "dict[str, Any]",
+        "signature": "*, glyph_name: str, layer_name: str | None = None, font_id: int | None = None, font_name: str | None = None, mask: dict[str, Any] | None = None, bones: dict[str, Any] | None = None, dry_run: bool | None = None",
+    },
+}
+
+
 def captured_functions(generated: Path) -> set[str]:
     tree = ast.parse((generated / "fontpr.py").read_text())
     return {n.name for n in tree.body if isinstance(n, ast.FunctionDef)}
@@ -228,6 +247,8 @@ def write(mcp_json: Path, generated: Path, output: Path) -> dict[str, Any]:
     patches, report = build(
         json.loads(mcp_json.read_text()), captured_functions(generated)
     )
+    for key, patch in GEOMETRY_PATCHES.items():
+        patches.setdefault(key, patch)
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(
         json.dumps(patches, indent=1, sort_keys=True, ensure_ascii=False) + "\n"

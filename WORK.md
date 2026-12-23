@@ -2,6 +2,16 @@
 this_file: WORK.md
 ---
 
+## 2026-12-23 — T04 FontLab 9.2 declarations
+
+Compared the merged names with the 9.2.9835 source. The clean Python 3.11 baseline
+had 777 passes and four failures from stale provenance. Merged the four overlays
+with 26,136 applied and no unmatched keys, refreshed the source index, formatted
+the outputs with Ruff and recomputed the output hashes after formatting.
+With `FONTLAB_API_JSON` set to Proteus’s `Resources/fontlab_python_api.json`,
+`./test.sh` passed all 782 tests. The standalone comparison skipped as intended
+without the variable. No live FontLab calls or new capture.
+
 ## 2026-11-24 — Release and planning housekeeping
 
 The release workflow publishes the tagged archives through GitHub OIDC in the

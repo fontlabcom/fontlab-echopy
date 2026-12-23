@@ -2,10 +2,10 @@
 """Check maintained class guidance against captured declarations before refresh."""
 
 import ast
-import textwrap
 import json
 import re
 import shutil
+import textwrap
 from pathlib import Path
 
 import pytest
@@ -177,7 +177,8 @@ def test_manual_class_guidance_merges_without_changing_native_declarations(
     target, merged_docs
 ):
     module, name = target.split(".")
-    patch = json.loads((ROOT / "patches/manual.json").read_text())[target]
+    patches = json.loads((ROOT / "patches/manual.json").read_text())
+    patch = patches[target]
     raw = ast.parse((ROOT / "generated" / f"{module}.py").read_text())
     merged = ast.parse((merged_docs / f"{module}.pyi").read_text())
     original = next(
@@ -191,9 +192,21 @@ def test_manual_class_guidance_merges_without_changing_native_declarations(
     assert patch["doc"] in doc
     assert "Source: " + patch["source"] in doc
     extensions = patch.get("extensions", [])
-    assert len(enriched.body) == len(original.body) + len(extensions)
     prefix = enriched.body[: len(original.body)]
     tail = enriched.body[len(original.body) :]
+    expected = []
+    for key, entry in sorted(patches.items()):
+        owner, _, member = key.rpartition(".")
+        if owner == target and "declaration" in entry:
+            expected.append(member)
+            if "setter" in entry:
+                expected.append(member)
+    additions = [n for n in tail if not isinstance(n, ast.Expr)]
+    assert [
+        n.target.id if isinstance(n, ast.AnnAssign) else n.name
+        for n in additions[: len(expected)]
+    ] == expected
+    tail = additions[len(expected) :]
     declared = [ast.parse(textwrap.dedent(src)).body[0] for src in extensions]
 
     def shape(node):
@@ -268,9 +281,9 @@ def test_manual_class_guidance_type_words_match_captured_declaration(
 
 # Ratchet: classes whose merged docstring carries maintained guidance, and the
 # classes that still hold only the generated stub. Raise MAINTAINED when guidance
-# is added; the totals must not move unless the captured declarations change.
+# is added; the totals must not move unless the merged declarations change.
 MAINTAINED = {"fontlab": 73, "fontgate": 46}
-TOTAL = {"fontlab": 73, "fontgate": 121}
+TOTAL = {"fontlab": 74, "fontgate": 121}
 MAINTAINED_MARK = "Supplemental documentation:"
 
 
@@ -283,7 +296,7 @@ def test_class_docstrings_when_merged_then_maintained_count_never_drops(
         ast.get_docstring(n) or "" for n in tree.body if isinstance(n, ast.ClassDef)
     ]
     maintained = sum(MAINTAINED_MARK in d for d in docs)
-    assert len(docs) == TOTAL[module], "captured class count changed; update TOTAL"
+    assert len(docs) == TOTAL[module], "merged class count changed; update TOTAL"
     assert maintained >= MAINTAINED[module], (
         f"{module}: maintained class docstrings dropped to {maintained}"
     )

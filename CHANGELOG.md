@@ -4,6 +4,8 @@ this_file: CHANGELOG.md
 
 ## Unreleased
 
+- 2026-12-23 — Compared native names with FontLab 9.2.9835 source. Added layer mask and bones declarations, `flLayerBones`, glyph ordering, file tags, four preferences and both `fontpr` layer geometry tools. Corrected the JSON bytes warning for 9.1.9813 and later. Set `FONTLAB_API_JSON` to Proteus’s `Resources/fontlab_python_api.json` to repeat the name check.
+
 - Documentation uses fly-january 0.4.0 or later (remote theme assets) and keeps MaterialX assets local.
 
 - The documentation now accepts fly-january 0.3.0 or later and locks the site build to 0.3.0.

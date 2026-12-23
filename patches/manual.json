@@ -10,6 +10,123 @@
 			"def has_layer(self, name: str) -> bool:\n    \"\"\"Check for a named layer; see extensions.has_layer on immutable classes.\"\"\"\n    from fontlab_echopy.extensions import has_layer\n    return has_layer(self, name)"
 		]
 	},
+	"fontlab.flLayer.mask": {
+		"declaration": "mask: list[flShape]",
+		"doc": "Read or replace the mask shapes. Reading falls back to the legacy mask layer.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.clearMask": {
+		"declaration": "def clearMask(self) -> None: ...",
+		"doc": "Remove the embedded mask or, if absent, the legacy mask layer.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.hasMask": {
+		"declaration": "@property\ndef hasMask(self) -> bool: ...",
+		"doc": "Whether the layer has an embedded or legacy mask.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.hasEmbeddedMask": {
+		"declaration": "@property\ndef hasEmbeddedMask(self) -> bool: ...",
+		"doc": "Whether the layer stores mask shapes locally.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.hasLegacyMask": {
+		"declaration": "@property\ndef hasLegacyMask(self) -> bool: ...",
+		"doc": "Whether a separate legacy mask layer exists.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.isGeometryView": {
+		"declaration": "@property\ndef isGeometryView(self) -> bool: ...",
+		"doc": "Whether this layer is a view of mask or skeleton geometry.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.ownerLayer": {
+		"declaration": "@property\ndef ownerLayer(self) -> flLayer: ...",
+		"doc": "Return the outline layer that owns this geometry.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.bones": {
+		"declaration": "bones: flLayerBones",
+		"doc": "Read or replace the skeleton shapes and their metadata.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.hasBones": {
+		"declaration": "@property\ndef hasBones(self) -> bool: ...",
+		"doc": "Whether the outline layer contains skeleton shapes.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.createBones": {
+		"declaration": "def createBones(self) -> bool: ...",
+		"doc": "Recover a skeleton from the outline. Return False and preserve existing bones if recovery fails.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.clearBones": {
+		"declaration": "def clearBones(self) -> None: ...",
+		"doc": "Remove all skeleton shapes and metadata.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayer.getBonesLayer": {
+		"declaration": "def getBonesLayer(self, create: bool) -> flLayer: ...",
+		"doc": "Return the skeleton view, allowing an empty view if create is true. The returned layer can be null when the view is unavailable.",
+		"source": "FontLab 9.2 flLayer binding"
+	},
+	"fontlab.flLayerBones": {
+		"declaration": "class flLayerBones: ...",
+		"doc": "Skeleton geometry and metadata stored together on a layer.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flLayerBones.shapes": {
+		"declaration": "shapes: list[flShape]",
+		"doc": "Shapes that form the skeleton.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flLayerBones.metadata": {
+		"declaration": "metadata: dict[str, Any]",
+		"doc": "Skeleton metadata keyed by name.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flLayerBones.asTuple": {
+		"declaration": "def asTuple(self) -> tuple[list[flShape], dict[str, Any]]: ...",
+		"doc": "Return the shapes and metadata in field order.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flLayerBones.asDict": {
+		"declaration": "def asDict(self) -> dict[str, list[flShape] | dict[str, Any]]: ...",
+		"doc": "Return a dictionary with shapes and metadata keys.",
+		"source": "FontLab 9.2 flLayerBones binding"
+	},
+	"fontlab.flPackage.glyphOrder": {
+		"declaration": "@property\ndef glyphOrder(self) -> list[str]: ...",
+		"setter": "list[str] | tuple[str, ...]",
+		"doc": "Read glyph names in order or assign a list or tuple of names, leaving unlisted glyphs last. Unknown or repeated names raise ValueError.",
+		"source": "FontLab 9.2 flPackage binding"
+	},
+	"fontlab.flPackage.fileTags": {
+		"declaration": "@property\ndef fileTags(self) -> list[tuple[str, str]]: ...",
+		"setter": "list[tuple[str, str]] | list[list[str]] | list[tuple[str, str] | list[str]] | tuple[tuple[str, str] | list[str], ...]",
+		"doc": "Read or replace ordered (name, color) string pairs. Names must be unique and nonempty and colors must be recognised tag colors.",
+		"source": "FontLab 9.2 flPackage binding"
+	},
+	"fontlab.flPreferences.editorAutoActivateInstance": {
+		"declaration": "editorAutoActivateInstance: bool",
+		"doc": "Automatically activate the instance in the editor.",
+		"source": "FontLab 9.2 flPreferences binding"
+	},
+	"fontlab.flPreferences.fontShowBones": {
+		"declaration": "fontShowBones: bool",
+		"doc": "Show skeleton geometry in the Font window.",
+		"source": "FontLab 9.2 flPreferences binding"
+	},
+	"fontlab.flPreferences.tabCloseButtonLocation": {
+		"declaration": "tabCloseButtonLocation: int",
+		"doc": "Select the position of the close button on tabs.",
+		"source": "FontLab 9.2 flPreferences binding"
+	},
+	"fontlab.flPreferences.openRestoreViewSettings": {
+		"declaration": "openRestoreViewSettings: bool",
+		"doc": "Restore saved view settings when opening a font.",
+		"source": "FontLab 9.2 flPreferences binding"
+	},
 	"fontlab.flLayer": {
 		"doc": "A drawing layer holding shapes, components and anchors. The captured declaration exposes `getContours`, `name`, `shapes`, `components`, `anchors`, `advanceWidth`, `boundingBox` and `isService`. Retrieve contours with `getContours`; the captured flLayer has no contours attribute.\n\nExample::\n\n    layer = glyph.layers[0]\n    for contour in layer.getContours():\n        for node in contour.nodes:\n            print(node.x, node.y)",
 		"source": "generated/fontlab.py: flLayer captured declaration"

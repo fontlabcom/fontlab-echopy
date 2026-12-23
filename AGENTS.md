@@ -18,7 +18,7 @@ Choose the next substantial useful feature or shared fix and carry its affected 
 
 Issue 230 documentation reconciliation is current. Issue 123 remains paused. The qualified Issue 207 isolated candidate is separate from canonical source, installed artifacts, native acceptance and publication. Reconcile that candidate with later work before integration. Issue 210 specifies future architecture; Issue 211 retains unfinished follow-up checks. Retained dated receipts describe their original source and acceptance surface only.
 
-Remote source inspected for this variant: `48e39a8a5758783980400d99d576ec77dced7b0e`. This is a dated source observation, not an installed or native acceptance claim.
+Native members compared with the 9.2.9835 source on 2026-12-23.
 
 Reconcile the Issue 207 enriched candidate and its five catalogues with current producers before a reviewed regeneration.
 
@@ -80,7 +80,7 @@ Source-readable facades (`.py` + `.pyi` sidecars) for FontLab's native modules, 
 - Never read `flPackage.fgPackage` on an unregistered package (raises once, then segfaults).
 - PythonQt has no `QtWidgets`; widgets are in `PythonQt.QtGui`. Never construct a `QApplication` or load PySide2/PyQt/Qt 6 binaries in the host. PySide2 wheels are reference metadata only.
 - `fontlabpr` does not exist in FontLab (Issue 257: no registration in the FontLab source; the shim was removed). Do not re-add it or invent its API (DECISIONS.md D8).
-- `flLayer.isMasterLayer`/`isMaskLayer`/`isService` are boolean properties on 9784, not methods (older declarations say otherwise). Recheck against the actual build before overlaying; do not generalize older measurements.
+- `flLayer.isMasterLayer`/`isMaskLayer`/`isService` are boolean properties in the current binding. Recheck against the actual build before overlaying; do not generalize older measurements.
 - Do not mutate user-open fonts, preferences or the Output panel during capture. Native checks use owned fixtures through `verification/issue-104/fl-native.sh`.
 
 ## Proof and git

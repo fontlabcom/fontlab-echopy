@@ -14,7 +14,7 @@ under the extension id `com.fontlab.echopy`.
 
 ## Development status — 2026-11-05
 
-Remote source inspected for this variant: `48e39a8a5758783980400d99d576ec77dced7b0e`. This is a dated source observation, not an installed or native acceptance claim.
+Native members compared with the 9.2.9835 source on 2026-12-23.
 
 Reconcile the Issue 207 enriched candidate and its five catalogues with current producers before a reviewed regeneration.
 

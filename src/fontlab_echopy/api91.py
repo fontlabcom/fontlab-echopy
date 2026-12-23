@@ -11,9 +11,9 @@ Status: member presence and the QByteArray route are verified live on
 FontLab 9.1.9812 (2026-11-16): every ``NEW_IN_9_1`` member exists by
 ``hasattr`` (``flPackage.info`` members checked on a real font's ``info``) and
 ``fgBrush.size`` is absent; ``QtCore.QByteArray(raw)`` round-trips through
-``getObjectsFromJsonData``. Passing a Python ``bytes`` object to
-``getObjectsFromJsonData`` crashes FontLab (SIGBUS in the native QByteArray
-converter). Behavior (``penParameters`` writes, ``expandStroke``, ``makeStroke``,
+``getObjectsFromJsonData``. Passing ``bytes`` caused SIGBUS on that build.
+Since 9.1.9813 the converter also accepts ``bytes``, ``bytearray`` and ``str``.
+Behavior (``penParameters`` writes, ``expandStroke``, ``makeStroke``,
 presentation overrides, refresh calls) is read from the source and not
 live-verified.
 """
@@ -119,7 +119,7 @@ _NEW = (
         "getObjectsFromJsonData",
         "getObjectsFromJsonData(data: QByteArray) -> list | None",
         "pygate/pyflmodelproducer.cpp:76-94",
-        "Pass a QByteArray only; bytes crashes FontLab 9.1.9812 (live). Returns detached "
+        "Since 9.1.9813 accepts QByteArray, bytes, bytearray or str. Returns detached "
         "objects with fresh ids; malformed JSON returns None.",
     ),
     Change(
@@ -307,8 +307,8 @@ REMOVED_IN_9_1: dict[str, Change] = {
 
 WARNINGS = (
     (
-        "Passing Python bytes to getObjectsFromJsonData crashes FontLab 9.1.9812 (SIGBUS, verified live). "
-        "Pass the QByteArray from getClipboardDataJson or QtCore.QByteArray(b); never bytes, bytearray or str."
+        "Before 9.1.9813 use QByteArray for getObjectsFromJsonData (bytes caused SIGBUS on 9.1.9812). "
+        "FontLab 9.1.9813 and later also accept bytes, bytearray and str."
     ),
     "bytes(qbytearray) raises TypeError in FontLab's PythonQt; use qbytearray.data().",
     (
