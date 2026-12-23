@@ -522,8 +522,10 @@ and enriched documentation. <code>fontlab_echopy</code> and <code>echopy</code> 
 <span class="n">node</span> <span class="o">=</span> <span class="n">fl</span><span class="o">.</span><span class="n">flNode</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">34</span><span class="p">)</span>  <span class="c1"># Inside FontLab: the original native flNode.</span>
 </code></pre></div>
 <p>Install the wheel into a Python directory on FontLab's interpreter path. Python
-3.11 or newer is required. No PySide2 runtime is installed into FontLab.</p>
-<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>dist/fontlab_echopy-*.whl
+3.11 or newer is required. Set <code>FONTLAB_SITE_PACKAGES</code> to the host's
+<code>python/&lt;version&gt;/site-packages</code> directory under its FontLab data folder.
+Set <code>ECHOPY_WHEEL</code> to the built wheel file. PySide2 is used only for reference.</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>--target<span class="w"> </span><span class="s2">"</span><span class="nv">$FONTLAB_SITE_PACKAGES</span><span class="s2">"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$ECHOPY_WHEEL</span><span class="s2">"</span>
 <span class="c1"># From this checkout, including generation/enrichment dependencies:</span>
 uv<span class="w"> </span>sync<span class="w"> </span>--extra<span class="w"> </span><span class="nb">test</span><span class="w"> </span>--extra<span class="w"> </span>enrich
 </code></pre></div>

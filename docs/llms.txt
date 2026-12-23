@@ -35,6 +35,7 @@ Python interface for FontLab data objects.
 - flItems: `flItems` is FontLab's application-wide event megaphone
 - flLayer: In FontLab, a layer is the container inside a glyph that holds the actual drawing for one master
 - flLayerAttributes: Data wrapper
+- flLayerBones: Skeleton geometry and metadata stored together on a layer
 - flLayerInfo: Canvas proxy for a layer
 - flLocation: A location is a coordinate in design space
 - flMarkerPoint: Snap Line Measurement Marker
@@ -261,6 +262,7 @@ FontLab MCP tools for embedded Python.
 - get_glyph_metrics(*, glyph_name: str, font_id: int | None=None, font_name: str | None=None)
 - get_glyph_nodes(*, glyph_name: str, font_id: int | None=None, font_name: str | None=None, layer_name: str | None=None, shape_index: int | None=None, contour_index: int | None=None)
 - get_kerning_pair(*, left: str, right: str, font_id: int | None=None, font_name: str | None=None, master_name: str | None=None)
+- get_layer_geometry(*, glyph_name: str, layer_name: str | None=None, font_id: int | None=None, font_name: str | None=None)
 - get_layer_hints(*, glyph_name: str, font_id: int | None=None, font_name: str | None=None, layer_name: str | None=None, offset: int | None=None, limit: int | None=None, include_tth: bool | None=None)
 - get_lookups(*, font_id: int | None=None, font_name: str | None=None, output_path: str | None=None, overwrite: bool | None=None)
 - get_mcp_settings()
@@ -290,6 +292,7 @@ FontLab MCP tools for embedded Python.
 - set_glyph_metrics(*, glyph_name: str, lsb: float | None=None, rsb: float | None=None, advance_width: float | None=None, metrics_left: str | None=None, metrics_right: str | None=None, metrics_width: str | None=None, font_id: int | None=None, font_name: str | None=None)
 - set_kerning_class(*, class_name: str, glyph_names: list[Any] | None=None, add_glyph_names: list[Any] | None=None, remove_glyph_names: list[Any] | None=None, left: bool | None=None, right: bool | None=None, font_id: int | None=None, font_name: str | None=None, master_name: str | None=None, undo: bool | None=None)
 - set_kerning_pair(*, left: str, right: str, value: float, font_id: int | None=None, font_name: str | None=None, master_name: str | None=None, undo: bool | None=None)
+- set_layer_geometry(*, glyph_name: str, layer_name: str | None=None, font_id: int | None=None, font_name: str | None=None, mask: dict[str, Any] | None=None, bones: dict[str, Any] | None=None, dry_run: bool | None=None)
 - set_lookups(*, version: int, revision: str, font_id: int | None=None, font_name: str | None=None, data_path: str | None=None, data: dict[str, Any] | None=None, dry_run: bool | None=None)
 - set_mcp_settings(*, patch: dict[str, Any])
 - set_notepad_content(*, text: str | None=None, document: dict[str, Any] | None=None)

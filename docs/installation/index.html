@@ -518,7 +518,11 @@
 
 
 <h1 id="installation">Installation</h1>
-<p>Use arm64 Python 3.11 for the FontLab host; this documentation build uses Python 3.13. Host installation and native acceptance are separate gates.</p>
+<p>For FontLab 9, open <code>install.vfpy</code> from the checkout in FontLab. The installer
+requires Instamix 1.0.21 or later. For a manual wheel install, use the host's
+Python version and module path. The recorded
+macOS host used arm64 Python 3.11. The site build uses a separate Python 3.13
+environment.</p>
 <h2 id="runtime-contract">Runtime contract</h2>
 <p>Classes, constructors, functions, constants, and results delegate to native
 objects. <code>fl.flNode is fontlab.flNode</code> and native <code>isinstance</code>/argument conversion
@@ -569,6 +573,14 @@ module, only <code>fontpr</code>. PythonQt includes every discovered child, incl
 Config, Debug, private and BoolResult, even when the child cannot be imported as
 a real Python module. C++ nested/template names have sanitized source aliases;
 original names remain available through <code>getattr</code>.</p>
+<p>The FontLab 9.2 declarations cover layer masks and bones, glyph order, file
+tags, preferences and the two <code>fontpr</code> layer geometry tools. Assign a new
+<code>flLayerBones</code> value to save edits to a layer's bones. For
+<code>fontpr.set_layer_geometry</code>, supply a mask, bones, or both. An empty elements
+list clears that collection. Use <code>dry_run=True</code> to validate without editing.</p>
+<p>Use a <code>QByteArray</code> with <code>getObjectsFromJsonData</code> in FontLab 9.1.9812.
+Passing <code>bytes</code> crashed that build. Starting with 9.1.9813, the converter
+also accepts <code>bytes</code>, <code>bytearray</code> and <code>str</code>.</p>
 
 
 

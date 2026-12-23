@@ -568,16 +568,15 @@
 compatibility, <code>from FL import *</code>) is shipped as <code>fontlab_echopy.FL</code> (136
 names, 30 classes, from a native FontLab 9 capture). To refresh it, run
 <code>tools/capture_fl.py</code> in a checkout with fontlab-remopy (read-only, several
-short host calls), then generate and merge. The raw capture JSON stays local,
-like the other captures.</p>
+short host calls). Pass <code>--base</code> with the full capture and <code>--output</code> with a
+local capture path outside the checkout, then generate and merge that file.</p>
 <p>Packages that earlier releases generated here now belong to their producers:
 <code>GlyphsApp</code>, <code>vanilla</code>, <code>AppKit</code>, <code>Cocoa</code>, <code>Foundation</code>, <code>objc</code> to
 fontlab-glyport, <code>fontlabapp_shim</code> to fontlab-fontlabapp and <code>aidus_code_tools</code>
 to fontlab-aidus-code. <code>fontlab_echopy.&lt;name&gt;</code> for those raises <code>ImportError</code>
 naming the new home.</p>
-<p>The Issue 123 branch's GlyphsApp manager, profile and provenance notes describe those moved shims; they now belong with fontlab-glyport.</p>
 <h2 id="extensions-and-immutable-classes">Extensions and immutable classes</h2>
-<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.extensions</span><span class="w"> </span><span class="kn">import</span> <span class="n">layer_names</span><span class="p">,</span> <span class="n">has_layer</span><span class="p">,</span> <span class="n">install_extensions</span>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.extensions</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_extension</span><span class="p">,</span> <span class="n">install_extensions</span><span class="p">,</span> <span class="n">layer_names</span>
 <span class="n">names</span> <span class="o">=</span> <span class="n">layer_names</span><span class="p">(</span><span class="n">glyph</span><span class="p">)</span>
 <span class="n">status</span> <span class="o">=</span> <span class="n">install_extensions</span><span class="p">()</span>
 </code></pre></div>
@@ -591,11 +590,11 @@ accepts <code>echopy_object_name</code>. The standalone helpers remain available
 cases. Existing native methods are never replaced by convenience fallbacks.</p>
 <h2 id="document-the-actual-native-names">Document the actual native names</h2>
 <p>The enriched Python source is also the documentation authority for the live
-<code>fontlab</code>, <code>fontgate</code>, <code>fontpr</code> and <code>PythonQt.*</code> namespaces.
+<code>fontlab</code>, <code>fontgate</code>, <code>fontpr</code>, <code>FL</code> and <code>PythonQt.*</code> namespaces.
 Capture inside FontLab first, then generate/enrich/merge outside it. Qt HTML
 becomes structured Markdown docstrings: paragraphs, lists, links, tables and
 code examples remain readable in the generated Python sidecars.</p>
-<div class="highlight"><pre><span></span><code>fontlab-echopy<span class="w"> </span>docnames<span class="w"> </span>/path/to/documentation/.build/native-names
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>docnames<span class="w"> </span>.build/native-names
 </code></pre></div>
 <p>This exports explicit Python aliases, with source/output SHA-256 provenance,
 instead of copying declarations. Configure the mkdocstrings Python handler with
@@ -604,7 +603,7 @@ that directory and Echopy's source/install directory in <code>paths</code>,
 <code>::: fontlab.flNode</code> documents the actual native name from the enriched source.
 Keep these aliases on the documentation loader path; the live runtime continues
 to use FontLab's original objects.</p>
-<p>Use the Griffe extension
+<p>Install the <code>docs</code> extra in the documentation environment and use the Griffe extension
 <code>fontlab_echopy.tooling.griffe_native.NativeNamespaceExtension</code> in the handler's
 <code>options.extensions</code>. It preserves native classes such as <code>PythonQt.BoolResult</code>
 whose empty pseudo-namespace would otherwise shadow their class declaration.

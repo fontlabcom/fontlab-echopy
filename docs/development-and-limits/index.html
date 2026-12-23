@@ -612,10 +612,10 @@
 <li><code>generated/</code>: raw source generated from native metadata.</li>
 <li><code>patches/manual.json</code>: maintained docs, typing, and explicit extensions.</li>
 <li><code>enrichment/qt5.json</code>: fetched and parsed upstream documentation/signatures.</li>
-<li><code>src/fontlab_echopy/</code>: merged, installable output and supporting runtime/tools.</li>
+<li><code>enrichment/fontlab-proteus.json</code> and <code>enrichment/fontpr-mcp.json</code>: reference overlays.</li>
+<li><code>src/fontlab_echopy/</code>: merged declarations, runtime support and tools.</li>
+<li><code>src/echopy/</code>: import alias package.</li>
 <li><code>reports/</code>: native coverage and upstream URLs, hashes and coverage gaps.</li>
-<li><code>legacy/</code>: verbatim migration archive, including generators, overlays and RST
-  documentation. It is excluded from wheels and source distributions.</li>
 </ul>
 <p>Discovery unions advertised names with direct namespace dictionary keys, retaining
 public API names hidden by a custom <code>__dir__</code>. PythonQt child discovery also
@@ -626,33 +626,39 @@ remain explicit in capture and generation reports; an absent optional child is
 distinguished from a missing dependency. Failed root getters are not retried,
 and execution deadlines/interrupts propagate. This tooling repair does not
 refresh the retained captures or establish native completeness. Existing native
-capture and publication holds remain applicable.</p>
+capture holds remain applicable.</p>
 <p>First run <code>examples/capture_in_fontlab.py</code> inside FontLab. It writes an API-only
 capture to your user cache, with no member limits and no method calls. Captures
 are local inputs, not distribution contents. Then, from this checkout:</p>
-<div class="highlight"><pre><span></span><code>fontlab-echopy<span class="w"> </span>generate<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span>generated
-fontlab-echopy<span class="w"> </span>enrich<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span>enrichment/qt5.json<span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>generate<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span>generated
+uv<span class="w"> </span>run<span class="w"> </span>--extra<span class="w"> </span>enrich<span class="w"> </span>fontlab-echopy<span class="w"> </span>enrich<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span>enrichment/qt5.json<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--cache<span class="w"> </span>.cache/upstream
-fontlab-echopy<span class="w"> </span>merge<span class="w"> </span>generated<span class="w"> </span>src/fontlab_echopy<span class="w"> </span><span class="se">\</span>
+uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>merge<span class="w"> </span>generated<span class="w"> </span>src/fontlab_echopy<span class="w"> </span>--format<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--overlay<span class="w"> </span>enrichment/qt5.json<span class="w"> </span>--overlay<span class="w"> </span>enrichment/fontlab-proteus.json<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--overlay<span class="w"> </span>enrichment/fontpr-mcp.json<span class="w"> </span>--overlay<span class="w"> </span>patches/manual.json
 </code></pre></div>
+<p>With <code>--format</code>, <code>merge</code> and <code>pipeline</code> run <code>ruff format</code> on merged files before
+recording their hashes. Put <code>ruff</code> on PATH before using the option.</p>
 <p><code>enrichment/fontlab-proteus.json</code> comes from FontLab's Proteus API articles and
 <code>enrichment/fontpr-mcp.json</code> from the FontLab MCP specification. Rebuild them
-when those sources change (<code>vendor/</code> holds local links to them; it is not
-committed):</p>
-<div class="highlight"><pre><span></span><code>fontlab-echopy<span class="w"> </span>proteus-docs<span class="w"> </span>--api-docs<span class="w"> </span>vendor/api-docs<span class="w"> </span>--output<span class="w"> </span>enrichment/fontlab-proteus.json
-fontlab-echopy<span class="w"> </span>mcp-docs<span class="w"> </span>--mcp-json<span class="w"> </span>vendor/mcp/fontlab-mcp.json<span class="w"> </span>--output<span class="w"> </span>enrichment/fontpr-mcp.json
-fontlab-echopy<span class="w"> </span>llms<span class="w"> </span>--output<span class="w"> </span>src_docs/md/llms.txt
+when those sources change. Supply local reference paths, for example under
+an untracked <code>vendor/</code> directory:</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>proteus-docs<span class="w"> </span>--api-docs<span class="w"> </span>vendor/api-docs<span class="w"> </span>--output<span class="w"> </span>enrichment/fontlab-proteus.json
+uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>mcp-docs<span class="w"> </span>--mcp-json<span class="w"> </span>vendor/mcp/fontlab-mcp.json<span class="w"> </span>--output<span class="w"> </span>enrichment/fontpr-mcp.json
+</code></pre></div>
+<p>After merging the rebuilt overlays, refresh the index:</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>llms<span class="w"> </span>--output<span class="w"> </span>src_docs/md/llms.txt
 </code></pre></div>
 <p>Reference prose replaces placeholder class leads such as <code>flGlyph representation</code>; constructors, native bases, manual notes (under
 <code>Supplemental documentation:</code>) and <code>Source:</code> lines follow it. <code>fontpr</code> tool
-stubs get keyword-only signatures from the MCP input schemas.
+stubs get keyword-only signatures from the MCP input schemas. The MCP overlay
+writer also supplies reviewed fallback declarations for the two 9.2 geometry
+tools.
 <code>src_docs/md/llms.txt</code> is a compact index of the <code>fontlab</code>, <code>fontgate</code>, <code>fontpr</code>
 and <code>FL</code> classes and functions, published at the site root.</p>
 <p>The repeatable one-command equivalent captures inside FontLab if <code>--capture</code>
 is omitted. Outside FontLab, supply a previously captured file:</p>
-<div class="highlight"><pre><span></span><code>fontlab-echopy<span class="w"> </span>pipeline<span class="w"> </span>--capture<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span><span class="se">\</span>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>--extra<span class="w"> </span>enrich<span class="w"> </span>fontlab-echopy<span class="w"> </span>pipeline<span class="w"> </span>--capture<span class="w"> </span>~/.cache/fontlab-echopy/native.json<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--raw<span class="w"> </span>generated<span class="w"> </span>--output<span class="w"> </span>src/fontlab_echopy<span class="w"> </span>--qt-cache<span class="w"> </span>.cache/upstream<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--qt-overlay<span class="w"> </span>enrichment/qt5.json<span class="w"> </span>--overlay<span class="w"> </span>enrichment/fontlab-proteus.json<span class="w"> </span><span class="se">\</span>
 <span class="w">  </span>--overlay<span class="w"> </span>enrichment/fontpr-mcp.json<span class="w"> </span>--overlay<span class="w"> </span>patches/manual.json<span class="w"> </span>--reports<span class="w"> </span>reports
@@ -663,12 +669,12 @@ native spelling of each sanitized identity (<code>QPainter::PixmapFragment</code
 <code>QPainter__PixmapFragment</code>, <code>QWidget.raise</code> → <code>QWidget.raise_</code>), maintained
 extensions, unmatched overlay targets and enrichment gaps. Documentation builds
 reconcile their coverage against it without the raw capture. A standalone
-<code>merge</code> keeps the file and <code>capture_identity</code> while its raw input records no
-new capture and the unmatched overlay targets are unchanged; otherwise it
-removes the file. To refresh or
-check it against a capture without regenerating sidecars:</p>
-<div class="highlight"><pre><span></span><code>fontlab-echopy<span class="w"> </span>identities<span class="w"> </span>path/to/native.json<span class="w"> </span>src/fontlab_echopy
-fontlab-echopy<span class="w"> </span>verify-identities<span class="w"> </span>path/to/native.json<span class="w"> </span>src/fontlab_echopy
+<code>merge</code> keeps <code>_identities.json</code> when the recorded capture identity, unmatched
+overlay targets and maintained extension keys are unchanged. Raw input without
+a capture identity leaves the recorded identity in place. To refresh or check
+the manifest without regenerating sidecars:</p>
+<div class="highlight"><pre><span></span><code>uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>identities<span class="w"> </span>path/to/native.json<span class="w"> </span>src/fontlab_echopy
+uv<span class="w"> </span>run<span class="w"> </span>fontlab-echopy<span class="w"> </span>verify-identities<span class="w"> </span>path/to/native.json<span class="w"> </span>src/fontlab_echopy
 </code></pre></div>
 <p>Both refuse a capture other than the generation input recorded in
 <code>_provenance.json</code>, and fail when two native names map to one source name.</p>
@@ -678,13 +684,17 @@ the earlier one. Its rows go to <code>_retained_identities.json</code>, and
 <code>_provenance.json</code> <code>retained_scopes</code> records their source capture and hash;
 <code>verify-identities</code> fails if that file changes. Use it when a capture is
 incomplete for one module, such as a fresh session that has not yet registered
-the <code>PythonQt.private</code> wrappers. Retained scopes are pinned
+the <code>PythonQt.private</code> wrappers. Omit <code>--qt-cache</code> and <code>--qt-overlay</code> with this
+option. Pass the existing Qt overlay as the first <code>--overlay</code> instead.
+Retained scopes are pinned
 by hash, and the hash sits in <code>_provenance.json</code> inside the package, so a
 coordinated edit of both files would pass; they cannot be re-derived from a
 capture until a full recapture replaces them.</p>
-<p>The pipeline never edits overlays. Regenerating raw output also leaves merged
-output untouched until merge. Manual overlays take precedence over upstream
-material. Unmatched overlay targets are reported instead of silently counted.
+<p>With <code>--qt-cache</code>, the pipeline writes the Qt overlay to <code>--qt-overlay</code> or to
+<code>qt-overlay.json</code> inside the cache. It reads the overlays supplied through
+<code>--overlay</code> in order. Regenerating raw output leaves merged output untouched
+until merge. Put the manual overlay last to give it precedence. The merge
+reports unmatched overlay targets.
 The CLI accepts older <code>pseudopackages_api_docs.json</code> captures as well.
 Host execution deadlines propagate as errors. Large captures should run from
 FontLab’s scripting surface; MCP users must split introspection into bounded
@@ -706,7 +716,7 @@ uv<span class="w"> </span>build
 <p>Versioning uses Git tags through hatch-vcs. <code>WORK.md</code> records local checks;
 <code>CHANGELOG.md</code> records delivered behavior. <code>MIGRATION.json</code> retains source
 revision/file hashes, including uncommitted source, and accounts for excluded
-build/cache artifacts. Source originals have not been removed.</p>
+build/cache artifacts.</p>
 <p>Griffe (also used by mkdocstrings) resolves the canonical source and stub pairs:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">griffe</span>
 <span class="n">api</span> <span class="o">=</span> <span class="n">griffe</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="s2">"fontlab_echopy"</span><span class="p">,</span> <span class="n">allow_inspection</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">prefer_stubs_docs</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -715,25 +725,16 @@ build/cache artifacts. Source originals have not been removed.</p>
 <p>Source-only consumers that ignore <code>.pyi</code> files see the runtime facade; configure
 stub support as above to retain the complete enriched documentation.</p>
 <h2 id="status">Status</h2>
-<p>Issue 101 migration is complete and released as verified v0.2.0 (RELEASE.md):
-source and licence provenance, capture of every native namespace and PythonQt child,
-the capture/generate/enrich/merge pipeline, native-identity facades with <code>.pyi</code>
-sidecars, PySide2/Qt 5 enrichment with coverage reports, deterministic
-regeneration, and installed-wheel checks in FontLab.</p>
-<p>v0.2.1 to v0.2.3 added generator-v3 static shims for Glyphs, Cocoa/vanilla, Aidus
-and Fontlabapp; issue 201 removed them again (see Scope). They also added
-structured Qt Markdown and separate overload source lines in
-enrichment; <code>docnames</code> aliases that let mkdocstrings render the native
-<code>fontlab</code>/<code>fontgate</code>/<code>fontpr</code>/<code>PythonQt</code> identities; and the BoolResult
-class/namespace collision handling, each proven by strict source-only rendering.
-No <code>fontlabpr</code> module exists in FontLab; the old capture recorded it as absent and Echopy no longer probes or shims it.</p>
+<p>The v0.2.0 release verified an installed wheel in FontLab. The FontLab 9.2
+declarations in this release were checked against binding source. Live FontLab
+and installed-release checks are pending.</p>
 <h2 id="archive-preservation-in-this-delivery">Archive preservation in this delivery</h2>
-<p>This remote branch retains <code>legacy/README.md</code>, <code>legacy/source.tar.gz</code> and
-<code>licenses/aidus-legacy-LICENSE</code> byte-for-byte. A later canonical cleanup does
-not delete them here. The source/runtime/tooling matches that canonical checkpoint.
-No generation, native capture, package release or archive removal is part of this variant.</p>
+<p><code>MIGRATION.json</code> records the historical inputs. The proprietary legacy
+introspector is held separately from this checkout and its distributions.</p>
 <h2 id="qualification-boundary">Qualification boundary</h2>
-<p>The maintained acd615697 source and ordinary artifact milestone passed 437 tests. Dated README status below remains historical evidence. Native FontLab execution, current-provider capture and owner installation are separate; this site build performs none of those operations. Source capture, enrichment and generation commands above describe maintenance responsibilities, not actions performed by this build. Private Pages configuration and publication remain owner-held.</p>
+<p>The <a href="https://code.fontlab.com/fontlab-echopy/">published site</a> builds from
+checked-in source. Native execution, capture and installed artifacts require
+separate checks.</p>
 
 
 
