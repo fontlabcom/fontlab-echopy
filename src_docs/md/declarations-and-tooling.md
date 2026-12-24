@@ -17,8 +17,9 @@ local capture path outside the checkout, then generate and merge that file.
 Packages that earlier releases generated here now belong to their producers:
 `GlyphsApp`, `vanilla`, `AppKit`, `Cocoa`, `Foundation`, `objc` to
 fontlab-glyport, `fontlabapp_shim` to fontlab-fontlabapp and `aidus_code_tools`
-to fontlab-aidus-code. `fontlab_echopy.<name>` for those raises `ImportError`
-naming the new home.
+to fontlab-aidus-agentus. `fontlab_echopy.<name>` for those raises `ImportError`
+naming the new home; the message for `aidus_code_tools` still says
+fontlab-aidus-code, the former name of that repository.
 
 ## Extensions and immutable classes
 

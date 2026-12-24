@@ -11,22 +11,15 @@ sources, local wheels or PyPI. Instamix installs into FontLab's
 `site-packages` and records the install under the extension id
 `com.fontlab.echopy`. [Instamix source](https://github.com/fontlabcom/fontlab-python-instamix)
 
-## Development status — 2026-12-23
-
-Checked native member names against FontLab 9.2.9835 source. Live FontLab and
-installed-release checks are pending.
-
 ## Repository and development
 
 `src/` contains runtime routing and tooling; `generated/` contains raw declarations. `patches/`, `enrichment/` and `reports/` hold maintained overlays, inputs and reports. `tests/` checks source contracts.
 
-Run `uv sync --extra test --extra enrich`, then `./test.sh`. The wrapper runs `uv run --extra test python -m pytest -q`. Build artifacts with `uv build`; capture requires a separate owned-host session.
-
-The pre-push gate runs the repository tests and a lint check.
+Run `uv sync --extra test --extra enrich`, then `./test.sh`. The wrapper runs `uv run --extra test python -m pytest -q`. Build artifacts with `uv build`. A capture runs in FontLab. The pre-push gate runs the repository tests and a lint check.
 
 The default source suite includes a fast real-sdist input payload check using the shared build fixture. From a checkout, packaging changes and releases additionally require `uv run --extra test python -m pytest -q tests_artifacts/test_sdist.py`; this separate gate builds an sdist and runs every shipped source test from its extracted inputs. Run both commands. The full artifact gate stays outside default test discovery to keep routine source tests quick.
 
-Keep runtime, ordinary installed artifacts, native workflows and published documentation as separate acceptance results. Track open checks in [TODO.md](TODO.md), the implementation route in [PLAN.md](PLAN.md), and dated evidence in [CHANGELOG.md](CHANGELOG.md).
+Open checks are in [TODO.md](TODO.md), larger remaining work in [PLAN.md](PLAN.md) and finished work in [CHANGELOG.md](CHANGELOG.md). Rules for contributors are in [AGENTS.md](AGENTS.md).
 
 ## Publishing to PyPI
 
@@ -286,8 +279,9 @@ local capture path outside the checkout, then generate and merge that file.
 Packages that earlier releases generated here now belong to their producers:
 `GlyphsApp`, `vanilla`, `AppKit`, `Cocoa`, `Foundation`, `objc` to
 fontlab-glyport, `fontlabapp_shim` to fontlab-fontlabapp and `aidus_code_tools`
-to fontlab-aidus-code. `fontlab_echopy.<name>` for those raises `ImportError`
-naming the new home.
+to fontlab-aidus-agentus. `fontlab_echopy.<name>` for those raises `ImportError`
+naming the new home; the message for `aidus_code_tools` still says
+fontlab-aidus-code, the former name of that repository.
 
 ## Extensions and immutable classes
 
@@ -365,9 +359,9 @@ archived only; it is not part of either installable distribution.
 
 ## Status
 
-The v0.2.0 release verified an installed wheel in FontLab. The FontLab 9.2
-declarations in this release were checked against binding source. Live FontLab
-and installed-release checks are pending.
+The identities come from a capture in FontLab 9.1.9813; those of PythonQt come
+from an earlier capture. The names that FontLab 9.2 added were compared with the source of the 9.2.9835 bindings, not captured.
+Checks of the installed package in FontLab 9.2 are still open.
 
 ## Archive preservation in this delivery
 

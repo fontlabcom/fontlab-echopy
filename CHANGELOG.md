@@ -2,6 +2,20 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.1.27 — 2026-12-24
+
+- Documentation cleanup. AGENTS is one guide without repeated or dated sections, and
+  TODO and PLAN hold open work only. README and the site name the origin of the
+  identities and the current name of the Aidus repository.
+- Checked the 1.1.25 release: the Documentation and Release workflows passed on
+  `a161dee`, the GitHub release exists, and PyPI has the wheel and the sdist.
+- fontlab-python-docs 1.2.12 uses Echopy 1.1.26. Its reference has no `fontlabpr` page,
+  and Glyport, App and Aidus Agentus render from their own packages.
+
+## 1.1.26 — 2026-12-23
+
+- Rebuilt the generated documentation site. No package code changed.
+
 ## 1.1.25 — 2026-12-23
 
 - 2026-12-23 — Preserve reviewed geometry types when recapturing native names. Added the optional `flLayerBones` constructor arguments, corrected the nullable layer lookup and JSON input types, and documented geometry copy semantics and required MCP input. Use `merge --format` or `pipeline --format` to format generated files before hashing.
@@ -12,7 +26,7 @@ this_file: CHANGELOG.md
 
 - `install.vfpy` now updates Instamix to 1.0.21 or later, which never deletes the user’s own links or folders.
 
-## Unreleased notes retained from v1.1.24
+## 1.1.24 — 2026-12-14
 
 - Documentation uses fly-january 0.4.0 or later (remote theme assets) and keeps MaterialX assets local.
 

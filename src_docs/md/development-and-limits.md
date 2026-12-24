@@ -155,9 +155,9 @@ stub support as above to retain the complete enriched documentation.
 
 ## Status
 
-The v0.2.0 release verified an installed wheel in FontLab. The FontLab 9.2
-declarations in this release were checked against binding source. Live FontLab
-and installed-release checks are pending.
+The identities come from a capture in FontLab 9.1.9813; those of PythonQt come
+from an earlier capture. The names that FontLab 9.2 added were compared with the source of the 9.2.9835 bindings, not captured.
+Checks of the installed package in FontLab 9.2 are still open.
 
 ## Archive preservation in this delivery
 
