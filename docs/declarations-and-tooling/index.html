@@ -573,8 +573,9 @@ local capture path outside the checkout, then generate and merge that file.</p>
 <p>Packages that earlier releases generated here now belong to their producers:
 <code>GlyphsApp</code>, <code>vanilla</code>, <code>AppKit</code>, <code>Cocoa</code>, <code>Foundation</code>, <code>objc</code> to
 fontlab-glyport, <code>fontlabapp_shim</code> to fontlab-fontlabapp and <code>aidus_code_tools</code>
-to fontlab-aidus-code. <code>fontlab_echopy.&lt;name&gt;</code> for those raises <code>ImportError</code>
-naming the new home.</p>
+to fontlab-aidus-agentus. <code>fontlab_echopy.&lt;name&gt;</code> for those raises <code>ImportError</code>
+naming the new home; the message for <code>aidus_code_tools</code> still says
+fontlab-aidus-code, the former name of that repository.</p>
 <h2 id="extensions-and-immutable-classes">Extensions and immutable classes</h2>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.extensions</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_extension</span><span class="p">,</span> <span class="n">install_extensions</span><span class="p">,</span> <span class="n">layer_names</span>
 <span class="n">names</span> <span class="o">=</span> <span class="n">layer_names</span><span class="p">(</span><span class="n">glyph</span><span class="p">)</span>
