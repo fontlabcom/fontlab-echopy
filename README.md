@@ -23,7 +23,7 @@ Open checks are in [TODO.md](TODO.md), larger remaining work in [PLAN.md](PLAN.m
 
 ## Publishing to PyPI
 
-Run `./publish.sh` with an authenticated GitHub CLI and a configured PyPI trusted publisher. Its first step, `./release.sh`, can commit pending changes, including untracked files. It pushes the branch and tag and builds the release. The publish script then dispatches `release.yml` for that tag. GitHub Actions builds the tagged source, attaches the archives to the GitHub release and uploads them to PyPI using Trusted Publishing in the `pypi` environment.
+Run `./release.py` from the branch you intend to release. It commits pending changes, untracked files included, tags the next version, builds it and pushes the branch and the tag. Every pushed `vX.Y.Z` tag starts `.github/workflows/release.yml`, which builds from the tag, attaches the files to the GitHub release and uploads the wheel and the source archive to PyPI through Trusted Publishing. `./publish.py` does the same, then waits for the workflow and checks PyPI; it needs an authenticated GitHub CLI.
 
 ## Documentation source and build
 
